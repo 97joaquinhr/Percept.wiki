@@ -1,0 +1,1 @@
+[Objetivos del Departamento](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#objetivos-del-departamento)
