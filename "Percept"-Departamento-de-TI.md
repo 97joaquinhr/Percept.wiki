@@ -1,4 +1,4 @@
-# Identidad Organizacional
+# Identidad Organizacional de Percept
 
 ## Misión
 Impulsar el desarrollo de nuestros clientes creando soluciones de software a la medida.
