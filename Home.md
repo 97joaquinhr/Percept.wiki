@@ -1,3 +1,15 @@
 Bienvenido a la Wiki del departamento de software Percept.
 Aquí podrás encontrar información acerca del departamento como la misión y visión, así como enlaces importantes relacionados con nuestros procesos, políticas, guías, estándares, valores y las plantillas de trabajo.
 Este es un espacio en construcción, iremos agregando documentos relevantes conforme avance nuestro Semestre I.
+
+***
+
+# Información General
+1. [Misión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#misi%C3%B3n)
+2. [Visión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#visi%C3%B3n)
+3. [Objetivos](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#objetivos-del-departamento)
+
+***
+
+# Procesos
+1. [Proceso para juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Definici%C3%B3n-de-Juntas-(Draft))
