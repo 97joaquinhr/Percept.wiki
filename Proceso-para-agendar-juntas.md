@@ -1,0 +1,46 @@
+El motivo de este proceso es orientar al equipo durante la definición, ejecución y cierre de una junta de relevancia para el departamento, estas juntas pueden incluir maestros, socios-formadores y alumnos.
+Dentro de la siguiente [carpeta](https://drive.google.com/open?id=1Qe_PEqs5NQ6OmWW26_BD-4B1-4QZh_DV) se encuentran las plantillas necesarias para seguir el proceso aquí redactado.
+
+Pasos a seguir para completar el proceso:
+1. Llenar la plantilla del [plan de junta](https://drive.google.com/open?id=1l_y8MCPQlVNLaAjBexZnIl9Ll_wg2LHbgAIoYS_-Edk).
+Dentro de esta plantilla se encuentran las siguientes secciones:
+	* Motivo
+
+		Se espera una oración o un párrafo explicando el motivo de la junta.
+	* Temas a tratar
+
+		Se espera una lista en forma de viñetas de los temas que se tienen que tratar durante la junta.
+	* Preguntas
+
+		Se espera una lista de preguntas que deban de hacerle a los socios-formadores, maestros o a los asistentes de la junta.
+	* Prerrequisitos
+
+		Los prerrequisitos son una lista de requisitos, divididos en cliente y equipo, que se refieren a las cosas que deben de estar listas durante la junta, puede ser un formato, un prototipo, etcétera.
+	* Quién debe estar
+
+		Se espera una lista de las personas que deben estar presentes en la junta.
+	* Duración estimada
+
+		Se espera un estimado en horas o minutos de la duración de la junta.
+
+2. Se debe agendar la junta con los interesados. La forma para llevar a cabo este paso queda a la discreción del equipo. Se recomienda hacerlo a través de un servicio de mensajería instantánea, por ejemplo WhatsApp.
+3. Crear un evento en un calendario virtual, haciéndoles llegar la invitación a los interesados.
+4. Llevar a cabo la junta y llenar una [minuta](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns). Dentro de esta plantilla se encuentran las siguientes secciones:
+	* Presentes
+
+		Se espera una lista de las personas qeu están presentes durante la junta.
+	* Notas
+
+		En esta sección se pueden escribir notas necesarias para hacer referencia a ellas en el futuro.
+	* Pendientes
+
+		Se espera una lista de ítems que se quedan pendientes por hacer después de la junta, por ejemplo, hablar con alguien, investigar algo o terminar una tarea.
+	* Temas no cubiertos
+
+		Se espera una lista de los temas que se necesitaban tocar en la junta y no hubo tiempo o disposición de hablarlos.
+	* Acuerdos
+
+		Se espera una lista de acuerdos que se hagan con el socio-formador o los maestros. También se espera una firma al fin del documento para concretar los acuerdos y hacerlos formales.
+En el documento también debe de estar presente la hora de inicio y la hora de fin de la junta.
+5. Durante la junta es necesario grabar con un celular el audio y las conversaciones para referencias futuras.
+6. Los archivos generados, el plan de junta, la minuta, y el audio, deben de ser subidos a una carpeta nueva dentro de la carpeta llamada Juntas, dentro de la carpeta correspondiente a cada proyecto. El nombre de la carpeta nueva debe de tener la estructura siguiente: Tema_Fecha. Ejemplo: Requisitos_iniciales_23ene2019
