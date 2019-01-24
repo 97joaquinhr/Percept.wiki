@@ -12,4 +12,4 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Procesos
-1. [Proceso para juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Definici%C3%B3n-de-Juntas-(Draft))
+1. [Proceso para juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-agendar-juntas)
