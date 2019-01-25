@@ -28,10 +28,16 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
 3. Crear un evento en un calendario virtual, haciéndoles llegar la invitación a los interesados.
 4. Llevar a cabo la junta y llenar una [minuta](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns) esta deberá tener asignado un responsable. Dentro de esta plantilla se encuentran las siguientes secciones:
 
-        * Responsable:
+        * Nota:
               
-                Persona designada a tomar la minuta
+               Se debe generar un ambiente de cordialidad al momento de iniciar la junta, 
+               ya sea por medio de un agradecimiento o con las medidas necesarias que los 
+               involucrados decidan pertinentes.
 
+
+        * Responsable
+
+		 Persona designada a tomar la minuta
 	* Presentes
 
 		Se espera una lista de las personas que están presentes durante la junta.
