@@ -1,7 +1,7 @@
 ## Pre-requisitos
  * Proceso de Junta.
 
-## Proceso
+## Procedimiento
 
 1. Identificar necesidades concretas a solucionar (requisitos del cliente).
 2. Identificación de roles involucrados.
