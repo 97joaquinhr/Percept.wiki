@@ -23,7 +23,7 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
 	* Duración estimada
 
 		Se espera un estimado en horas o minutos de la duración de la junta.
-        * Otros responsables
+	* Otros responsables
 
 		 Persona designadas tanto a tomar minuta como grabación durante la ejecución de la junta.
 
@@ -55,7 +55,7 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
 		Se espera una lista de acuerdos que se hagan con el socio-formador o los maestros. También se espera una firma al fin del documento para concretar los acuerdos y hacerlos formales.
 En el documento también debe de estar presente la hora de inicio y la hora de fin de la junta.
 5. Durante la junta es necesario grabar con un celular el audio y las conversaciones para referencias futuras, el responsable de esta acción debe corresponder al designado durante el plan de junta.
-6. Los archivos generados, el plan de junta, la minuta, y el audio, deben de ser subidos a una carpeta nueva dentro de la carpeta llamada Juntas, dentro de la carpeta correspondiente a cada proyecto. El nombre de la carpeta nueva debe de tener la estructura siguiente: Tema_Fecha. Ejemplo: Requisitos_iniciales_23ene2019
+6. Los archivos generados, el plan de junta, la minuta, y el audio, deben de ser subidos a una carpeta nueva dentro de la carpeta llamada Juntas, dentro de la carpeta correspondiente a cada proyecto. El nombre de la carpeta nueva debe de tener la estructura siguiente: Número_Tema_Fecha. Ejemplo: 1_Requisitos_iniciales_23ene2019
 
 
 Por otra parte, después de cada semana se generará una relación gráfica de los tiempos estimados contra los reales en torno a la cantidad de temas tratados, se gestionará alrededor de una rúbrica de 5 puntos:
@@ -64,5 +64,3 @@ Por otra parte, después de cada semana se generará una relación gráfica de l
          * Mejorable: Dentro de un rango de 20-30% de error de estimación.
          * Irreal: Dentro de un rango de 30-50% de error de estimación.
          * Crítico: Rango mayor a 50% de error de estimación.
-
-                 
