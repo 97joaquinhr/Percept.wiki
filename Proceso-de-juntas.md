@@ -14,19 +14,22 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
 	* Preguntas
 
 		Se espera una lista de preguntas que deban de hacerle a los socios-formadores, maestros o a los asistentes de la junta.
-	* Prerrequisitos
+	* Pre-requisitos
 
-		Los prerrequisitos son una lista de requisitos, divididos en cliente y equipo, que se refieren a las cosas que deben de estar listas durante la junta, puede ser un formato, un prototipo, etcétera.
+		Los pre-requisitos son una lista de requisitos, divididos en cliente y equipo, que se refieren a las cosas que deben de estar listas durante la junta, puede ser un formato, un prototipo, etcétera.
 	* Quién debe estar
 
 		Se espera una lista de las personas que deben estar presentes en la junta.
 	* Duración estimada
 
 		Se espera un estimado en horas o minutos de la duración de la junta.
+        * Otros responsables
+
+		 Persona designadas tanto a tomar minuta como grabación durante la ejecución de la junta.
 
 2. Se debe agendar la junta con los interesados. La forma para llevar a cabo este paso queda a la discreción del equipo. Se recomienda hacerlo a través de un servicio de mensajería instantánea, por ejemplo WhatsApp.
 3. Crear un evento en un calendario virtual, haciéndoles llegar la invitación a los interesados.
-4. Llevar a cabo la junta y llenar una [minuta](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns) esta deberá tener asignado un responsable. Dentro de esta plantilla se encuentran las siguientes secciones:
+4. Llevar a cabo la junta y llenar una [minuta](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns) esta deberá tener asignado un responsable correspondiente al plan de junta. Dentro de esta plantilla se encuentran las siguientes secciones:
 
         * Nota:
               
@@ -35,9 +38,6 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
                involucrados decidan pertinentes.
 
 
-        * Responsable
-
-		 Persona designada a tomar la minuta
 	* Presentes
 
 		Se espera una lista de las personas que están presentes durante la junta.
@@ -54,7 +54,7 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
 
 		Se espera una lista de acuerdos que se hagan con el socio-formador o los maestros. También se espera una firma al fin del documento para concretar los acuerdos y hacerlos formales.
 En el documento también debe de estar presente la hora de inicio y la hora de fin de la junta.
-5. Durante la junta es necesario grabar con un celular el audio y las conversaciones para referencias futuras, el equipo previamente deberá acordar el responsable de realizar esta tarea.
+5. Durante la junta es necesario grabar con un celular el audio y las conversaciones para referencias futuras, el responsable de esta acción debe corresponder al designado durante el plan de junta.
 6. Los archivos generados, el plan de junta, la minuta, y el audio, deben de ser subidos a una carpeta nueva dentro de la carpeta llamada Juntas, dentro de la carpeta correspondiente a cada proyecto. El nombre de la carpeta nueva debe de tener la estructura siguiente: Tema_Fecha. Ejemplo: Requisitos_iniciales_23ene2019
 
 
