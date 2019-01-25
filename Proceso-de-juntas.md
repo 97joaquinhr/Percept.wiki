@@ -58,7 +58,7 @@ En el documento también debe de estar presente la hora de inicio y la hora de f
 6. Los archivos generados, el plan de junta, la minuta, y el audio, deben de ser subidos a una carpeta nueva dentro de la carpeta llamada Juntas, dentro de la carpeta correspondiente a cada proyecto. El nombre de la carpeta nueva debe de tener la estructura siguiente: Número_Tema_Fecha. Ejemplo: 1_Requisitos_iniciales_23ene2019
 
 
-Por otra parte, después de cada semana se generará una relación gráfica de los tiempos estimados contra los reales en torno a la cantidad de temas tratados, se gestionará alrededor de una rúbrica de 5 puntos:
+Por otra parte, después de cada semana se generará una relación gráfica de los tiempos estimados contra los reales en torno a la cantidad de temas tratados, se gestionará alrededor de una rúbrica de 4 puntos:
 
          * Ideal: Dentro de un rango de 0-20% de error de estimación.
          * Mejorable: Dentro de un rango de 20-30% de error de estimación.
