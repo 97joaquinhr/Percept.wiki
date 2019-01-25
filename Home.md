@@ -22,6 +22,14 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 1. [Guía para agregar una página nueva al Wiki](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-agregar-p%C3%A1gina-nueva-a-Wiki)
 2. [Guía para control de cambios en Wiki](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-Control-de-Cambios-Wiki)
 ## Guía para Drive
+1. [Guia para control de cambios]()
+***
+
+# Formatos
+1. [Formato para página Wiki]()
+2. [Formato para minutas](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns)
+3. [Formato para juntas](https://drive.google.com/open?id=1l_y8MCPQlVNLaAjBexZnIl9Ll_wg2LHbgAIoYS_-Edk)
+
 ***
 
 # Políticas
