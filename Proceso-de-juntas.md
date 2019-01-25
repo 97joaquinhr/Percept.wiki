@@ -64,3 +64,6 @@ Por otra parte, después de cada semana se generará una relación gráfica de l
          * Mejorable: Dentro de un rango de 20-30% de error de estimación.
          * Irreal: Dentro de un rango de 30-50% de error de estimación.
          * Crítico: Rango mayor a 50% de error de estimación.
+
+***
+Revisión aprobada por Joaquín
