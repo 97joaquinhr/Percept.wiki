@@ -25,3 +25,4 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Políticas
+1. [Políticas de limpieza](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Limpieza)
