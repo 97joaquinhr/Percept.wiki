@@ -1,1 +1,1 @@
-Revisión aprobada por Joaquín
+Wiki de Percept
