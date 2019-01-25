@@ -13,4 +13,8 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 
 # Procesos
 1. [Proceso para juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
+***
+
+# Guía
+1. [Guía para agregar una página nueva al Wiki]()
 2. [Guía para control de cambios en Wiki](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-Control-de-Cambios-Wiki)
