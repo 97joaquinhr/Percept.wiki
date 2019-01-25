@@ -1,4 +1,5 @@
 El motivo de este proceso es orientar al equipo durante la definición, ejecución y cierre de una junta de relevancia para el departamento, estas juntas pueden incluir maestros, socios-formadores y alumnos.
+Nuestro objetivo por medio del proceso descrito a continuación es mejorar la eficiencia de nuestros tiempos de junta.
 Dentro de la siguiente [carpeta](https://drive.google.com/open?id=1Qe_PEqs5NQ6OmWW26_BD-4B1-4QZh_DV) se encuentran las plantillas necesarias para seguir el proceso aquí redactado.
 
 Pasos a seguir para completar el proceso:
@@ -25,10 +26,14 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
 
 2. Se debe agendar la junta con los interesados. La forma para llevar a cabo este paso queda a la discreción del equipo. Se recomienda hacerlo a través de un servicio de mensajería instantánea, por ejemplo WhatsApp.
 3. Crear un evento en un calendario virtual, haciéndoles llegar la invitación a los interesados.
-4. Llevar a cabo la junta y llenar una [minuta](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns). Dentro de esta plantilla se encuentran las siguientes secciones:
+4. Llevar a cabo la junta y llenar una [minuta](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns) esta deberá tener asignado un responsable. Dentro de esta plantilla se encuentran las siguientes secciones:
+        * Responsable:
+              
+                Persona designada a tomar la minuta
+
 	* Presentes
 
-		Se espera una lista de las personas qeu están presentes durante la junta.
+		Se espera una lista de las personas que están presentes durante la junta.
 	* Notas
 
 		En esta sección se pueden escribir notas necesarias para hacer referencia a ellas en el futuro.
@@ -42,5 +47,13 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
 
 		Se espera una lista de acuerdos que se hagan con el socio-formador o los maestros. También se espera una firma al fin del documento para concretar los acuerdos y hacerlos formales.
 En el documento también debe de estar presente la hora de inicio y la hora de fin de la junta.
-5. Durante la junta es necesario grabar con un celular el audio y las conversaciones para referencias futuras.
+5. Durante la junta es necesario grabar con un celular el audio y las conversaciones para referencias futuras, el equipo previamente deberá acordar el responsable de realizar esta tarea.
 6. Los archivos generados, el plan de junta, la minuta, y el audio, deben de ser subidos a una carpeta nueva dentro de la carpeta llamada Juntas, dentro de la carpeta correspondiente a cada proyecto. El nombre de la carpeta nueva debe de tener la estructura siguiente: Tema_Fecha. Ejemplo: Requisitos_iniciales_23ene2019
+
+
+Por otra parte, después de cada semana se generará una relación gráfica de los tiempos estimados contra los reales en torno a la cantidad de temas tratados, se gestionará alrededor de una rúbrica de 5 puntos:
+
+         * Ideal: Dentro de un rango de 0-20% de error de estimación.
+         * Ideal: Dentro de un rango de 0-20% de error de estimación.
+
+                 
