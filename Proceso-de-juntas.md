@@ -27,6 +27,7 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
 2. Se debe agendar la junta con los interesados. La forma para llevar a cabo este paso queda a la discreción del equipo. Se recomienda hacerlo a través de un servicio de mensajería instantánea, por ejemplo WhatsApp.
 3. Crear un evento en un calendario virtual, haciéndoles llegar la invitación a los interesados.
 4. Llevar a cabo la junta y llenar una [minuta](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns) esta deberá tener asignado un responsable. Dentro de esta plantilla se encuentran las siguientes secciones:
+
         * Responsable:
               
                 Persona designada a tomar la minuta
@@ -54,6 +55,8 @@ En el documento también debe de estar presente la hora de inicio y la hora de f
 Por otra parte, después de cada semana se generará una relación gráfica de los tiempos estimados contra los reales en torno a la cantidad de temas tratados, se gestionará alrededor de una rúbrica de 5 puntos:
 
          * Ideal: Dentro de un rango de 0-20% de error de estimación.
-         * Ideal: Dentro de un rango de 0-20% de error de estimación.
+         * Mejorable: Dentro de un rango de 20-30% de error de estimación.
+         * Irreal: Dentro de un rango de 30-50% de error de estimación.
+         * Crítico: Rango mayor a 50% de error de estimación.
 
                  
