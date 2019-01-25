@@ -1,4 +1,4 @@
-**Objetivo:** Controlar el registro de cambios del Wiki para que se siga una configuración correcta de la información que se almacena.
+**Objetivo:** Que los miembros del departamento Percept puedan controlar el registro de cambios del Wiki para que se siga una configuración correcta de la información que se almacena.
 
 ***
 
