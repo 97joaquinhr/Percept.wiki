@@ -1,5 +1,5 @@
 ## Pre-requisito
-* Proceso de obtención de requisitos
+* [Proceso de obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Obtenci%C3%B3n-de-Requisitos)
 
 ## Procedimiento
 1. Presentar formalmente los requisitos al equipo de desarrollo
