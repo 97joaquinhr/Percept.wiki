@@ -1,5 +1,5 @@
 ## Pre-requisitos
- * Proceso de Junta.
+ * [Proceso de Junta.](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
 
 ## Procedimiento
 
