@@ -27,7 +27,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Formatos
-1. [Formato para página Wiki]()
+1. [Formato para página Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-p%C3%A1gina-Wiki)
 2. [Formato para minutas](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns)
 3. [Formato para juntas](https://drive.google.com/open?id=1l_y8MCPQlVNLaAjBexZnIl9Ll_wg2LHbgAIoYS_-Edk)
 
