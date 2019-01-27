@@ -15,3 +15,61 @@ Transformar la percepción de la industria de software a través de proyectos í
 3. Los proyectos que el departamento tenga a su cargo serán entregados en **tiempo, costo y alcance** .
 4. Procurar la **satisfacción** de nuestros clientes.
 5. **Generar valor agregado** a las organizaciones involucradas por medio de una **comunicación constante** que se reflejará en un **producto de software adecuado** .
+
+ <table style="width:100%">
+  <tr>
+    <th>ID Cambio</th>
+    <th>Aprobó</th>
+    <th>Realizó</th>
+    <th>Descripción</th>
+    <th>Razón</th>
+    <th>Tiempo inicial</th>
+    <th>Tiempo final</th>
+    <th>Tiempo total</th>
+    <th>Impacto</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table> 
