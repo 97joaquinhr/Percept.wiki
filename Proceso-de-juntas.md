@@ -64,3 +64,61 @@ Por otra parte, después de cada semana se generará una relación gráfica de l
          * Mejorable: Dentro de un rango de 20-30% de error de estimación.
          * Irreal: Dentro de un rango de 30-50% de error de estimación.
          * Crítico: Rango mayor a 50% de error de estimación.
+
+ <table style="width:100%">
+  <tr>
+    <th>ID Cambio</th>
+    <th>Aprobó</th>
+    <th>Realizó</th>
+    <th>Descripción</th>
+    <th>Razón</th>
+    <th>Tiempo inicial</th>
+    <th>Tiempo final</th>
+    <th>Tiempo total</th>
+    <th>Impacto</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table> 
