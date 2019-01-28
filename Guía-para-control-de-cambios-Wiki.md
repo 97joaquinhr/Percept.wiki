@@ -2,7 +2,7 @@
 ***
 **Pasos**
 1. Editar el documento que se desea.
-2. Para registrar quién aprobó el cambio, se tiene que agregar en la tabla que se encuentra hasta abajo del editor de texto de la página lo siguiente:
+2. Para registrar el cambio realizado correctamente, se tiene que agregar en la tabla que se encuentra hasta abajo del editor de texto de la página lo siguiente:
 * ID Cambio: Puede ser el ID del requisito funcional o ID del documento que se está cambiando.
 * Aprobó: Es el nombre de la persona que aprobó el cambio.
 * Realizó: Es el nombre de la persona que realizó el cambio.
@@ -26,15 +26,15 @@
     <th>Impacto</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>GW1</td>
+    <td>Joaquin Herrera</td>
+    <td>Jorge Niño</td>
+    <td>Correciones de instrucciones.</td>
+    <td>No se entendía bien el texto.</td>
+    <td>7:00</td>
+    <td>7:09</td>
+    <td>9 min</td>
+    <td>Solo este documento.</td>
   </tr>
   <tr>
     <td></td>
