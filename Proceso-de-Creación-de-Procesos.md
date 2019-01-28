@@ -20,4 +20,4 @@
 8. Definir métricas y evidencias para evaluar el proceso definido.
 9. Asignar e identificar al encargado de ser "dueño del proceso".
 10. Capacitar e informar a los involucrados del proceso definido.
-11. Anexar el proceso definido a la wiki empleando la siguiente plantilla.
+11. Anexar el proceso definido a la wiki empleando la siguiente [plantilla](https://github.com/97joaquinhr/Percept/wiki/Formato-p%C3%A1gina-Wiki).
