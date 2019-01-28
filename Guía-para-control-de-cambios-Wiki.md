@@ -3,6 +3,8 @@
 **Pasos**
 1. Editar el documento que se desea.
 2. Para registrar el cambio realizado correctamente, se tiene que agregar en la tabla que se encuentra hasta abajo del editor de texto de la página lo siguiente:
+
+
      * ID Cambio: Puede ser el ID del requisito funcional o ID del documento que se está cambiando.
      * Aprobó: Es el nombre de la persona que aprobó el cambio.
      * Realizó: Es el nombre de la persona que realizó el cambio.
