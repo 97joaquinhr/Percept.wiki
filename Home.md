@@ -40,6 +40,8 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 3. [Políticas de recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Recreaci%C3%B3n)
 4. [Políticas de reabastecimiento de alimentos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Reabstecimiento-de-Alimentos)
 
+***
+
  <table style="width:100%">
   <tr>
     <th>ID Cambio</th>
