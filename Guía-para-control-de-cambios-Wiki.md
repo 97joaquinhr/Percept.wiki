@@ -3,15 +3,15 @@
 **Pasos**
 1. Editar el documento que se desea.
 2. Para registrar el cambio realizado correctamente, se tiene que agregar en la tabla que se encuentra hasta abajo del editor de texto de la página lo siguiente:
-* ID Cambio: Puede ser el ID del requisito funcional o ID del documento que se está cambiando.
-* Aprobó: Es el nombre de la persona que aprobó el cambio.
-* Realizó: Es el nombre de la persona que realizó el cambio.
-* Descripción: Breve descripción del cambio que se realizó.
-* Razón: Razón por la que se realizó el cambio.
-* Tiempo inicial: Tiempo inicial en el que se realizó el cambio.
-* Tiempo final: Tiempo final en el que se realizó el cambio.
-* Tiempo total: Tiempo total en el que se realizó el cambio.
-* Impacto: Impacto del cambio, puede ser el equipo o los archivos a los que impacta.
+     * ID Cambio: Puede ser el ID del requisito funcional o ID del documento que se está cambiando.
+     * Aprobó: Es el nombre de la persona que aprobó el cambio.
+     * Realizó: Es el nombre de la persona que realizó el cambio.
+     * Descripción: Breve descripción del cambio que se realizó.
+     * Razón: Razón por la que se realizó el cambio.
+     * Tiempo inicial: Tiempo inicial en el que se realizó el cambio.
+     * Tiempo final: Tiempo final en el que se realizó el cambio.
+     * Tiempo total: Tiempo total en el que se realizó el cambio.
+     * Impacto: Impacto del cambio, puede ser el equipo o los archivos a los que impacta.
 3. Guardar los cambios al presionar **Save Page**.
  <table style="width:100%">
   <tr>
