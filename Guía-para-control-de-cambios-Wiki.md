@@ -29,7 +29,7 @@
     <td>GW1</td>
     <td>Joaquin Herrera</td>
     <td>Jorge Niño</td>
-    <td>Correciones de instrucciones.</td>
+    <td>Correcciones de instrucciones.</td>
     <td>No se entendía bien el texto.</td>
     <td>7:00</td>
     <td>7:09</td>
