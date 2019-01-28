@@ -10,7 +10,7 @@
 
 ## Procedimiento
 
-1. Compartir con los interesados la necesidad de estandarizar una práctica común por medio de una _junta_.
+1. Compartir con los interesados la necesidad de estandarizar una práctica común por medio de una [junta](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas).
 2. En caso de ser aceptada la necesidad de un proceso, se definirá el objetivo del mismo.
 3. Se investigará si existe algún proceso ya creado que solucione el problema, en fuentes de apoyo (Libros, profesores, consultores o alumnos de Semestres I pasados), de ser así, adaptarlo al departamento.
 4. Definir pre-requisitos del proceso.
