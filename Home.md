@@ -11,6 +11,14 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 
 ***
 
+# Políticas
+1. [Políticas de limpieza](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Limpieza)
+2. [Políticas de seguridad](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Seguridad)
+3. [Políticas de recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Recreaci%C3%B3n)
+4. [Políticas de reabastecimiento de alimentos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Reabstecimiento-de-Alimentos)
+
+***
+
 # Procesos
 1. [Proceso de creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Creaci%C3%B3n-de-Procesos)
 2. [Proceso para juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
@@ -33,14 +41,6 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 1. [Formato para página Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-p%C3%A1gina-Wiki)
 2. [Formato para minutas](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns)
 3. [Formato para juntas](https://drive.google.com/open?id=1l_y8MCPQlVNLaAjBexZnIl9Ll_wg2LHbgAIoYS_-Edk)
-
-***
-
-# Políticas
-1. [Políticas de limpieza](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Limpieza)
-2. [Políticas de seguridad](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Seguridad)
-3. [Políticas de recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Recreaci%C3%B3n)
-4. [Políticas de reabastecimiento de alimentos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Reabstecimiento-de-Alimentos)
 
 ***
 
