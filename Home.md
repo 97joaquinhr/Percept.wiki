@@ -12,10 +12,11 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Procesos
-1. [Proceso de Creacion de Procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Creaci%C3%B3n-de-Procesos)
+1. [Proceso de creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Creaci%C3%B3n-de-Procesos)
 2. [Proceso para juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
 3. [Proceso de obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Obtenci%C3%B3n-de-Requisitos)
 4. [Proceso de validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Validaci%C3%B3n-y-Aprobaci%C3%B3n-de-Requisitos)
+5. [Proceso de control de cambios]()
 
 ***
 
@@ -56,15 +57,15 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
     <th>Impacto</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>H1</td>
+    <td>Joaquín Herrera</td>
+    <td>Jorge Niño</td>
+    <td>Agregar espacio para proceso de control de cambios</td>
+    <td>Tener un botón donde agregar link de control de cambios</td>
+    <td>5:03</td>
+    <td>5:04</td>
+    <td>1 min</td>
+    <td>Home del Wiki</td>
   </tr>
   <tr>
     <td></td>
