@@ -68,15 +68,15 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
     <td>Home del Wiki</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>H2</td>
+    <td>Manuel Garcia</td>
+    <td>Francisco Palacios</td>
+    <td>Acomodo de Politicas</td>
+    <td>Necesario para comunicar correctamente nuestras ideas</td>
+    <td>5:57</td>
+    <td>5:58</td>
+    <td>1 min</td>
+    <td>Home de la Wiki</td>
   </tr>
   <tr>
     <td></td>
