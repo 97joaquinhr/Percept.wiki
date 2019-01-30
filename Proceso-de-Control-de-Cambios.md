@@ -10,7 +10,7 @@
 2. Editar el documento.
 3. Categorizar el cambió que se realizó:
     * **Cambio mínimo:** 
-        * Se tiene que informar a 2 o nadie del departamento. 
+        * Se tiene que informar a 2 o ningún miembro del departamento. 
     * **Cambio mediano:**
         * Se tiene que informar de 3 a 8 miembros del departamento.
     * **Cambio grande:**
