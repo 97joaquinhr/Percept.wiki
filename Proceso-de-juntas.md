@@ -1,8 +1,13 @@
+## Descripción
 El motivo de este proceso es orientar al equipo durante la definición, ejecución y cierre de una junta de relevancia para el departamento, estas juntas pueden incluir maestros, socios-formadores y alumnos.
+***
+## Objetivo
 Nuestro objetivo por medio del proceso descrito a continuación es mejorar la eficiencia de nuestros tiempos de junta.
 Dentro de la siguiente [carpeta](https://drive.google.com/open?id=1Qe_PEqs5NQ6OmWW26_BD-4B1-4QZh_DV) se encuentran las plantillas necesarias para seguir el proceso aquí redactado.
-
-Pasos a seguir para completar el proceso:
+***
+## Pre-requisitos
+Necesidad de una junta.
+## Procedimiento
 1. Llenar la plantilla del [plan de junta](https://drive.google.com/open?id=1l_y8MCPQlVNLaAjBexZnIl9Ll_wg2LHbgAIoYS_-Edk).
 Dentro de esta plantilla se encuentran las siguientes secciones:
 	* Motivo
@@ -64,61 +69,8 @@ Por otra parte, después de cada semana se generará una relación gráfica de l
          * Mejorable: Dentro de un rango de 20-30% de error de estimación.
          * Irreal: Dentro de un rango de 30-50% de error de estimación.
          * Crítico: Rango mayor a 50% de error de estimación.
+## Salida
+Un evento en el calendario, un plan de trabajo, una minuta y una grabación en la carpeta correspondiente.
 
- <table style="width:100%">
-  <tr>
-    <th>ID Cambio</th>
-    <th>Aprobó</th>
-    <th>Realizó</th>
-    <th>Descripción</th>
-    <th>Razón</th>
-    <th>Tiempo inicial</th>
-    <th>Tiempo final</th>
-    <th>Tiempo total</th>
-    <th>Impacto</th>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-</table> 
+## Dueño del proceso
+Francisco Palacios y Maritza Rosales
