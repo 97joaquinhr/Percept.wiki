@@ -8,7 +8,8 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 1. [Misión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#misi%C3%B3n)
 2. [Visión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#visi%C3%B3n)
 3. [Objetivos](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#objetivos-del-departamento)
-
+4. [Valores](https://github.com/97joaquinhr/Percept/wiki/Valores)
+5. [Código de ética](https://docs.google.com/document/d/1oovWth8eIeXfxfdrStqUWbgfeJGRqqoE_vZ15X97jyw/edit?usp=sharing)
 ***
 
 # Políticas
