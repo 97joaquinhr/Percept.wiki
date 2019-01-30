@@ -4,6 +4,7 @@
      * Desmenuzar en pequeños objetivos, con sus tareas para conseguirlo.
      * Estimar tiempos de cada tarea basándose en la fecha limite propuesta.
      * Calendarizar conforme a los estimados.
+     * Definir encargado por tarea.
 
 3. En caso de ser necesario, definir los lugares donde se llevará acabo.
 4. Finalmente describir el por qué del plan en cuestión.
