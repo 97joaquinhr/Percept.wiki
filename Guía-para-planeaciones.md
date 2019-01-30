@@ -7,4 +7,4 @@
 
 3. En caso de ser necesario, definir los lugares donde se llevará acabo.
 4. Finalmente describir el por qué del plan en cuestión.
-5. Acabando se deberá de llenar la [plantilla](https://docs.google.com/document/d/1vE4OpWhnoMn2xSszBhkDlKhXra3UQxAUf-ipk6WltoQ/edit?usp=sharing) anexada.
+5. Acabando se deberá de llenar la [plantilla](https://docs.google.com/document/d/1Bm58nJwTuHuvgcGeuedHwIGuIxLmsfSHG34suI0RG4o/edit#) anexada.
