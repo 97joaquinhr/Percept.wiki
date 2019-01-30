@@ -31,6 +31,13 @@
     * [Drive](https://docs.google.com/document/d/1BRYKJwUqQspsFQigbT9VNa97nIiMC3q6X384JIRRZkY/edit#heading=h.4c6f4btwy6p4)
 7. Se cerrará el documento.
 
+## Auditoría
+
+Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares, estos serán auditados por Configuration Manager para ver si están siguiendo los estándares de cambios.
+
+## Dueño del proceso
+
+**Jorge Niño - Configuration Manager**
     
 
 
