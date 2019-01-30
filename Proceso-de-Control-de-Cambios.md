@@ -14,7 +14,7 @@
     * **Cambio mediano:**
         * Se tiene que informar de 2 a 8 miembros del departamento.
     * **Cambio grande:**
-        * Se tiene que informar de 8 a 18 miembros del departamento.
+        * Se tiene que informar de 9 a 18 miembros del departamento.
 4. Se cambiará el nombre y el header del documento a la versión nueva:
     * Si lo que se cambió en el documento es un cambio mínimo se agregará uno al ultimo número. V1.0.X -> V1.0.(X+1) Por ejemplo: V1.0.0 -> V1.0.1.
     * Si lo que se cambió en el documento es un cambio mediano se agregará uno al número de en medio. V1.X.0 -> V1.(X+1).0 Por ejemplo: V1.0.0 -> V1.1.0.
