@@ -38,7 +38,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ## Guía para Drive
 1. [Guia para control de cambios Drive](https://docs.google.com/document/d/1BRYKJwUqQspsFQigbT9VNa97nIiMC3q6X384JIRRZkY/edit#)
 ## Guía para Datos
-1. [Guia para Datos]()
+1. [Guia para Datos](https://github.com/97joaquinhr/Percept/wiki/Guia-para-Datos)
 ***
 
 # Formatos
