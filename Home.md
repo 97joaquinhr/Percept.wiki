@@ -24,7 +24,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [Proceso para juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
 3. [Proceso de obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Obtenci%C3%B3n-de-Requisitos)
 4. [Proceso de validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Validaci%C3%B3n-y-Aprobaci%C3%B3n-de-Requisitos)
-5. [Proceso de control de cambios]()
+5. [Proceso de control de cambios](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Control-de-Cambios)
 
 ***
 
@@ -47,6 +47,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
  <table style="width:100%">
   <tr>
     <th>ID Cambio</th>
+    <th>Categoría</th>
     <th>Aprobó</th>
     <th>Realizó</th>
     <th>Descripción</th>
@@ -58,6 +59,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
   </tr>
   <tr>
     <td>H1</td>
+    <td>Mínimo</td>
     <td>Joaquín Herrera</td>
     <td>Jorge Niño</td>
     <td>Agregar espacio para proceso de control de cambios</td>
@@ -69,6 +71,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
   </tr>
   <tr>
     <td>H2</td>
+    <td>Mínimo</td>
     <td>Manuel Garcia</td>
     <td>Francisco Palacios</td>
     <td>Acomodo de Politicas</td>
@@ -88,8 +91,10 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
