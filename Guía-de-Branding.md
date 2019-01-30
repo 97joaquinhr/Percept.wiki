@@ -4,7 +4,7 @@
 Este documento sienta los estándares de branding de Percept, define fuente y tamaño de fuente así cómo el logo
 
 ## Objetivo 
-
+Todos los documentos producidos por Percept tengan el mismo estilo y mantengan la imagen del departamento en todo momento
 
 ## Contenido
 **Titulo:** Arial 26
