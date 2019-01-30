@@ -1,5 +1,11 @@
-**Objetivo:** El objetivo de está página es describir el proceso que se seguirá para cambiar un documento o página en Drive y/o Wiki.
+## Descripción  
+En esta página se describe la configuración que se seguirá para llevar el control de cambios.
 ***
+
+## Objetivo 
+El objetivo de está página es describir el proceso que se seguirá para cambiar un documento o página en Drive y/o Wiki.
+***
+
 ## Pre-requisitos
 
 * Tener la necesidad de cambiar un documento, no importa el tamaño del cambio.
