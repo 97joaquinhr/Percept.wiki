@@ -26,10 +26,12 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
     * Si lo que se cambió en el documento es un cambio mediano se agregará uno al número de en medio. V1.X.0 -> V1.(X+1).0 Por ejemplo: V1.0.0 -> V1.1.0.
     * Si lo que se cambió en el documento es un cambio grande se agregará uno al primer número. VX.0.0 -> V(X+1).0.0 Por ejemplo: V1.0.0 -> V2.0.0.
 5. Si no está la tabla de control de cambios se agregará al documento.
-6. Se agregará a la tabla de control de cambios (que se encontrará hasta abajo del documento) los datos necesarios dependiendo si el documento/página a editar es de:
-    * [Wiki](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-Control-de-Cambios-Wiki)
-    * [Drive](https://docs.google.com/document/d/1BRYKJwUqQspsFQigbT9VNa97nIiMC3q6X384JIRRZkY/edit#heading=h.4c6f4btwy6p4)
+6. Se agregará a la tabla de control de cambios (que se encontrará hasta abajo del documento) los datos necesarios dependiendo si el documento/página a editar es de [Drive](https://docs.google.com/document/u/1/d/1BRYKJwUqQspsFQigbT9VNa97nIiMC3q6X384JIRRZkY/edit)
 7. Se cerrará el documento.
+
+## Salida
+
+Se realiza y se registra el cambio.
 
 ## Auditoría
 
