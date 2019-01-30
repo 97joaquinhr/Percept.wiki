@@ -36,8 +36,6 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 3. [Guía de herramientas de trabajo](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-herramientas-de-trabajo)
 4. [Guía de planeación](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones)
 ## Guía para git
-## Guía para Wiki
-1. [Guía para control de cambios en Wiki](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-Control-de-Cambios-Wiki)
 ## Guía para Drive
 1. [Guia para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
 ## Guía para Datos
