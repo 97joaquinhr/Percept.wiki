@@ -29,8 +29,8 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Guías
-## Guía para git
 1. [Guía de Código](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-C%C3%B3digo)
+## Guía para git
 ## Guía para Wiki
 1. [Guía para control de cambios en Wiki](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-Control-de-Cambios-Wiki)
 ## Guía para Drive
