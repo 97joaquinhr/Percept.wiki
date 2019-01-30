@@ -1,7 +1,3 @@
-## Descripción  
-En esta página se describe la configuración que se seguirá para llevar el control de cambios en Wiki.
-***
-
 ## Objetivo 
 El objetivo de está página es describir el proceso que se seguirá para cambiar una página en Wiki.
 ***
