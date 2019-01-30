@@ -10,17 +10,11 @@
 2. Editar el documento.
 3. Categorizar el cambió que se realizó:
     * **Cambio mínimo:** 
-        * Se corrigieron errores ortográficos.
-        * Se cambiaron menos de 100 palabras.
-        * Se cambió una imagen.
-        * Se cambió menos de 33% del documento. 
+        * Se tiene que informar a 2 o nadie del departamento. 
     * **Cambio mediano:**
-        * Se cambiaron más de 100 palabras y menos de 1000. 
-        * Se cambió más de una imagen.
-        * Se cambió menos de 66% del documento pero más de 33%.
+        * Se tiene que informar de 2 a 8 miembros del departamento.
     * **Cambio grande:**
-        * Se cambiaron más de 1000 palabras.
-        * Se cambió más de 66% del documento.
+        * Se tiene que informar de 8 a 18 miembros del departamento.
 4. Se cambiará el nombre y el header del documento a la versión nueva:
     * Si lo que se cambió en el documento es un cambio mínimo se agregará uno al ultimo número. V1.0.X -> V1.0.(X+1) Por ejemplo: V1.0.0 -> V1.0.1.
     * Si lo que se cambió en el documento es un cambio mediano se agregará uno al número de en medio. V1.X.0 -> V1.(X+1).0 Por ejemplo: V1.0.0 -> V1.1.0.
