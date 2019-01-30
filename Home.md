@@ -35,11 +35,9 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [Guía de documentación de arquitectura](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-documentaci%C3%B3n-de-arquitectura)
 3. [Guía de herramientas de trabajo](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-herramientas-de-trabajo)
 4. [Guía de planeación](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones)
-## Guía para git
-## Guía para Drive
-1. [Guia para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
-## Guía para Datos
-1. [Guia para Datos](https://github.com/97joaquinhr/Percept/wiki/Guia-para-Datos)
+5. [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
+6. [Guía para Datos](https://github.com/97joaquinhr/Percept/wiki/Guia-para-Datos)
+7. [Guía de manejo de riesgos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-manejo-de-riesgos)
 ***
 
 # Formatos
