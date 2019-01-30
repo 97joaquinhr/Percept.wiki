@@ -6,5 +6,5 @@
      * Calendarizar conforme a los estimados.
 
 3. En caso de ser necesario, definir los lugares donde se llevará acabo.
-4. Finalmente describir el propósito del plan en cuestión.
+4. Finalmente describir el por qué del plan en cuestión.
 5. Acabando se deberá de llenar la plantilla anexada.
