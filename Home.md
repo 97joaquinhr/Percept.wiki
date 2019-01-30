@@ -96,7 +96,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
   </tr>
   <tr>
     <td>H4</td>
-    <td>Pequeño</td>
+    <td>Mínimo</td>
     <td>Oscar Lerma</td>
     <td>Jorge Niño</td>
     <td>Cambio de formato de hora 12 a 24</td>
