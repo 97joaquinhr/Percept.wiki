@@ -1,9 +1,9 @@
 ## Descripción  
-En esta página se describe la configuración que se seguirá para llevar el control de cambios.
+En esta página se describe la configuración que se seguirá para llevar el control de cambios Drive.
 ***
 
 ## Objetivo 
-El objetivo de está página es describir el proceso que se seguirá para cambiar un documento o página en Drive y/o Wiki.
+El objetivo de está página es describir el proceso que se seguirá para cambiar un documento o página en Drive.
 ***
 
 ## Pre-requisitos
@@ -40,7 +40,3 @@ Los miembros del Configuration Control Board que son parte de cada equipo tienen
 ## Dueño del proceso
 
 **Jorge Niño - Configuration Manager**
-    
-
-
-
