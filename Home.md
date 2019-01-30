@@ -77,8 +77,8 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
     <td>Francisco Palacios</td>
     <td>Acomodo de Politicas</td>
     <td>Necesario para comunicar correctamente nuestras ideas</td>
-    <td>5:57</td>
-    <td>5:58</td>
+    <td>17:57</td>
+    <td>17:58</td>
     <td>1 min</td>
     <td>Home de la Wiki</td>
   </tr>
@@ -92,6 +92,18 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
     <td>10:01</td>
     <td>10:03</td>
     <td>2 min</td>
+    <td>Home de la Wiki</td>
+  </tr>
+  <tr>
+    <td>H4</td>
+    <td>Pequeño</td>
+    <td>Oscar Lerma</td>
+    <td>Jorge Niño</td>
+    <td>Cambio de formato de hora 12 a 24</td>
+    <td>Evitar confusión de hora de modificación</td>
+    <td>10:26</td>
+    <td>10:30</td>
+    <td>4 min</td>
     <td>Home de la Wiki</td>
   </tr>
   <tr>
