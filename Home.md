@@ -30,6 +30,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 
 # Guías
 ## Guía para git
+1. [Guía de Código](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-C%C3%B3digo)
 ## Guía para Wiki
 1. [Guía para control de cambios en Wiki](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-Control-de-Cambios-Wiki)
 ## Guía para Drive
@@ -81,16 +82,16 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
     <td>Home de la Wiki</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>H3</td>
+    <td>Mediano</td>
+    <td>Joaquín Herrera</td>
+    <td>Francisco Palacios</td>
+    <td>Agregar Guía de Código</td>
+    <td>Tener fácil acceso a la guía</td>
+    <td>10:01</td>
+    <td>10:03</td>
+    <td>2 min</td>
+    <td>Home de la Wiki</td>
   </tr>
   <tr>
     <td></td>
