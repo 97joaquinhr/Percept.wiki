@@ -1,3 +1,6 @@
+## Objetivo
+Aprobar los distintos requisitos identificados y en caso de ser rechazados, modificarlos hasta llegar a un acuerdo con los desarrolladores y stakeholder.
+
 ## Pre-requisito
 * [Proceso de obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Obtenci%C3%B3n-de-Requisitos)
 
@@ -10,60 +13,10 @@
             En caso de que el proveedor de requisitos sea el "dueño del producto",
             la Gestión se encargará de recabar las firmas de acuerdo.
 
- <table style="width:100%">
-  <tr>
-    <th>ID Cambio</th>
-    <th>Aprobó</th>
-    <th>Realizó</th>
-    <th>Descripción</th>
-    <th>Razón</th>
-    <th>Tiempo inicial</th>
-    <th>Tiempo final</th>
-    <th>Tiempo total</th>
-    <th>Impacto</th>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-</table> 
+## Salida
+Documento de aprobación firmado por los responsables respecto a los requisitos.
+
+## Dueño del proceso
+Francisco Palacios.
+
+Alberto Martin.
