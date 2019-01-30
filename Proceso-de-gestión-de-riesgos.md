@@ -18,4 +18,15 @@
 3. Asignar un ID de reconocimiento al riesgo.
 4. Describir de forma clara el riesgo.
 5. Describir claramente las posibles consecuencias.
-6. Estimar la probabilidad de que el riego suceda, dicha escala se encontrara en el rango de 1 a 10, siendo 1 poco probable y 10 muy probable.  
+6. Estimar la probabilidad de que el riego suceda, dicha escala se encontrara en el rango de 1 a 5, siendo 1 poco probable y 5 muy probable.  
+7. Estimar el impacto que puede traer el riego al proyecto, considerando los siguientes estandares:
+   > El rango se calcula en base a los posibles afectados si el riego sucede.
+   * Bajo: De 1 a 3 personas.
+   * Medio: De 4 a 8 personas.
+   * Grave: De 9 a 16 personas.
+   * Muy grave: Todo el departamento y a uno o más de los clientes
+8. Calcular el nivel urgencia de mitigaciíon del riesgo basandose en la siguente table:
+
+9. Describir posibles propuestas de mitigación.
+10. Proponer fecha de reconsideración 
+11. Generar lista de acciones a tomar para la mitigación del riesgo.
