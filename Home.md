@@ -29,6 +29,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 5. [Proceso de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive)
 6. [Proceso de control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki)
 7. [Proceso de Gestión de Riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gestión-de-riesgos)
+8. [Proceso para presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
 
 ***
 
