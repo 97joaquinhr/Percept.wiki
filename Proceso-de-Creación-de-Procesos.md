@@ -1,3 +1,6 @@
+## Objetivo
+Estandarizar la creación de procesos.
+***
 ## Pre-requisitos
 * Práctica común del departamento que al estandarizarla tiene como fin aumentar la eficacia y brindar apoyo.
 * Necesidad de resultados predecibles.
@@ -20,7 +23,12 @@
 8. Definir métricas y evidencias para evaluar el proceso definido.
 9. Asignar e identificar al encargado de ser "dueño del proceso".
 10. Capacitar e informar a los involucrados del proceso definido.
+11. Definir la salida del proceso.
 
 ## Salida
 
 Anexar el proceso definido a la wiki empleando la siguiente [plantilla]().
+
+## Dueño del Proceso
+
+Joaquín Herrera Ramos
