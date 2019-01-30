@@ -27,7 +27,7 @@ Estandarizar la creación de procesos.
 
 ## Salida
 
-Anexar el proceso definido a la wiki empleando la siguiente [plantilla]().
+Anexar el proceso definido a la wiki empleando la siguiente [plantilla](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso).
 
 ## Dueño del Proceso
 
