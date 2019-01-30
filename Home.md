@@ -28,7 +28,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 4. [Proceso de validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Validaci%C3%B3n-y-Aprobaci%C3%B3n-de-Requisitos)
 5. [Proceso de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive)
 6. [Proceso de control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki)
-7. [Proceso de Clasificación de Riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-clasificaci%C3%B3n-de-riesgos)
+7. [Proceso de Gestión de Riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gestión-de-riesgos)
 
 ***
 
