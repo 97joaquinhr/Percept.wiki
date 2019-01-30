@@ -1,6 +1,11 @@
-**Objetivo:** El objetivo es que los miembros del departamento Percept puedan controlar el registro de cambios del Wiki para que se siga una configuración correcta de la información que se almacena.
-***
-**Pasos**
+###Guía para control de cambios Wiki
+
+##Objetivo: 
+
+El objetivo es que los miembros del departamento Percept puedan controlar el registro de cambios del Wiki para que se siga una configuración correcta de la información que se almacena.
+
+##Pasos:
+
 1. Editar el documento que se desea.
 2. Para registrar el cambio realizado correctamente, se tiene que agregar en la tabla que se encuentra hasta abajo del editor de texto de la página lo siguiente:
 
