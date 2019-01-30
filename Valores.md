@@ -1,4 +1,4 @@
-* Empatia
+* Empatía
 * Honestidad
 * Humildad
 * Respeto
