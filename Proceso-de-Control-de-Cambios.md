@@ -12,7 +12,7 @@
     * **Cambio mínimo:** 
         * Se tiene que informar a 2 o nadie del departamento. 
     * **Cambio mediano:**
-        * Se tiene que informar de 2 a 8 miembros del departamento.
+        * Se tiene que informar de 3 a 8 miembros del departamento.
     * **Cambio grande:**
         * Se tiene que informar de 9 a 18 miembros del departamento.
 4. Se cambiará el nombre y el header del documento a la versión nueva:
