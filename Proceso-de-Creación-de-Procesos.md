@@ -1,6 +1,3 @@
-## Descripción
-Este proceso ayuda a crear procesos para el departamento.
-***
 ## Objetivo
 Estandarizar la creación de procesos.
 ***
