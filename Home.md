@@ -28,18 +28,18 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 4. [Proceso de validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Validaci%C3%B3n-y-Aprobaci%C3%B3n-de-Requisitos)
 5. [Proceso de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive)
 6. [Proceso de control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki)
-7. [Proceso de Gestión de Riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gestión-de-riesgos)
+7. [Proceso de gestión de riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gestión-de-riesgos)
 8. [Proceso para presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
 
 ***
 
 # Guías
-1. [Guía de Código](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-C%C3%B3digo)
+1. [Guía de código](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-C%C3%B3digo)
 2. [Guía de documentación de arquitectura](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-documentaci%C3%B3n-de-arquitectura)
 3. [Guía de herramientas de trabajo](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-herramientas-de-trabajo)
 4. [Guía de planeación](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones)
 5. [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
-6. [Guía para Datos](https://github.com/97joaquinhr/Percept/wiki/Guia-para-Datos)
+6. [Guía para datos](https://github.com/97joaquinhr/Percept/wiki/Guia-para-Datos)
 7. [Guía de manejo de riesgos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-manejo-de-riesgos)
 ***
 
