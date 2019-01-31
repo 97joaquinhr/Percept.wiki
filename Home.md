@@ -18,7 +18,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [Políticas de seguridad](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Seguridad)
 3. [Políticas de recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Recreaci%C3%B3n)
 4. [Políticas de reabastecimiento de alimentos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Reabstecimiento-de-Alimentos)
-
+5. [Políticas de toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Politica-de-Toma-de-Decisiones)
 ***
 
 # Procesos
