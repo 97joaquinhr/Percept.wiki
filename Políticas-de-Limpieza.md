@@ -1,10 +1,10 @@
 ### Políticas de Limpieza
 El objetivo de estas políticas es mantener un espacio de trabajo y de juego limpios, para optimizar el uso de los mismos y cumplir con estándares de higiene y convivencia sana.
 
-Se define dos areas de trabajo en el departamento:
-* Área de Juegos (Área inferior del departamento con mesa de ping-pong)
-* Área de Trabajo (Área superior con mesas y sillas de trabajo)
+Se define dos áreas en el departamento:
+* Área de Juegos (Área trasera del departamento con mesa de ping-pong)
+* Área de Trabajo (Área frontal con mesas y sillas de trabajo)
 
-Para que el para el area de trabajo se vea libre de derrames, use de botellas y termo.
+Cuando se despeje un area (Juegos/Trabajo), se espera que los miembros involucrados dejen el área de trabajo libre de basura o derrame.
 
-Cuando se despeje un area (Juegos/Trabajo), se espera que los miembros involucrados dejen el area de trabajo libre de basura o derrame.
+Si se usa una de las dos áreas es necesario dejarla como se encontró.
