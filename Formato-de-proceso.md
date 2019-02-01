@@ -4,9 +4,12 @@ Objetivo del proceso
 ***
 ## Pre-requisitos
 Entrada del proceso.
+***
 ## Procedimiento
 Lista enumerada de pasos para cumplir con el proceso.
+***
 ## Salida
 Resultado esperado del proceso
+***
 ## Dueño del proceso
 Aquí se asigna un encargado para el proceso.
