@@ -1,4 +1,4 @@
-##Descripción
+## Descripción
 Definición del formato de nombre de tablas, atributos y valores
 ***
 
