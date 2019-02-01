@@ -1,3 +1,7 @@
+## Descripción
+En este documento se describe el proceso que se tiene que seguir para registrar cambios al editar documentos de Drive.
+***
+
 ## Objetivo 
 El objetivo de está página es describir el proceso que se seguirá para cambiar un documento o página en Drive.
 ***
