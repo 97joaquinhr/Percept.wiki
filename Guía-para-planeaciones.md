@@ -1,3 +1,10 @@
+## Descripción
+Muestra la guía para planeación de un plazo determinado
+***
+## Objetivo
+Mostrar al departamento el formato de planeación para su uso
+***
+## Contenido
 1. Definir el objetivo a alcanzar.
 2. Describir en forma de pasos cómo llegar al objetivo a cumplir.
 
