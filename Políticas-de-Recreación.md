@@ -1,6 +1,8 @@
 ## Objetivo
 Es importante un espacio de recreación para mantener al equipo motivado, sin embargo es necesario respetar el espacio y horario para uso del área de juegos del departamento. 
 ***
+
+## Contenido
 - Para el uso de la mesa de ping-pong:
     - Existirá una fila por la cual los jugadores deberán de esperar su turno para poder hacer uso de la mesa de ping-pong.
     - Al finalizar una partida, el perdedor de la misma deberá de ceder su lugar al siguiente jugador en fila. 
