@@ -10,6 +10,8 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 
 * Tener la necesidad de cambiar un documento, no importa el tamaño del cambio.
 
+***
+
 ## Procedimiento
 
 1. Se clonará el documento para guardar la versión previa a la edición.
@@ -29,13 +31,19 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 6. Se agregará a la tabla de control de cambios (que se encontrará hasta abajo del documento) los datos necesarios dependiendo si el documento/página a editar es de [Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
 7. Se cerrará el documento.
 
+***
+
 ## Salida
 
 Se realiza y se registra el cambio.
 
+***
+
 ## Auditoría
 
 Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares, estos serán auditados por Configuration Manager para ver si están siguiendo los estándares de cambios.
+
+***
 
 ## Dueño del proceso
 
