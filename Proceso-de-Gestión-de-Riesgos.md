@@ -6,6 +6,8 @@ El objetivo de está página es describir el proceso que se seguirá para la cla
 * Identificar la fase de vida en la que se encuentra el proyecto.
 * Haber identificado riesgos 
 
+***
+
 ## Procedimiento
 
 1. Se identificara a que tipo de fuente pertenece el riesgo (Interna / Externa) 
@@ -31,10 +33,10 @@ El objetivo de está página es describir el proceso que se seguirá para la cla
 9. Describir posibles propuestas de mitigación.
 10. Proponer fecha de reconsideración 
 11. Generar lista de acciones a tomar para la mitigación del riesgo.
-
+***
 ## Salida
 Análisis y documento de gestión de riesgos en base a esta [plantilla](https://docs.google.com/spreadsheets/d/16j5hDc_tU_DJpc0-jOZz0uO0lhiji7AhzbPvSIJN4JQ/edit#gid=0).
-
+***
 ## Dueño del proceso
 Ángel Peña.
 
