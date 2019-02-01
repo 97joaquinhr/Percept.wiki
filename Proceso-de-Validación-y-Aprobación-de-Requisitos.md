@@ -1,9 +1,9 @@
 ## Objetivo
 Aprobar los distintos requisitos identificados y en caso de ser rechazados, modificarlos hasta llegar a un acuerdo con los desarrolladores y stakeholder.
-
+***
 ## Pre-requisito
 * [Proceso de obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Obtenci%C3%B3n-de-Requisitos)
-
+***
 ## Procedimiento
 1. Presentar formalmente los requisitos al equipo de desarrollo
 2. El equipo de desarrollo analizará el impacto de los requisitos solicitados conforme a la métrica "factible-viable"
@@ -12,10 +12,10 @@ Aprobar los distintos requisitos identificados y en caso de ser rechazados, modi
 
             En caso de que el proveedor de requisitos sea el "dueño del producto",
             la Gestión se encargará de recabar las firmas de acuerdo.
-
+***
 ## Salida
 Documento de aprobación firmado por los responsables respecto a los requisitos.
-
+***
 ## Dueño del proceso
 Francisco Palacios.
 
