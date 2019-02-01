@@ -11,6 +11,8 @@ Estandarizar la creación de procesos.
 
       * Si la práctica es aislada o particular no sería recomendable.
 
+***
+
 ## Procedimiento
 
 1. Compartir con los interesados la necesidad de estandarizar una práctica común por medio de una [junta](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas).
@@ -25,9 +27,13 @@ Estandarizar la creación de procesos.
 10. Capacitar e informar a los involucrados del proceso definido.
 11. Definir la salida del proceso.
 
+***
+
 ## Salida
 
 Anexar el proceso definido a la wiki empleando la siguiente [plantilla](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso).
+
+***
 
 ## Dueño del Proceso
 
