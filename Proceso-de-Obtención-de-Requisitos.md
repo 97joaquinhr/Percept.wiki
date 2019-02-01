@@ -1,9 +1,9 @@
 ## Objetivo
 Definir una práctica concisa por medio de la cual podamos obtener los requerimientos de un proyecto.
-
+***
 ## Pre-requisitos
  * [Proceso de Junta.](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
-
+***
 ## Procedimiento
 
 1. Establecer claramente los criterios para distinguir proveedores de requisitos
@@ -15,10 +15,10 @@ Definir una práctica concisa por medio de la cual podamos obtener los requerimi
 7. Realizar diagramas de alto nivel respecto a las interacciones de necesidades con roles, por ejemplo: Historias de Usuario o Diagramas de Casos de Uso.
 8. Priorizar los productos generados en el paso anterior con base a los intereses acordados entre los líderes respectivos.
 9. Empaquetar los requisitos conforme al criterio del negocio.
-
+***
 ## Salida
 Paquetes de requisitos respecto al proyecto.
-
+***
 ## Dueño del proceso
 Alberto Martin.
 
