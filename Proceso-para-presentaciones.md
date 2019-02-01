@@ -4,7 +4,7 @@ El objetivo de este proceso es estandarizar las presentaciones que hagamos a nue
 ## Pre-requisitos
 * Evento con hora y asistentes.
 * Necesidad de compartir información.
-
+***
 ## Procedimiento
 1. Identificar a las personas necesarias para la presentación, incluyendo asistentes y ponentes.
 2. Designar a un grupo de personas que serán encargadas de construir la presentación. En este grupo deben de estar los ponentes y quizá los líderes.
@@ -17,11 +17,12 @@ El objetivo de este proceso es estandarizar las presentaciones que hagamos a nue
 9. Realizar los cambios necesarios a la presentación.
 10. Designar a un encargado para soporte técnico de proyector y un encargado para la minuta de la retroalimentación.
 11. Calcular el tiempo de la presentación y la retroalimentación para avisar a los interesados.
+***
 ## Salida
 * Presentación en Drive
 * Encargado técnico
 * Encargado de minuta
 * Mensajes informando a los interesados de la duración de la presentación
-
+***
 ## Dueño del proceso
 Joaquín Herrera Ramos
