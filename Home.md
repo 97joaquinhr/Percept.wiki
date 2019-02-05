@@ -52,4 +52,4 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Estándares
-1. [Finalización de requisitos funcionales] (https://github.com/97joaquinhr/Percept/wiki/Finalizaci%C3%B3n-de-requisitos-funcionales)
+1. [Finalización de requisitos funcionales](https://github.com/97joaquinhr/Percept/wiki/Finalizaci%C3%B3n-de-requisitos-funcionales)
