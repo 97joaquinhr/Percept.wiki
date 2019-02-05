@@ -50,3 +50,6 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 4. [Formato para tabla de cambios](https://docs.google.com/document/d/1adSSM1R9akIkERP9l_7O0JEntWnrYqzkWZj8W8Uge20/edit)
 5. [Formato de proceso](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso)
 ***
+
+# Estándares
+1.
