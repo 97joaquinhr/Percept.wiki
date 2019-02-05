@@ -15,4 +15,4 @@ Mostrar al departamento el formato de planeación para su uso
 
 3. En caso de ser necesario, definir los lugares donde se llevará acabo.
 4. Finalmente describir el por qué del plan en cuestión.
-5. Acabando se deberá de llenar la [plantilla](https://docs.google.com/document/d/1Bm58nJwTuHuvgcGeuedHwIGuIxLmsfSHG34suI0RG4o/edit#) anexada.
+5. Acabando se deberá de llenar la [plantilla](https://docs.google.com/document/d/1TQJD7sErNdklVjDCDqgYJrYeyN5CtV48qR2oMT15hl4/edit#) anexada.
