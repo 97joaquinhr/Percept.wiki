@@ -34,6 +34,7 @@ Se sugiere que, si el riesgo es:
         4. Se discutirán diferentes acciones que se pueden tomar para solucionar el riesgo.
         5. Se elegirá la solución más conveniente.
         6. El riesgo deberá ser mitigado.
+        7. Se tendrá un plan de contingencia en caso de que el plan de mitigación falle.
 
 *Muy grave:*
 
@@ -42,5 +43,6 @@ Se sugiere que, si el riesgo es:
         3. En caso de que resulte conveniente, se  discutirán las formas en las que se puede mitigar o resolver el riesgo.
         4. Si se llega a la conclusión de que el cliente debe estar informado se organizará una junta con los involucrados y se propondrán las soluciones a los clientes.
         5. Se elegirá el escenario más conveniente para los implicados solucionando el riesgo sin repercusiones. Se buscarán maneras efectivas de mitigarlo.
+        6. Se tendrá un plan de contingencia en caso de que el plan de mitigación falle.
 
 **Si algún riesgo genera repercusiones (Más riesgos) se deberá repetir el proceso hasta que los riesgos se vean mitigados o solucionados por completo.**
