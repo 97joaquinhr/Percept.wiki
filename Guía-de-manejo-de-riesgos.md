@@ -16,7 +16,7 @@ Se sugiere que, si el riesgo es:
         1. Proponer soluciones de manera individual.
         2. Analizar las soluciones propuestas con los miembros afectados.
         3. Elegir la solución más conveniente para los implicados.
-        4. El riesgo deberá ser eliminado sin repercusiones.
+        4. El riesgo deberá ser mitigado.
 
 *Medio*:
 
@@ -25,7 +25,7 @@ Se sugiere que, si el riesgo es:
         3. Si el tipo de riesgo cae en la responsabilidad de algún miembro que cuenta con un rol CMMI, es obligatorio que asista a la junta.
         4. Analizar las soluciones propuestas con los miembros afectados llevando a cabo una discusión argumentada sobre las diferentes acciones que se pueden tomar para mitigar el riesgo.
         5. Se elegirá la solución más conveniente.
-        6. El riesgo deberá ser eliminado sin repercusiones.
+        6. El riesgo deberá ser mitigado.
 *Grave*:
 
         1. Si el tipo de riesgo cae en la responsabilidad de algún miembro que cuenta con un rol CMMI. Es obligatorio que asista a la junta.
@@ -33,7 +33,7 @@ Se sugiere que, si el riesgo es:
         3. Es necesario que al menos un PM asista a la junta convocada.
         4. Se discutirán diferentes acciones que se pueden tomar para solucionar el riesgo.
         5. Se elegirá la solución más conveniente.
-        6. El riesgo deberá ser eliminado sin repercusiones.
+        6. El riesgo deberá ser mitigado.
 
 *Muy grave:*
 
@@ -41,6 +41,6 @@ Se sugiere que, si el riesgo es:
         2. En la junta se hablará sobre las consecuencias que puede tener no solucionar el riesgo y sobre cómo podría disminuir la probabilidad de que suceda o el impacto del mismo.
         3. En caso de que resulte conveniente, se  discutirán las formas en las que se puede mitigar o resolver el riesgo.
         4. Si se llega a la conclusión de que el cliente debe estar informado se organizará una junta con los involucrados y se propondrán las soluciones a los clientes.
-        5. Se elegirá el escenario más conveniente para los implicados solucionando el riesgo sin repercusiones. En caso de que no sea viable solucionarlo, se buscarán maneras efectivas de mitigarlo.
+        5. Se elegirá el escenario más conveniente para los implicados solucionando el riesgo sin repercusiones. Se buscarán maneras efectivas de mitigarlo.
 
 **Si algún riesgo genera repercusiones (Más riesgos) se deberá repetir el proceso hasta que los riesgos se vean mitigados o solucionados por completo.**
