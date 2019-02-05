@@ -21,8 +21,8 @@ Se sugiere que, si el riesgo es:
 *Medio*:
 
         1. Es necesario avisar a un PM del riesgo existente.
-        2. Si el tipo de riesgo cae en la responsabilidad de algún miembro que cuenta con un rol CMMI, es obligatorio que asista a la junta.
-        3. Se convocará a una junta con el equipo del proyecto que presenta el riesgo.
+        2. Se convocará a una junta con el equipo del proyecto que presenta el riesgo.
+        3. Si el tipo de riesgo cae en la responsabilidad de algún miembro que cuenta con un rol CMMI, es obligatorio que asista a la junta.
         4. Analizar las soluciones propuestas con los miembros afectados llevando a cabo una discusión argumentada sobre las diferentes acciones que se pueden tomar para mitigar el riesgo.
         5. Se elegirá la solución más conveniente.
         6. El riesgo deberá ser eliminado sin repercusiones.
