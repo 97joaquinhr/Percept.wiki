@@ -2,11 +2,11 @@
 Lista de los criterios a cumplir para marcar un requisito funcional como finalizado
 ***
 
-##Objetivo
+## Objetivo
 Mantener coherencia dentro de Percept para tener estándares de criterios a cumplir para finalizar un requisito funcional
 ***
 
-##Contenido
+## Contenido
 Cada requisito funcional de cualquier proyecto llevado a cabo por Percept deberá cumplir con los siguientes criterios en el orden enlistado para poder ser marcado como finalizado y aprobado. Un criterio no podrá ser cumplido si los anteriores no lo han sido:
 
 1. Los casos de prueba están codificados y pasa todas las pruebas definidas
