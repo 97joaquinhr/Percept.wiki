@@ -27,7 +27,7 @@ Se sugiere que, si el riesgo es:
 *Muy grave:*
 
         1. Se informará a al menos un PM del riesgo identificado. 
-        2. Se convocará a una junta con el equipo del proyecto que presenta el riesgo.
-        3. El riesgo deberá ser tomado por un responsable (opcional o el encargado del área), el cual, por medio de un asesoramiento con los involucrados y afectados establecerá un plan de mitigación y/o contingencia.
+        2. El riesgo deberá ser tomado por un responsable (opcional o el encargado del área), el cual, por medio de un asesoramiento con los involucrados y afectados establecerá un plan de mitigación y/o contingencia.
+        3. Se convocará a una junta con el equipo del proyecto que presenta el riesgo.
 
 **Si algún riesgo genera repercusiones (Más riesgos) se deberá repetir el proceso hasta que los riesgos se vean mitigados o solucionados por completo.**
