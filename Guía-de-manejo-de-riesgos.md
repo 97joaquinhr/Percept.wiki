@@ -20,8 +20,8 @@ Se sugiere que, si el riesgo es:
 
 *Medio/ Grave*:
 
-        1. Se convocará a una junta con el equipo del proyecto que presenta el riesgo.
-        2. El riesgo deberá ser tomado por un responsable (opcional o el encargado del área), el cual, por medio de un asesoramiento con los involucrados y afectados establecerá un plan de mitigación y/o contingencia.
+        1. El riesgo deberá ser tomado por un responsable (opcional o el encargado del área), el cual, por medio de un asesoramiento con los involucrados y afectados establecerá un plan de mitigación y/o contingencia.
+        2. Se convocará a una junta con el equipo del proyecto que presenta el riesgo.
         
 
 *Muy grave:*
