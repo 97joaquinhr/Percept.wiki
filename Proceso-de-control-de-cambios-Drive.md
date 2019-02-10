@@ -29,13 +29,22 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
     * Si lo que se cambió en el documento es un cambio grande se agregará uno al primer número. VX.0.0 -> V(X+1).0.0 Por ejemplo: V1.0.0 -> V2.0.0.
 5. Si no está la tabla de control de cambios se agregará al documento.
 6. Se agregará a la tabla de control de cambios (que se encontrará hasta abajo del documento) los datos necesarios dependiendo si el documento/página a editar es de [Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
-7. Se cerrará el documento.
+7. El que realizó el cambio tendrá que ir a la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0)
+8. Se modificará la información correspondiente al documento cambiado:
+* **ID Documento:** Identificador único del documento. (No se debe cambiar)
+* **Fecha de creación:** Fecha de creación del documento. (No se debe cambiar)
+* **Versión actual:** Versión actual funcional del documento. Nueva versión del documento.
+* **Link a versión actual:** URL a la versión actual funcional del documento.
+* **Versión previa:** Versión previa del documento editado.
+* **Link a versión previa: URL a la versión previa del documento editado.
+9. Se cerrará el documento.
+10. Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0)
 
 ***
 
 ## Salida
 
-Se realiza y se registra el cambio.
+Se realiza y se registra el cambio tanto en el documento editado como en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 
 ***
 
