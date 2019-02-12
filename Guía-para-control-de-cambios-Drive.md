@@ -1,7 +1,3 @@
-## Descripción
-En este documento se describe de manera detallada como llenar la tabla de cambios de Drive.
-***
-
 ## Objetivo
  El objetivo es que los miembros del departamento Percept puedan controlar el registro de cambios del Wiki para que se siga una configuración correcta de la información que se almacena.
 ***
