@@ -12,7 +12,7 @@ dependiendo si es un documento que concierne a todo el departamento o a un equip
 ## Procedimiento
 
 1. Crear el documento en Drive.
-2. Editar el documento.
+2. Editar el documento con la plantilla indicada.
 3. Registar el documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 4. Si el documento pertenece a un proyecto nuevo se agregará una hoja nueva al documento con el nombre del proyecto y se le asignará un color azul. 
 5. Se agregará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) a la hoja nueva.
