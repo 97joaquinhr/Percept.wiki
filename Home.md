@@ -35,6 +35,8 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 7. [Proceso de gestión de riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gestión-de-riesgos)
 8. [Proceso para presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
 9. [Proceso para creación de documentos en Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-creaci%C3%B3n-de-documentos-en-Drive)
+10. [Proceso de resolución de conflictos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Resoluci%C3%B3n-de-Conflictos)
+11. [Proceso de Selección de Proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Selecci%C3%B3n-de-Proyectos)
 ***
 
 # Guías
@@ -45,6 +47,8 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 5. [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
 6. [Guía para datos](https://github.com/97joaquinhr/Percept/wiki/Guia-para-Datos)
 7. [Guía de manejo de riesgos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-manejo-de-riesgos)
+8. [Guía de Control de Cambios](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Wiki)
+9. [Guía de Branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Branding)
 ***
 
 # Formatos
