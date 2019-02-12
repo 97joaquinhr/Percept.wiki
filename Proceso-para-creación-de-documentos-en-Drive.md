@@ -15,7 +15,7 @@ dependiendo si es un documento que concierne a todo el departamento o a un equip
 2. El nombre del documento deberá seguir las siguientes especificaciones, separadas por guion bajo:
     * **ID del documento:** Este será la inicial del nombre del proyecto, si ya existe se tomarán 2 iniciales. Si es del departamento el ID será D## donde ## será el número del documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
     *  **Versión del documento:** Ya que es la inicial será V1.0.0.
-    *  **Nombre del documento: ** Nombre asignado al documento.
+    *  **Nombre del documento:** Nombre asignado al documento.
     * Ejemplo: D1_V1.0.0_Tabla Control de Cambios.
 3. Editar el documento con la plantilla indicada.
 4. Registar el documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
