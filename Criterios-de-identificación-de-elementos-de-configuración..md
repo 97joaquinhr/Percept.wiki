@@ -1,7 +1,3 @@
- ## Descripción
-En esta página se describen los criterios que se utilizarán para identificar que productos del departamento serán considerados como elementos de configuración.
-***
-
 ## Objetivo
 Que los miembros del departamento sepan identificar elementos de configuración.
 ***
