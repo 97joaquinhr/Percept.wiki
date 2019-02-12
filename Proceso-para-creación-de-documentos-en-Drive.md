@@ -16,7 +16,8 @@ dependiendo si es un documento que concierne a todo el departamento o a un equip
 3. Registar el documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 4. Si el documento pertenece a un proyecto nuevo se agregará una hoja nueva al documento con el nombre del proyecto y se le asignará un color azul. 
 5. Se agregará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) a la hoja nueva.
-6. Se agregará la información correspondiente a cada columna.
+6. Se agregará el link a la hoja en el indice.
+7. Se agregará la información correspondiente a cada columna.
     * **ID Documento:** Identificador único del documento.
     * **Nombre del Documento:** Nombre asignado al documento. 
     * **Fecha de creación:** Fecha de creación del documento.
@@ -24,8 +25,8 @@ dependiendo si es un documento que concierne a todo el departamento o a un equip
     * **Link a versión actual:** URL al documento nuevo.
     * **Versión previa:** Se dejará en blanco debido a que es la primera versión.
     * **Link a versión previa:** Se dejará en blanco debido a que es la primera versión.
-7. Se cerrará el documento.
-8. Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
+8. Se cerrará el documento.
+9. Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 ***
 
 ## Salida
