@@ -13,11 +13,17 @@ El objetivo de está página es describir el proceso que se seguirá para el pro
 2. Se realiza un Propuesta de Mejora de Proceso (PIP)¸ donde se especifica: 
 * Descripción del problema.
 * Propuesta en el siguiente [formato](https://docs.google.com/document/d/1TTwqMAltpiITWvscEKIakWt9pZ9BLWi_O90c2VCZIxI/edit), en la carpeta [PIP](https://drive.google.com/drive/u/1/folders/1e2_ECb4Nl7Vle03LqlDyOfWDc81kU0t4)
+* **NO** se llena el apartado de "aprobado".
 3. Se cita al dueño de proceso.
 4. Evalúan la propuesta.
 5. Se realizan o no los cambios, tomando en cuenta lo acordado.
-6. Si se realizaran los cambios, se debe de seguir el proceso control de cambios de [wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki).        
-7. Comunicar a los interesados de Proceso.
+6. Si se realizaran los cambios:
+* Se anota un "SI" en el apartado de "aprobado".
+* Se debe de seguir el proceso control de cambios de [wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki).
+
+7. Si **NO** se realizan los cambios:
+* Se anota un "NO" en el apartado de "aprobado".
+8. Comunicar a los interesados de Proceso.
 ***
 
 ## Salida
