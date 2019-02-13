@@ -20,5 +20,7 @@ Concientización del conflicto y acciones a seguir para mitigarlo.
 
 # Dueños del proceso
 Andres Raygadas
+
 Enrique Posada
+
 Oscar Lermo
