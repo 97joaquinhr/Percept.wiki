@@ -52,6 +52,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 7. [Guía de manejo de riesgos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-manejo-de-riesgos)
 8. [Guía de Control de Cambios](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Wiki)
 9. [Guía de Branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Branding)
+10. [Guía de Entorno de Desarrollo Integrado (IDE)](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Entorno-de-Desarrollo-Integrado-(IDE))
 ***
 
 # Formatos
