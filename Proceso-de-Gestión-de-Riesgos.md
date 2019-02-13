@@ -1,5 +1,5 @@
 ## Objetivo
-El objetivo de está página es describir el proceso que se seguirá para la clasificación de riesgos en el proyecto.
+El objetivo de está página es describir el proceso que se seguirá para la clasificación de riesgos en el proyecto. Esto con el fin de identificar, clasificar, mitigar y de ser necesario tener un plan para contener los posibles riesgos en cada proyecto.
 ***
 ## Pre-requisitos
 
@@ -10,35 +10,41 @@ El objetivo de está página es describir el proceso que se seguirá para la cla
 
 ## Procedimiento
 
-1. Se identificara a que tipo de fuente pertenece el riesgo (Interna / Externa) 
-2. Evaluar y clasificar el riesgo dentro de una de las siguiente categorías:
-   * Arquitectura: Aquel que involucre a la estructura, funcionamiento e interacción entre las partes del software. 
-   * Comunicación: Cuando se ven involucrados las relaciones entre los miembros del departamento y/o con el cliente.  
-   * Productividad: Cuando se ve afectado la participación activa de los involucrados en el proyecto, así como su motivación.
-   * Seguridad: Aquel que atente contra la integridad del sistema.
-   * Gestión: Cuando se ve involucrado el planeamiento y la organización, afectando alcanzar uno o varios objetivos.
-   * Normativo: Cuando se ven involucradas situaciones legales 
+1. Se analizarán cuales son los posibles riesgos para cada una de las siguientes categorías, esta identificación la realiza el líder de equipo al que le corresponde la categoría.
+   * De negocio: Cambios significativos en los requisitos del proyecto debido al cambio o transición de prioridades del 
+     negocio. (Product Owner)
+   * De proceso: La implicación de los riesgos al aplicar una técnica fuera del área donde puede ser aplicada o aplicar 
+     una técnica fuera de la zona de confort de un integrante del equipo (Architecture Owner, Team Leader)
+   * Técnico: Aquel que involucre a la estructura, funcionamiento e interacción entre las partes del software. 
+     (Architecture Owner)
+   * Operacional:  Los problemas que conciernen el soporte y desarrollo de la solución para la organización (Team Leader, Product Owner)
+   * Organizacional: Aquello que impide la transformación ágil del equipo (Team Leader) 
+ 
+2. Se identificará a qué tipo de fuente pertenece el riesgo (Interna / Externa)
+   * Interna: Cuando se ven involucrados sólo los miembros del departamento.
+   * Externa: Cuando se ven involucradas personas ajenas al departamento.
 3. Asignar un ID de reconocimiento al riesgo.
 4. Describir de forma clara el riesgo.
 5. Describir claramente las posibles consecuencias.
 6. Estimar la probabilidad de que el riego suceda, dicha escala se encontrara en el rango de 1 a 5, siendo 1 poco probable y 5 muy probable.  
-7. Estimar el impacto que puede traer el riego al proyecto, considerando los siguientes estándares:
-   > El rango se calcula en base a los posibles afectados si él riego sucede.
-   * Bajo: De 1 a 3 personas.
-   * Medio: De 4 a 8 personas.
-   * Grave: De 9 a 16 personas.
-   * Muy grave: Todo el departamento y a uno o más de los clientes
-8. Calcular el nivel urgencia de mitigación del riesgo basándose en la siguiente table:
-
-9. Describir posibles propuestas de mitigación.
-10. Proponer fecha de reconsideración 
-11. Generar lista de acciones a tomar para la mitigación del riesgo.
+7. Estimar el nivel de impacto que puede traer el riesgo al proyecto, este es acordado por el responsable de la categoría del riesgo.
+8. Calcular la magnitud del riesgo basándose en la siguiente tabla:
+   ![Tabla de Urgencia](https://drive.google.com/uc?export=view&id=1Gk-4uMueW6MgEcZtG0V0Yj3xOcdxnnR6)
+9. A partir de la magnitud tomar las medidas preventivas necesarias siguiendo los siguientes puntos:
+   > Se sugiere seguir la [Guía de manejo de riesgos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-manejo-de-riesgos)
+   * Plan de mitigación: La probabilidad del riesgo es alta pero el impacto bajo
+   * Plan de contingencia: La probabilidad del riesgo es baja pero el impacto grave
+   * Plan de mitigación y contingencia: Tanto la probabilidad como el impacto es alto
+   * Aceptar el riesgo: La probabilidad de riesgo como su impacto es bajo.
+10. Proponer fecha de reconsideración y registrar un recordatorio en Google calendar.
 ***
 ## Salida
-Análisis y documento de gestión de riesgos en base a esta [plantilla](https://docs.google.com/spreadsheets/d/16j5hDc_tU_DJpc0-jOZz0uO0lhiji7AhzbPvSIJN4JQ/edit#gid=0).
+Análisis y documento actualizado de gestión de riesgos en las siguientes tablas: 
+ * [Nefrovida](https://docs.google.com/spreadsheets/d/1q_hCYySZpdSj_rmADB4qUV5QeTNFZ-oFpvRXJpR9Fa8/edit?usp=sharing).
+ * [Prolimp](https://drive.google.com/open?id=1lEA368E79G-HCRWLccfG83yLYEOB4Sbk0deLCkdwwEE).
 ***
 ## Dueño del proceso
-Ángel Peña.
+Angel Peña.
 
 Enrique Posada.
 
