@@ -10,12 +10,12 @@ Identificar un conflicto de ética y haber consultado con el equipo que es neces
 1. Publicar un mensaje con el título del conflicto y la descripción. 
 2. Abrir el hilo de discusión con la primer reflexión, basada en el código de ACM y el código del departamento. 
 3. Cada miembro del equipo al que pertenece el problema ético, tendrá que hacer un aporte o una reflexión basada en el código de ACM y el código del departamento. 
-4. Los miembros externos al equipo pueden opcionalmente hacer también un aporte o reflexión.
-5. **¿Cuando se da por concluido?**
+4. Los miembros externos al equipo pueden también opcionalmente hacer un aporte o reflexión.
+5. Luego de que todo el equipo haya aportado, el comité de ética evalúa si se cerrar el hilo de discusión o generar su aporte si es que no se llegó a una conclusión optima.  
 ***
 
 ## Salida
-Concientización del conflicto y acciones a seguir para mitigarlo.
+Concientización del conflicto y las acciones a seguir para mitigarlo.
 ***
 
 ## Dueños del proceso
