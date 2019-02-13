@@ -28,4 +28,4 @@ El objetivo de está página es describir el proceso que se seguirá para el pro
 
 ## Dueño del proceso
 
-**Oscar Lerma, Hugo**
+**Oscar Lerma, Hugo Perez**
