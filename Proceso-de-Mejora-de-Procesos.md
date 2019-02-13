@@ -16,7 +16,7 @@ El objetivo de está página es describir el proceso que se seguirá para el pro
 3. Se cita al dueño de proceso.
 4. Evalúan la propuesta.
 5. Se realizan o no los cambios, tomando en cuenta lo acordado.
-6. Si se realizaran los cambios, se debe de seguir el proceso control de cambios de wiki (link).        
+6. Si se realizaran los cambios, se debe de seguir el proceso control de cambios de [wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki).        
 7. Comunicar a los interesados de Proceso.
 ***
 
