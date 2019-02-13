@@ -15,7 +15,7 @@ Identificar un conflicto de ética y haber consultado con el equipo que es neces
 ***
 
 ## Salida
-[Mínimo](Enrique Posada & Andres Raygadas){1 min} Concientización del conflicto y las acciones, en caso de ser necesarias, a seguir para mitigarlo.
+[Mínimo](Enrique Posada & Andres Raygadas) Se cambio la redacción de la salida. {1 min} Concientización del conflicto y las acciones, en caso de ser necesarias, a seguir para mitigarlo.
 ***
 
 ## Dueños del proceso
