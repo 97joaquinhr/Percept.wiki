@@ -39,7 +39,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 11. [Proceso de Selección de Proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Selecci%C3%B3n-de-Proyectos)
 12. [Proceso de creación y validación de interfaces](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creación-y-validación-de-interfaz)
 13. [Proceso para abrir discusión de ética en el foro](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-abrir-discusión-de-ética-en-el-foro)
-14. [Proceso para mejorar procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Mejora-de-Procesos)
+14. [Proceso de mejora de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Mejora-de-Procesos)
 
 ***
 
