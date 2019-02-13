@@ -12,7 +12,7 @@ El objetivo de está página es describir el proceso que se seguirá para el pro
 1. Se generan propuestas que den soporte a la necesidad.
 2. Se realiza un Propuesta de Mejora de Proceso (PIP)¸ donde se especifica: 
 * Descripción del problema.
-* Propuesta en el siguiente formato (link), en la carpeta PIP(link)
+* Propuesta en el siguiente [formato](https://docs.google.com/document/d/1TTwqMAltpiITWvscEKIakWt9pZ9BLWi_O90c2VCZIxI/edit), en la carpeta [PIP](https://drive.google.com/drive/u/1/folders/1e2_ECb4Nl7Vle03LqlDyOfWDc81kU0t4)
 3. Se cita al dueño de proceso.
 4. Evalúan la propuesta.
 5. Se realizan o no los cambios, tomando en cuenta lo acordado.
