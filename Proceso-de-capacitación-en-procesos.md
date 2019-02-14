@@ -16,7 +16,7 @@ Proceso nuevo.
 ***
 ## Salida
 Los interesados del proceso conocen y entienden lo necesario del proceso para poder aplicarlo en los casos específicos.
-Se logra un acuerdo con respecto al proceso.
+Se logra un acuerdo con respecto al proceso y su uso.
 ***
 ## Dueño del proceso
 Joaquín Herrera
