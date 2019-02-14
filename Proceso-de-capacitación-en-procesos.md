@@ -8,7 +8,7 @@ Proceso nuevo.
 ## Procedimiento
 1. El nuevo proceso se publicará en el canal #wiki dentro de Slack con una breve descripción.
 2. Todo el departemento deberá encargarse de leer los procesos publicados.
-3. Para mantener un registro de quién leyó ya y quién no, después de leer el proceso se deberá de escribir un respuesta en el hilo del mensaje confirmando que ya se leyó.
+3. Para mantener un registro de quién leyó ya y quién no, después de leer el proceso se deberá de escribir una respuesta en el hilo del mensaje confirmando que ya se leyó.
 	* En el mismo comentario, se puede compartir alguna duda, comentario de mejora o desacuerdo.
 	* En caso de que existan 6 personas en descuerdo o con dudas, es obligatorio hacer una junta informativa.
 	* Si son pocas las personas con dudas, el dueño del proceso debe de acercarse a discutir personalmente.
