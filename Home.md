@@ -23,6 +23,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 3. [Políticas de recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Recreaci%C3%B3n)
 4. [Políticas de reabastecimiento de alimentos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Reabstecimiento-de-Alimentos)
 5. [Políticas de toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Politica-de-Toma-de-Decisiones)
+6. [Políticas de código](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-C%C3%B3digo)
 ***
 
 # Procesos
@@ -44,8 +45,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Guías
-1. [Guía de código](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-C%C3%B3digo)
-2. [Guía de documentación de arquitectura](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-documentaci%C3%B3n-de-arquitectura)
+1. [Guía de documentación de arquitectura](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-documentaci%C3%B3n-de-arquitectura)
 3. [Guía de herramientas de trabajo](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-herramientas-de-trabajo)
 4. [Guía de planeación](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones)
 5. [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
