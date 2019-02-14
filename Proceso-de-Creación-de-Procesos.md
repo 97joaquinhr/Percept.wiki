@@ -15,7 +15,7 @@ Estandarizar la creación de procesos.
 
 ## Procedimiento
 
-1. Compartir con los interesados la necesidad de estandarizar una práctica común por medio de una [junta](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas).
+1. Compartir con los interesados la necesidad de estandarizar una práctica común.
 2. En caso de ser aceptada la necesidad de un proceso, se definirá el objetivo del mismo.
 3. Se investigará si existe algún proceso ya creado que solucione el problema, en fuentes de apoyo (Libros, profesores, consultores o alumnos de Semestres I pasados), de ser así, adaptarlo al departamento.
 4. Definir pre-requisitos del proceso.
@@ -24,8 +24,10 @@ Estandarizar la creación de procesos.
 7. Adecuar con base en los criterios discutidos.
 8. Definir métricas y evidencias para evaluar el proceso definido.
 9. Asignar e identificar al encargado de ser "dueño del proceso".
-10. Capacitar e informar a los involucrados del proceso definido.
-11. Definir la salida del proceso.
+10. Definir la salida del proceso.
+11. Presentar el proceso resultante como un boceto el cual pueda cambiar.
+12. Si los interesados lo deciden, sé modificará conforme al consenso de la mayoría.
+13. Capacitar e informar a los involucrados del proceso definido.
 
 ***
 
