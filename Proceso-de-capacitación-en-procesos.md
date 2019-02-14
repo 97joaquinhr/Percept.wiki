@@ -3,7 +3,7 @@ Compartir y desarrollar habilidades de una manera efectiva a los otros miembros 
 Capacitar e implementar de manera estándar a nuestros compañeros de trabajo en algún proceso nuevo.
 ***
 ## Pre-requisitos
-Proceso nuevo y necesario para el desempeño óptimo del equipo publicado en la wiki.
+Proceso nuevo.
 ***
 ## Procedimiento
 1. El nuevo proceso se publicará en el canal #wiki dentro de Slack con una breve descripción.
