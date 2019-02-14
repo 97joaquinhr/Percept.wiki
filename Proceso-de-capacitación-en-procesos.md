@@ -16,6 +16,7 @@ Proceso nuevo y necesario para el desempeño óptimo del equipo publicado en la 
 ***
 ## Salida
 Los interesados del proceso conocen y entienden lo necesario del proceso para poder aplicarlo en los casos específicos.
+Se logra un acuerdo con respecto al proceso.
 ***
 ## Dueño del proceso
 Joaquín Herrera
