@@ -24,9 +24,9 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
     * **Descripción:** Descripción del cambio.
     * **{Tiempo total}:** Tiempo total en minutos que tomó en realizar el cambio.
     * **`*`Razón:`*`** Razón por la que se realizó el cambio.
-    * **Impacto:** Impacto del cambio.
+    * **-Impacto:-** Impacto del cambio.
 
-        * **Ejemplo:** [Mínimo] (Jorge Niño) Se agregaron descripciones. {1 min} Solo este documento.
+        * **Ejemplo:** [Mínimo] (Jorge Niño) Se agregaron descripciones. {1 min} * Para que sea más fácil entender el documento. * - Solo este documento. -
 4. Se guardaran los cambios (Save Page).
 
 ***
