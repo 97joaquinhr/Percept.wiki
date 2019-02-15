@@ -4,26 +4,26 @@ Que los miembros del departamento sepan identificar productos de trabajo que se 
 
 ## Políticas 
 ### Productos que son entregados al cliente
-**Son productos que proporcionan información útil al cliente acerca del proyecto en cuestión.**
+_Son productos que proporcionan información útil al cliente acerca del proyecto en cuestión._
 * Documentación
 * Manuales
 * Código fuente
 
 ### Productos de trabajo interno designado
-**Son productos que son generados para conocimiento únicamente del departamento.**
+_Son productos que son generados para conocimiento únicamente del departamento._
 * Estándares
 * Procesos
 * Guías
 * Políticas
 
 ### Productos adquiridos por el departamento
-**Son productos proporcionados por el cliente.**
+_Son productos proporcionados por el cliente._
 * Mapa de procesos
 * Datos
 * Áreas de trabajo (Roles)
 
 ### Herramientas y otros activos del entorno del trabajo del proyecto
-**Son productos utilizados por el departamento para el desarrollo de soluciones.**
+_Son productos utilizados por el departamento para el desarrollo de soluciones._
 * Base de datos
 * Framework
 * Lenguaje
@@ -31,7 +31,7 @@ Que los miembros del departamento sepan identificar productos de trabajo que se 
 * Plataforma
 
 ### Otros elementos que sean usados en la creación y descripción.
-**Son productos utilizados por el departamento para dar soporte en el desarrollo de la solución.**
+_Son productos utilizados por el departamento para dar soporte en el desarrollo de la solución._
 * Requisitos funcionales
 * Matriz de trazabilidad
 * Control de Cambios
