@@ -18,31 +18,30 @@ dependiendo si es un documento que concierne a todo el departamento o a un equip
     *  **Nombre del documento:** Nombre asignado al documento.
     * Ejemplo: D1_V1.0.0_Tabla Control de Cambios.
 3. Editar el documento con la plantilla indicada.
-4. Registar el documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
-5. Si el documento pertenece a un proyecto nuevo se agregará una hoja nueva al documento con el nombre del proyecto y se le asignará un color azul. 
-6. Se agregará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) a la hoja nueva.
-7. Se agregará el link a la hoja en el indice.
-8. Se agregará la información correspondiente a cada columna.
+4. Se agregará la (tabla de control de cambios)[https://docs.google.com/document/d/1adSSM1R9akIkERP9l_7O0JEntWnrYqzkWZj8W8Uge20/edit] hasta el final del documento con los datos del creador del documento. Favor de seguir la siguiente guía: [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
+5. Registar el documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
+6. Si el documento pertenece a un proyecto nuevo se agregará una hoja nueva al documento con el nombre del proyecto y se le asignará un color azul. 
+7. Se agregará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) a la hoja nueva.
+8. Se agregará el link a la hoja en el indice.
+9. Se agregará la información correspondiente a cada columna.
     * **ID Documento:** Identificador único del documento.
     * **Nombre del Documento:** Nombre asignado al documento. 
     * **Fecha de creación:** Fecha de creación del documento.
-    * **Versión actual:** Versión actual funcional del documento. Por default, ya que es un documento nuevo se pondrá       V1.0.0.
-    * **Link a versión actual:** URL al documento nuevo.
-    * **Versión previa:** Se dejará en blanco debido a que es la primera versión.
-    * **Link a versión previa:** Se dejará en blanco debido a que es la primera versión.
-9. Se cerrará el documento.
-10. Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
+    * **Versión:** Versión funcional del documento. Por default, ya que es un documento nuevo se pondrá       V1.0.0.
+    * **Link a versión:** URL al documento nuevo.
+10. Se cerrará el documento.
+11. Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 ***
 
 ## Salida
 
-Se crea un documento y se registra en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
+Se crea un documento, se agrega la (tabla de control de cambios)[https://docs.google.com/document/d/1adSSM1R9akIkERP9l_7O0JEntWnrYqzkWZj8W8Uge20/edit] al documento y se registra en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 
 ***
 
 ## Auditoría
 
-Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares, estos serán auditados por Configuration Manager para ver si se están registrando correctamente los documentos a la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
+Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares.
 
 ***
 
