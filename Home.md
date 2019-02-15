@@ -24,6 +24,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 4. [Políticas de reabastecimiento de alimentos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-Reabstecimiento-de-Alimentos)
 5. [Políticas de toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Politica-de-Toma-de-Decisiones)
 6. [Políticas de código](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-C%C3%B3digo)
+7. [Políticas de identificación de elementos de configuración.](https://github.com/97joaquinhr/Percept/wiki/Politicas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n.)
 ***
 
 # Procesos
@@ -68,6 +69,4 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 1. [Finalización de requisitos funcionales](https://github.com/97joaquinhr/Percept/wiki/Finalizaci%C3%B3n-de-requisitos-funcionales)
 ***
 
-# Criterios
-1. [Criterios de identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Criterios-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n.)
 ***
