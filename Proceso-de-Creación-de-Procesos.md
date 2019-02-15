@@ -34,6 +34,7 @@ Estandarizar la creación de procesos.
 ## Salida
 
 Anexar el proceso definido a la wiki empleando la siguiente [plantilla](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso).
+Realizar un seguimiento del proceso por medio de auditorías una vez aplicado el proceso.
 
 ***
 
