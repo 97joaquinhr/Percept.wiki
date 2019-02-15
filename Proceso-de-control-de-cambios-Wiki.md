@@ -37,7 +37,7 @@ Se realiza y se registra el cambio.
 
 ## Auditoría
 
-Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares, estos serán auditados por Configuration Manager para ver si están siguiendo los estándares de cambios.
+Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares.
 
 ***
 
