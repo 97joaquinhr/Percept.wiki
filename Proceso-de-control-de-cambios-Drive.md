@@ -1,5 +1,5 @@
 ## Objetivo 
-El objetivo de está página es describir el proceso que se seguirá para cambiar un documento o página en Drive.
+El objetivo de está página es describir el proceso que se seguirá para cambiar un documento en Drive.
 ***
 
 ## Pre-requisitos
@@ -30,10 +30,8 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
     * **ID Documento:** Identificador único del documento. (No se debe cambiar)
     * **Nombre del documento:** Nombre asignado al documento.  
     * **Fecha de creación:** Fecha de creación del documento. (No se debe cambiar)
-    * **Versión actual:** Versión actual funcional del documento. Nueva versión del documento.
-    * **Link a versión actual:** URL a la versión actual funcional del documento.
-    * **Versión previa:** Versión previa del documento editado.
-    * **Link a versión previa:** URL a la versión previa del documento editado.
+    * **Versión:** Versión funcional del documento. Nueva versión del documento .
+    * **Link a versión:** URL a la versión funcional del documento.
 9. Se cerrará el documento.
 10. Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0)
 
@@ -47,7 +45,7 @@ Se realiza y se registra el cambio tanto en el documento editado como en la tabl
 
 ## Auditoría
 
-Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares, estos serán auditados por Configuration Manager para ver si están siguiendo los estándares de cambios.
+Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares.
 
 ***
 
