@@ -1,5 +1,5 @@
 # Objetivo
-Validar con el socio formador el diseño de las interfaces del sistema a desarrollar, buscando que se apeguen a los estándares del departamento descritos en la [Guía de Diseño de Interfaces](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces).
+Validar con el socio formador el diseño de las interfaces del sistema a desarrollar, buscando que se apeguen a los estándares del departamento.
 ***
 
 # Pre-requisitos
