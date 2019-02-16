@@ -30,13 +30,14 @@ El objetivo de está página es describir el proceso que se seguirá para la cla
 7. Estimar el nivel de impacto que puede traer el riesgo al proyecto, este es acordado por el responsable de la categoría del riesgo.
 8. Calcular la magnitud del riesgo basándose en la siguiente tabla:
    ![Tabla de Urgencia](https://drive.google.com/uc?export=view&id=1Gk-4uMueW6MgEcZtG0V0Yj3xOcdxnnR6)
-9. A partir de la magnitud tomar las medidas preventivas necesarias siguiendo los siguientes puntos:
+9. A partir de la magnitud generar un plan, tomando como referencia la información en la tabla siguiente:
+   ![Tabla de Planes](https://drive.google.com/uc?export=view&id=1q7a9b1R1gQ-Y6pKXz2j7khuocxSgGst6)
    > Se sugiere seguir la [Guía de manejo de riesgos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-manejo-de-riesgos)
-   * Plan de mitigación: La probabilidad del riesgo es alta pero el impacto bajo
-   * Plan de contingencia: La probabilidad del riesgo es baja pero el impacto grave
-   * Plan de mitigación y contingencia: Tanto la probabilidad como el impacto es alto
-   * Aceptar el riesgo: La probabilidad de riesgo como su impacto es bajo.
-10. Proponer fecha de reconsideración y registrar un recordatorio en Google calendar.
+   * Plan de mitigación: Acciones a seguir para reducir la probabilidad del riesgo.
+   * Plan de contingencia: Acciones a seguir en dado caso que el riesgo esté sucediendo.
+   * Aceptar el riesgo: El riesgo es mínimo y no se requiere mitigar o contener.
+10. Realizar `sticky notes` de los riesgos que requieran de un Plan de mitigación y de contingencia 
+11. Proponer fecha de reconsideración y registrar un recordatorio en Google calendar.
 ***
 ## Salida
 Análisis y documento actualizado de gestión de riesgos en las siguientes tablas: 
