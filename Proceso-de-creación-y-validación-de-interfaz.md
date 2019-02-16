@@ -3,7 +3,7 @@ Validar con el socio formador el diseño de las interfaces del sistema a desarro
 ***
 
 # Pre-requisitos
-Proceso de obtención de requisitos. Proceso de validación y aprobación de requisitos.
+Requisitos aprovados y validados por el cliente.
 ***
 
 # Procedimiento
