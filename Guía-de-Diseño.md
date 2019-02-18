@@ -32,6 +32,10 @@ Estandarizar el diseño de las aplicaciones desarrolladas por el departamento si
 * El tono más claro debe pensarse como un fondo, el más obscuro como el texto en ese fondo
 * Se recomienda usar los siguientes tonos, pero si es necesario para el proyecto, pueden cambiarse los colores
 
+[Paleta de colores de Percept](https://drive.google.com/file/d/1-ZF2EgIFNOSX9DWreHPNfgAfBswpyea1/view?usp=sharing)
+
+![Advertencia](https://drive.google.com/file/d/1-Ph9fAOV2ILswX_QnvhCqJ3x2Vxtqz4f/view?usp=sharing)
+
 ### Fondo de color, letras del mismo color en otro tono
 
 ### Para dar jerarquía al texto, prioriza colores y font weight en lugar de font size
