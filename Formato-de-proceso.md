@@ -2,9 +2,6 @@
 ## Objetivo
 Objetivo del proceso
 ***
-## Interesados
-Personas a las cuales el proceso afectará.
-***
 ## Pre-requisitos
 Entrada del proceso.
 ***
