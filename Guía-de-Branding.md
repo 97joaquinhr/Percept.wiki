@@ -11,7 +11,7 @@ Todos los documentos producidos por Percept tengan el mismo estilo y mantengan l
 **Texto:** Arial 11
 
 **Logotipo del documento:** 
-![Logo](https://drive.google.com/open?id=1uv063aTYrmUuata4ujtEgPLaCPI3mlHh)
+![Logo](https://drive.google.com/uc?id=1uv063aTYrmUuata4ujtEgPLaCPI3mlHh)
 **Ubicación del logotipo:** Esquina superior izquierda
 
 **Estructura del dcto.:**
