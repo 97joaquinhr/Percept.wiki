@@ -9,7 +9,7 @@ Definir un procedimiento que brinde la capacidad de decidir cómo Departamento l
 1. Identificar a grandes rasgos los requerimientos o necesidades de cada proyecto.
 2. Determinar riesgos pertinentes de cada proyecto, tomando en cuenta stakeholder, modelo de negocio y experiencia.
 3. Vislumbrar los conocimientos del departamento entorno a la solución de las necesidades identificadas.
-4. En base a los puntos anteriores se generarán votos entorno a las categorías a mencionar:
+4. Con base en los puntos anteriores, se generarán votos entorno a las categorías a mencionar:
 
      * Conjuntos de proyectos a trabajar.
      * Número de integrantes por equipo dependiendo de los integrantes del departamento y de los conjuntos de proyectos.
