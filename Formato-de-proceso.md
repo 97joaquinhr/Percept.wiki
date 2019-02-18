@@ -2,11 +2,24 @@
 ## Objetivo
 Objetivo del proceso
 ***
+## Interesados
+Personas a las cuales el proceso afectará.
+***
 ## Pre-requisitos
 Entrada del proceso.
 ***
 ## Procedimiento
-Lista enumerada de pasos para cumplir con el proceso.
+Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña la tarea), quien se encarga del paso y que áreas de CMMI se involucran.
+
+| Paso |   Descripción   | Áreas involucradas |
+|------|:---------------:|--------------------|
+|      |                 |                    |                    
+
+Ejemplo: 
+
+| Paso |   Descripción   |Áreas involucradas |
+|------|:---------------:|-------------------|
+| 1    | Crear plantilla | CM                |
 ***
 ## Salida
 Resultado esperado del proceso
