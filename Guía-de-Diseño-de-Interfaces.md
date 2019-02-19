@@ -84,7 +84,7 @@ Normalmente pensamos:
 ### 5. Las sombras deben tener un offset vertical
 * Simulas una fuente de luz desde arriba y se ve más natural
 
-![Sombras2](https://drive.google.com/uc?export=view&id=17YZ2pouTWOIPcYhVZHaDmu3ujWJU_Nqw)
+![Sombras2](https://drive.google.com/uc?export=view&id=14IUoiTajFSlFU4hCFVjf2_x8zzViQ8AA)
 
 ***
 
