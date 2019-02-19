@@ -193,3 +193,12 @@ Normalmente pensamos:
 * Dale importancia/jerarquía con otro color y tamaño
 
 ![Labels](https://drive.google.com/uc?export=view&id=1GORcWdUqoN8nFJouLPx6svaZ8hBXB0y-)
+
+***
+
+
+
+**Fuentes:**
+[Perfil de Twitter de Steve Schoger (Diseñador Gráfico)](https://twitter.com/steveschoger)
+
+[Libro "Refactoring UI" de Steve Schoger](https://refactoringui.com)
