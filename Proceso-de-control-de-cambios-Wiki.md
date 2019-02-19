@@ -44,6 +44,6 @@ Los miembros del Configuration Control Board que son parte de cada equipo tienen
 
 ***
 
-## Dueño del proceso
+## Dueños del proceso
 
-**Jorge Niño - Configuration Manager**
+**Configuration Control Board**
