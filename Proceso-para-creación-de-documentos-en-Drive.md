@@ -10,27 +10,28 @@ dependiendo si es un documento que concierne a todo el departamento o a un equip
 ***
 
 ## Procedimiento
-
-1. Crear el documento en Drive.
-2. El nombre del documento deberá seguir las siguientes especificaciones, separadas por guion bajo:
-    * **ID del documento:** Este será la inicial del nombre del proyecto, si ya existe se tomarán 2 iniciales. Si es del departamento el ID será D## donde ## será el número del documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
-    *  **Versión del documento:** Ya que es la inicial será V1.0.0.
-    *  **Nombre del documento:** Nombre asignado al documento.
-    * Ejemplo: D1_V1.0.0_Tabla Control de Cambios.
-3. Editar el documento con la plantilla indicada.
-4. Se agregará la [tabla de control de cambios](https://docs.google.com/document/d/1adSSM1R9akIkERP9l_7O0JEntWnrYqzkWZj8W8Uge20/edit) hasta el final del documento con los datos del creador del documento. Favor de seguir la siguiente guía: [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)
-5. Registar el documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
-6. Si el documento pertenece a un proyecto nuevo se agregará una hoja nueva al documento con el nombre del proyecto y se le asignará un color azul. 
-7. Se agregará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) a la hoja nueva.
-8. Se agregará el link a la hoja en el indice.
-9. Se agregará la información correspondiente a cada columna.
-    * **ID Documento:** Identificador único del documento.
-    * **Nombre del Documento:** Nombre asignado al documento. 
-    * **Fecha de creación:** Fecha de creación del documento.
-    * **Versión:** Versión funcional del documento. Por default, ya que es un documento nuevo se pondrá       V1.0.0.
-    * **Link a versión:** URL al documento nuevo.
-10. Se cerrará el documento.
-11. Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
+| Paso |   Descripción   | Áreas involucradas |
+|------|:---------------:|--------------------|
+|1| Crear el documento en Drive.||
+|2| El nombre del documento deberá seguir las siguientes especificaciones, separadas por guion bajo:||
+|2.1| **ID del documento:** Este será la inicial del nombre del proyecto, si ya existe se tomarán 2 iniciales. Si es del departamento el ID será D## donde ## será el número del documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).||
+|2.2|  **Versión del documento:** Ya que es la inicial será V1.0.0.||
+|2.3|  **Nombre del documento:** Nombre asignado al documento.||
+|2.4|  * Ejemplo: D1_V1.0.0_Tabla Control de Cambios.||
+|3| Editar el documento con la plantilla indicada.||
+|4| Se agregará la [tabla de control de cambios](https://docs.google.com/document/d/1adSSM1R9akIkERP9l_7O0JEntWnrYqzkWZj8W8Uge20/edit) hasta el final del documento con los datos del creador del documento. Favor de seguir la siguiente guía: [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)||
+|5| Registar el documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).||
+|6| Si el documento pertenece a un proyecto nuevo se agregará una hoja nueva al documento con el nombre del proyecto y se le asignará un color azul.||
+|7| Se agregará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) a la hoja nueva.||
+|8| Se agregará el link a la hoja en el indice.||
+|9| Se agregará la información correspondiente a cada columna.||
+|9.1| **ID Documento:** Identificador único del documento.||
+|9.2| **Nombre del Documento:** Nombre asignado al documento. ||
+|9.3| **Fecha de creación:** Fecha de creación del documento.||
+|9.4| **Versión:** Versión funcional del documento. Por default, ya que es un documento nuevo se pondrá       V1.0.0.||
+|9.5| **Link a versión:** URL al documento nuevo.||
+|10| Se cerrará el documento.||
+|11|Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).||
 ***
 
 ## Salida
