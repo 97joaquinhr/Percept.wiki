@@ -1,6 +1,3 @@
-## Descripción
-Esta guía marca la línea de diseño del departamento. 
-
 ## Objetivo
 Estandarizar el diseño de las aplicaciones desarrolladas por el departamento siguiendo buenas prácticas de UX y UI.
 
