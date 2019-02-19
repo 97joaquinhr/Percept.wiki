@@ -6,28 +6,28 @@ Estandarizar el diseño de las aplicaciones desarrolladas por el departamento si
 
 ## Índice
 * [1. Elegir paleta de colores](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#1-elegir-paleta-de-colores)
-* [2. Fondo de color, letras del mismo color en otro tono](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#2-fondo-de-color-letras-del-mismo-color-en-otro-tono)
-* [3. Para dar jerarquía al texto, prioriza colores y font weight en lugar de font size](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#para-dar-jerarqu%C3%ADa-al-texto-prioriza-colores-y-font-weight-en-lugar-de-font-size)
-* [4. No todos los botones llevan fondo](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#no-todos-los-botones-llevan-fondo)
-* [5. Las sombras deben tener un offset vertical](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#las-sombras-deben-tener-un-offset-vertical)
-* [6. No uses tantos bordes](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#no-uses-tantos-bordes)
-* [7. No agrandes iconos que están diseñados para usarse en tamaños chicos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#no-agrandes-iconos-que-est%C3%A1n-dise%C3%B1ados-para-usarse-en-tama%C3%B1os-chicos)
-* [8. Usa iconos en las listas, en lugar de bullet estándar](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#usa-iconos-en-las-listas-en-lugar-de-bullet-est%C3%A1ndar) 
-* [9. Tablas](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#usa-iconos-en-las-listas-en-lugar-de-bullet-est%C3%A1ndar)
+* [2. Fondo de color, letras del mismo color en otro tono](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#2-fondo-de-color-letras-del-mismo-color-en-otro-tono)
+* [3. Para dar jerarquía al texto, prioriza colores y font weight en lugar de font size](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#3-para-dar-jerarqu%C3%ADa-al-texto-prioriza-colores-y-font-weight-en-lugar-de-font-size)
+* [4. No todos los botones llevan fondo](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#4-no-todos-los-botones-llevan-fondo)
+* [5. Las sombras deben tener un offset vertical](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#5-las-sombras-deben-tener-un-offset-vertical)
+* [6. No uses tantos bordes](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#6-no-uses-tantos-bordes)
+* [7. No agrandes iconos que están diseñados para usarse en tamaños chicos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#7-no-agrandes-iconos-que-están-diseñados-para-usarse-en-tamaños-chicos)
+* [8. Usa iconos en las listas, en lugar de bullet estándar](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#8-usa-iconos-en-las-listas-en-lugar-de-bullets-estándar) 
+* [9. Tablas](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#9-tablas)
   * No uses tantos bordes
   * No todo necesita una columna, por ejemplo: el rol puede estar abajo del nombre
   * Usa color para dar jerarquía, por ejemplo: el rol está en un tono más claro que el nombre de la persona
   * Usa color para comunicar mejor la información de la tabla, por ejemplo: estatus con colores
-* [10. Piensa fuera de la base datos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#piensa-fuera-de-la-base-datos)
+* [10. Piensa fuera de la base datos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#10-piensa-fuera-de-la-base-datos)
   * Da jerarquía con colores, por ejemplo: el nombre está mas obscuro que el teléfono y el precio que la dirección
   * Si el label es evidente, probablemente no sea necesario. Por ejemplo: es evidente que es número de teléfono
     * Es evidente que es una dirección
     * Es evidente que es el precio
   * Presenta la información de una manera más entendible. En lugar de "Constucción: 2014", "Construida hace 5 años"
     * En lugar de "Bedrooms: 3", "3 bedrooms"
-* [11. Usa fondos claros, con letras más obscuras. En lugar de fondos obscuros, con letras en tono claro](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#usa-fondos-claros-con-letras-m%C3%A1s-obscuras-en-lugar-de-fondos-obscuros-con-letras-en-tono-claro)
-* [12. Escribe los textos en lenguaje más natural](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#escribe-los-textos-en-lenguaje-m%C3%A1s-natural)
-* [13. Los labels son secundarios, lo que importa es el valor](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#los-labels-son-secundarios-lo-que-importa-es-el-valor)
+* [11. Usa fondos claros, con letras más obscuras. En lugar de fondos obscuros, con letras en tono claro](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#11-usa-fondos-claros-con-letras-más-obscuras-en-lugar-de-fondos-obscuros-con-letras-en-tono-claro)
+* [12. Escribe los textos en lenguaje más natural](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#12-escribe-los-textos-en-lenguaje-más-natural)
+* [13. Los labels son secundarios, lo que importa es el valor](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#13-los-labels-son-secundarios-lo-que-importa-es-el-valor)
 
 ## Contenido
 ### 1. Elegir paleta de colores
