@@ -4,22 +4,22 @@ El objetivo de este proceso es asegurar la calidad de las presentaciones que hag
 ## Pre-requisitos
 * Evento con hora y asistentes.
 * Avances del departamento o de los equipos.
+* Leer la siguiente [presentación](https://docs.google.com/presentation/d/1EbDGrR_LKSb8ltAeAaoda0tJcphdyUVnZK82XTa1qwM/edit?usp=sharing).
 ***
 ## Procedimiento
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-|1|Identificar a las personas necesarias para la presentación, incluyendo asistentes y ponentes.||
-|2|Designar a un grupo de personas que serán encargadas de construir la presentación. En este grupo deben de estar los ponentes y quizá los líderes.||
-|3|Leer la siguiente [presentación](https://docs.google.com/presentation/d/1EbDGrR_LKSb8ltAeAaoda0tJcphdyUVnZK82XTa1qwM/edit?usp=sharing).||
-|4|Definir los temas a tratar y acordar las expectativas de la presentación con los interesados.|PP|
-|5|Por cada uno de los temas que se deben de tocar se debe de definir los temas específicos y su profundidad.||
-|6|Definir el orden para tratar dichos temas y redactar una agenda de la presentación (crear documento y guardarlo en [Drive](https://drive.google.com/open?id=11hMFYmL_tUNoK01H2HUtOOgcNr84HQbX), en una carpeta llamada Presentaciones en la carpeta correspondiente de equipo o departamento).||
-|7|Crear una presentación de google slides o en la herramienta de preferencia de los ponentes.||
-|8|Llenar la presentación con las diapositivas necesarias por tema y cuidando de cumplir con las expectativas de los interesados.||
-|9|Al terminar las diapositivas, revisar el [formato](https://noticias.universia.net.co/en-portada/noticia/2015/03/13/1121434/9-consejos-buena-presentacion-power-point.html), practicar una vez la presentación con los ponentes y algunos examinadores.||
-|10|Realizar los cambios necesarios a la presentación.||
-|11|Designar a un encargado para soporte técnico de proyector y un encargado para la minuta de la retroalimentación (de los profesores).||
-|12|Calcular el tiempo de la presentación y la retroalimentación para avisar a los interesados.||
+|1|Identificar a las personas necesarias para la presentación, incluyendo asistentes y ponentes.|PP|
+|2|Designar a un grupo de personas que serán encargadas de construir la presentación. En este grupo deben de estar los ponentes y quizá los líderes.|PP|
+|3|Definir los temas a tratar y acordar las expectativas de la presentación con los interesados.|PP|
+|4|Por cada uno de los temas que se deben de tocar se debe de definir los temas específicos y su profundidad.|PP|
+|5|Definir el orden para tratar dichos temas y redactar una agenda de la presentación (crear documento y guardarlo en [Drive](https://drive.google.com/open?id=11hMFYmL_tUNoK01H2HUtOOgcNr84HQbX), en una carpeta llamada Presentaciones en la carpeta correspondiente de equipo o departamento).|PP|
+|6|Crear una presentación de google slides o en la herramienta de preferencia de los ponentes.||
+|7|Llenar la presentación con las diapositivas necesarias por tema y cuidando de cumplir con las expectativas de los interesados.||
+|8|Al terminar las diapositivas, revisar el [formato](https://noticias.universia.net.co/en-portada/noticia/2015/03/13/1121434/9-consejos-buena-presentacion-power-point.html), practicar una vez la presentación con los ponentes y algunos examinadores.|PPQA|
+|9|Realizar los cambios necesarios a la presentación.||
+|10|Designar a un encargado para soporte técnico de proyector y un encargado para la minuta de la retroalimentación (de los profesores).|PP|
+|11|Calcular el tiempo de la presentación y la retroalimentación para avisar a los interesados.|PP|
 ***
 ## Salida
 * Presentación en Drive
