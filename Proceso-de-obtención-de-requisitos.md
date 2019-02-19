@@ -8,13 +8,13 @@ Definir una práctica concisa por medio de la cual podamos obtener los requerimi
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
 |1 |Establecer claramente los criterios para distinguir proveedores de requisitos |REQM |
-|2 |Identificar necesidades concretas a solucionar |REQM |  
-|3 |Identificación de roles involucrados |REQM |  
-|4 |Priorizar necesidades con base al conocimiento tanto del problema/negocio/situación como la experiencia previa |REQM |  
+|2 |Identificar necesidades concretas a solucionar |REQM, PP |  
+|3 |Identificar de roles involucrados |REQM, PP |  
+|4 |Priorizar necesidades con base al conocimiento tanto del problema/negocio/situación como la experiencia previa |REQM, PP |  
 |5 |Desglosar las necesidades en requisitos |REQM |  
-|6 |Categorizar de acuerdo a los tipos de requisitos identificados |REQM |  
+|6 |Categorizar de acuerdo a los tipos de requisitos identificados |REQM, PP |  
 |7 |Realizar diagramas de alto nivel respecto a las interacciones de necesidades con roles, por ejemplo: Historias de Usuario o Diagramas de Casos de Uso |REQM |  
-|8 |Priorizar los productos generados en el paso anterior con base a los intereses acordados entre los líderes respectivos |REQM |  
+|8 |Priorizar los productos generados en el paso anterior con base a los intereses acordados entre los líderes respectivos |REQM, PP |  
 |9 |Empaquetar los requisitos conforme al criterio del negocio |REQM | 
 *** 
 ## Salida
