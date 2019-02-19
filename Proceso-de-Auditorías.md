@@ -8,6 +8,7 @@ Produto
 ## Procedimiento
 
 | Paso |   Descripción   | Áreas involucradas |
+|------|:---------------:|--------------------|
 | 1    | Crear checklist |  PPQA   |       
 | 2    | Comunicar a auditados | PPQA |
 | 3    | Revisar evidencias | PPQA |
