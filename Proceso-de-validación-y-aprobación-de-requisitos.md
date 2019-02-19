@@ -16,7 +16,7 @@ Aprobar los distintos requisitos identificados y en caso de ser rechazados, modi
             la Gestión se encargará de recabar las firmas de acuerdo.
 ***
 ## Salida
-Documento de aprobación firmado por los responsables respecto a los requisitos.
+Documento de aprobación de visión común firmado por los responsables.
 ***
 ## Dueño del proceso
 Francisco Palacios.
