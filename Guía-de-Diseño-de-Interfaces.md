@@ -5,7 +5,7 @@ Esta guía marca la línea de diseño del departamento.
 Estandarizar el diseño de las aplicaciones desarrolladas por el departamento siguiendo buenas prácticas de UX y UI.
 
 ## Índice
-* [1. Elegir paleta de colores](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#1-elegir-paleta-de-colores)
+* [1. Elegir paleta de colores](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces#1-elegir-paleta-de-colores)
 * [2. Fondo de color, letras del mismo color en otro tono](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#2-fondo-de-color-letras-del-mismo-color-en-otro-tono)
 * [3. Para dar jerarquía al texto, prioriza colores y font weight en lugar de font size](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#para-dar-jerarqu%C3%ADa-al-texto-prioriza-colores-y-font-weight-en-lugar-de-font-size)
 * [4. No todos los botones llevan fondo](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Dise%C3%B1o#no-todos-los-botones-llevan-fondo)
