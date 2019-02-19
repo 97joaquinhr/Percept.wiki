@@ -12,7 +12,3 @@ Para conocer tanto la guía de estilos y el modelo de rama, consultar directamen
 ## Modelo de Ramas
 * Todos los proyectos del departamento deberán apegarse a un modelo de rama
 * La selección del modelo se hará de acuerdo a cada proyecto y su complejidad
-
-| Áreas involucradas |
-|--------------------|
-|                    | 
