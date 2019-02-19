@@ -1,4 +1,5 @@
 ### Políticas de Limpieza
+***
 El objetivo de estas políticas es mantener un espacio de trabajo y de juego limpios, para optimizar el uso de los mismos y cumplir con estándares de higiene y convivencia sana.
 
 Se define dos áreas en el departamento:
@@ -8,3 +9,9 @@ Se define dos áreas en el departamento:
 Cuando se despeje un area (Juegos/Trabajo), se espera que los miembros involucrados dejen el área de trabajo libre de basura o derrame.
 
 Si se usa una de las dos áreas es necesario dejarla como se encontró.
+
+### Al Salir
+***
+Se espera:
+* Identificar libros (fuera del librero), y acomodarlos al librero
+* Cualquier envoltura, papel, envase o similar que se encuentre en ambas areas, se deposite en la basura.
