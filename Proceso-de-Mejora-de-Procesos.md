@@ -25,9 +25,9 @@ El objetivo de está página es describir el proceso que se seguirá para el pro
 * Se anota un "NO" en el apartado de "aprobado".
 8. El nombre del archivo serguirá el siguiente formato.
 
-`V1.0.0_Propuesta_de_[Nombre de Proceso]_[Dia]/[Mes]/[Año]`
+`Propuesta_de_[Nombre de Proceso]_[Dia]/[Mes]/[Año]`
 > Ej: Si quisiera mejorar el Proceso de Mejora de Proceso; El archivo en la carpeta PIP, se llamaría:
-> V1.0.0_Propuesta_de_Proceso_de_Mejora_de_Proceso_19/02/2019
+> Propuesta_de_Proceso_de_Mejora_de_Proceso_19/02/2019
 9. Comunicar a los interesados de Proceso.
 ***
 
