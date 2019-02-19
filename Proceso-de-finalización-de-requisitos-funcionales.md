@@ -2,8 +2,8 @@
 Mantener coherencia dentro de Percept para tener estándares de criterios a cumplir para finalizar un requisito funcional
 ***
 
-##Pre-requisitos
-Lista de requisitos funcionales del proyecto, salida del proceso de [https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos](obtención de requisitos)
+## Pre-requisitos
+Lista de requisitos funcionales del proyecto, salida del proceso de [obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
 ***
 
 ## Contenido
@@ -17,7 +17,7 @@ Cada requisito funcional de cualquier proyecto llevado a cabo por Percept deber�
 |4 |El requisito está aprobado (firmado si es necesario de acuerdo a la visión establecida al inicio del proyecto) por el interesado (stakeholder) correspondiente | |
 |5 |El requisito está desplegado en producción sin errores | | 
 
-Para llevar un control de los requisitos, se usará una [https://docs.google.com/spreadsheets/d/1dKuxM78SzcGrhiFkosBmmGG6QmeUkigFOjWNYhv4WuM/edit?usp=sharing](matriz de trazabilidad) que ayudará al registro de los mismos y sus casos de prueba
+Para llevar un control de los requisitos, se usará una [matriz de trazabilidad](https://docs.google.com/spreadsheets/d/1dKuxM78SzcGrhiFkosBmmGG6QmeUkigFOjWNYhv4WuM/edit?usp=sharing) que ayudará al registro de los mismos y sus casos de prueba
 ***
 
 ## Salida
