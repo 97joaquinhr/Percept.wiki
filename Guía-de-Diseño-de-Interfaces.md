@@ -37,11 +37,12 @@ Estandarizar el diseño de las aplicaciones desarrolladas por el departamento si
 
 
 ### 2. Fondo de color, letras del mismo color en otro tono
+* Si el fondo es azul claro, usa letras azul más obscuro (**no negro o gris**)
+* Si el fondo es azul obscuro, usa letras azul más claro (**no blanco o gris**)
 * La interfaz se ve más limpia
 * Las letras y el fondo no "chocan" 
 
 
-![Colores](https://drive.google.com/uc?export=view&id=1VbmbGNmPuFhlxLqWMz_VW9_Y-pYlRFvY)
 ![Colores2](https://drive.google.com/uc?export=view&id=1o3CbQ7_HffjcebxcnWhLdCkp1uKde2or)
 
 
@@ -63,7 +64,6 @@ Normalmente pensamos:
     * Contenido auxiliar: gris claro
 
 ![Textos](https://drive.google.com/uc?export=view&id=128FR7VGtrBxHl5wAfnCS86WJK7P6iMQ1)
-![Textos2](https://drive.google.com/uc?export=view&id=1GGm42dtKR_2hb6ylQB5R5SidYtmS02zV)
 
 ***
 
@@ -88,7 +88,6 @@ Normalmente pensamos:
 * Simulas una fuente de luz desde arriba y se ve más natural
 
 ![Sombras2](https://drive.google.com/uc?export=view&id=17YZ2pouTWOIPcYhVZHaDmu3ujWJU_Nqw)
-![Sombras](https://drive.google.com/uc?export=view&id=14IUoiTajFSlFU4hCFVjf2_x8zzViQ8AA)
 
 ***
 
