@@ -1,0 +1,40 @@
+## Objetivo
+El objetivo de está página es describir el proceso que se seguirá para la clasificación de riesgos en el proyecto. Esto con el fin de identificar, clasificar, mitigar y de ser necesario tener un plan para contener los posibles riesgos en cada proyecto.
+***
+## Pre-requisitos
+
+* Identificar la fase de vida en la que se encuentra el proyecto.
+* Haber identificado riesgos 
+
+***
+
+## Procedimiento
+
+
+| Paso |   Descripción   | Áreas involucradas |
+|------|:---------------:|--------------------|
+| 1. | Se analizarán cuales son los posibles riesgos para cada una de las siguientes categorías, esta identificación la realiza el líder de equipo al que le corresponde la categoría. <ul align="left"><li><u>De negocio:</u> Cambios significativos en los requisitos del proyecto debido al cambio o transición de prioridades del negocio. (<i><b>Product Owner</b></i>)</li><li><u>De proceso:</u> La implicación de los riesgos al aplicar una técnica fuera del área donde puede ser aplicada o aplicar una técnica fuera de la zona de confort de un integrante del equipo (<i><b>Architecture Owner, Team Leader</b></i>)</li> <li><u>Técnico:</u> Aquel que involucre a la estructura, funcionamiento e interacción entre las partes del software. (<i><b>Architecture Owner</b></i>)</li><li><u>Operacional:</u>  Los problemas que conciernen el soporte y desarrollo de la solución para la organización (<i><b>Team Leader, Product Owner</b></i>)</li><li><u>Organizacional:</u> Aquello que impide la transformación ágil del equipo (<i><b>Team Leader</b></i>)</li></ul> |   |
+| 2. | Se identificará a qué tipo de fuente pertenece el riesgo (<i><b>Interna / Externa</b></i>) <ul align="left"><li><u>Interna:</u> Cuando se ven involucrados sólo los miembros del departamento.</li><li><u>Externa:</u> Cuando se ven involucradas personas ajenas al departamento. </li></ul>   |   |
+| 3. | Asignar un ID de reconocimiento al riesgo.   |   |
+| 4. | Describir de forma clara el riesgo.   |   |
+| 5. | Describir claramente las posibles consecuencias.   |   |
+| 6. | Estimar la probabilidad de que el riego suceda, dicha escala se encontrara en el rango de 1 a 5, siendo 1 poco probable y 5 muy probable.     |   |
+| 7. | Estimar el nivel de impacto que puede traer el riesgo al proyecto, este es acordado por el responsable de la categoría del riesgo.   |   |
+| 8. | Calcular la magnitud del riesgo basándose en la siguiente tabla: ![Tabla de Urgencia](https://drive.google.com/uc?export=view&id=1Gk-4uMueW6MgEcZtG0V0Yj3xOcdxnnR6) | |
+| 9. | A partir de la magnitud generar un plan, tomando como referencia la información en la siguiente tabla: <br>   ![Tabla de Planes](https://drive.google.com/uc?export=view&id=1q7a9b1R1gQ-Y6pKXz2j7khuocxSgGst6) <br> <blockquote> Se sugiere seguir la <a href="https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-manejo-de-riesgos">Guía de manejo de riesgos</a></blockquote> <ul align="left"><li><u>Plan de mitigación:</u> Acciones a seguir para reducir la probabilidad del riesgo.</li> <li><u>Plan de contingencia:</u> Acciones a seguir en dado caso que el riesgo esté sucediendo. </li> <li><u>Aceptar el riesgo:</u> El riesgo es mínimo y no se requiere mitigar o contener.</li></ul>  |   |
+| 10.|  Realizar `sticky notes` de los riesgos que requieran de un Plan de mitigación y de contingencia    |    |
+| 11. | Proponer fecha de reconsideración y registrar un recordatorio en Google calendar.   |    |
+
+***
+## Salida
+Análisis y documento actualizado de gestión de riesgos en las siguientes tablas: 
+ * [Nefrovida](https://docs.google.com/spreadsheets/d/1q_hCYySZpdSj_rmADB4qUV5QeTNFZ-oFpvRXJpR9Fa8/edit?usp=sharing).
+ * [Prolimp](https://docs.google.com/spreadsheets/d/1GkCGJsPN9X8rVovEyUPKDNsS90-I_G-qrwtQcVCVH6o/edit?usp=sharing).
+***
+## Dueño del proceso
+Angel Peña.
+
+Enrique Posada.
+
+
+
