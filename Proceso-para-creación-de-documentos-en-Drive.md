@@ -30,6 +30,7 @@ dependiendo si es un documento que concierne a todo el departamento o a un equip
 |9.3| **Fecha de creación:** Fecha de creación del documento.|CM|
 |9.4| **Versión:** Versión funcional del documento. Por default, ya que es un documento nuevo se pondrá       V1.0.0.|CM|
 |9.5| **Link a versión:** URL al documento nuevo.|CM|
+|9.6| **Encargado:** Nombre del encargado del documento |CM|
 |10| Se cerrará el documento.||
 |11|Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).||
 ***
