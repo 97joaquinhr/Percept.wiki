@@ -17,10 +17,12 @@ La [plantilla mostrada](https://docs.google.com/spreadsheets/d/1LbC0zPs93N_slaA1
 Conforme a la realización de la planeación se realizará un [análisis](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones#an%C3%A1lisis)  y de ser necesario [ajustes](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones#ajustes).
 9. La planeaciones se agregarán  a la carpeta correspondiente de drive:
 
-      * Planeaciones de roles (En la carpeta Percept/Planeaciones de roles)
-      * Planeaciones de áreas (En la carpeta Percept/Planeaciones de áreas)
+      * Planeaciones de roles (En la carpeta Percept/Planeaciones del dpto./Planeaciones de roles)
+      * Planeaciones de áreas (En la carpeta Percept/Planeaciones del dpto./Planeaciones de áreas)
       * Planeaciones respecto al proyecto (En la carpeta Proyecto/Planes)
-      * Planeaciones personales (En la carpeta Percept/Planeaciones personales/("Tu Nombre"))
+      * Planeaciones personales (En la carpeta Percept/Planeaciones del dpto./Planeaciones personales/("Tu Nombre"))
+      * Planeaciones de competencias (En la carpeta Percept/Planeaciones del dpto./Planeaciones de competencias)
+
 
 
 ### Análisis
