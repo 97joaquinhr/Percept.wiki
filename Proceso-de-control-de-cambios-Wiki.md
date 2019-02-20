@@ -34,9 +34,9 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 
 <br/><br/><br/>
 ### Páginas en Linea Base
+
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-
 |1| Categorizar el cambió que se realizará:|CM|
 |2.1| **Cambio mínimo:** |CM|
 |2.1.1|* Se tiene que informar a 2 o ningún miembro del departamento.|CM|
