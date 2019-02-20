@@ -16,7 +16,7 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |1.1|**Cambio mínimo:** * Se tiene que informar a 2 o ningún miembro del departamento.|CM|
 |1.2|**Cambio mediano:** * Se tiene que informar de 3 a 8 miembros del departamento.|CM|
 |1.3|**Cambio grande:** * Se tiene que informar de 9 a 18 miembros del departamento.|CM|
-|2| Si el cambio es mínimo pasar al paso 7, si no, pasar al paso 3.|CM|
+|2|**Si el cambio es mínimo pasar al paso 7, si no, pasar al paso 3.**|CM|
 |3| Generar una solicitud de cambios: [Solicitud de Cambios](https://docs.google.com/document/d/1Xc3CNqXGMp04hPRmWGksu9Fw1Af_HOaSJi6n3WSp2O8/edit#).|CM|
 |4| Agregar el documento de la solicitud a la carpeta de [Solicitudes de Cambios](https://drive.google.com/drive/u/1/folders/12iyUuqkpftA9V2Jf6-P15oZelIbzjQ6H).|CM|
 |5| Mandar el enlace al documento al responsable del documento a cambiar. El responsable se encuentra en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).|CM|
