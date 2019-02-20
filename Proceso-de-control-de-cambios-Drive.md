@@ -24,7 +24,7 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |5.2| Si lo que se cambió en el documento es un cambio mediano se agregará uno al número de en medio. V1.X.0 -> V1.(X+1).0 Por ejemplo: V1.0.0 -> V1.1.0.|CM|
 |5.3| Si lo que se cambió en el documento es un cambio grande se agregará uno al primer número. VX.0.0 -> V(X+1).0.0 Por ejemplo: V1.0.0 -> V2.0.0.|CM|
 |6| Si no está la tabla de control de cambios se agregará al documento. **Es muy importante que este y si no lo está sera notificado el responsable del documento.**|CM|
-|7| Se agregará a la tabla de control de cambios (que se encontrará hasta abajo del documento) los datos necesarios. Favor de seguir la siguiente guía: [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)|CM|
+|7| Se agregará a la tabla de control de cambios (que se encontrará hasta abajo del documento) los datos necesarios. Favor de seguir la siguiente guía: [Guía para tabla de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-tabla-de-control-de-cambios-Drive)|CM|
 |8| El que realizó el cambio tendrá que ir a la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) para registrar la nueva versión.|CM|
 |9| Se modificará la información correspondiente al documento cambiado:|CM|
 |9.1| **ID Documento:** Identificador único del documento. (No se debe cambiar)|CM|
@@ -56,7 +56,7 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |8.2| Si lo que se cambió en el documento es un cambio mediano se agregará uno al número de en medio. V1.X.0 -> V1.(X+1).0 Por ejemplo: V1.0.0 -> V1.1.0.|CM|
 |8.3| Si lo que se cambió en el documento es un cambio grande se agregará uno al primer número. VX.0.0 -> V(X+1).0.0 Por ejemplo: V1.0.0 -> V2.0.0.|CM|
 |9| Si no está la tabla de control de cambios se agregará al documento. **Es muy importante que este y si no lo está sera notificado el responsable del documento.**|CM|
-|10| Se agregará a la tabla de control de cambios (que se encontrará hasta abajo del documento) los datos necesarios. Favor de seguir la siguiente guía: [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)|CM|
+|10| Se agregará a la tabla de control de cambios (que se encontrará hasta abajo del documento) los datos necesarios. Favor de seguir la siguiente guía: [Guía para tabla de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-tabla-de-control-de-cambios-Drive)|CM|
 |11| El que realizó el cambio tendrá que ir a la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) para registrar la nueva versión.|CM|
 |12| Se modificará la información correspondiente al documento cambiado:|CM|
 |12.1| **ID Documento:** Identificador único del documento. (No se debe cambiar)|CM|
