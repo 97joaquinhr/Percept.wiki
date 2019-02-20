@@ -1,11 +1,11 @@
 ## Objetivo
- El objetivo es que los miembros del departamento Percept puedan controlar el registro de cambios del Wiki para que se siga una configuración correcta de la información que se almacena.
+ El objetivo es que los miembros del departamento Percept puedan controlar el registro de cambios del Drive para que se siga una configuración correcta de la información que se almacena.
 ***
 
 ## Pasos
 
 1. Editar el documento que se desea.
-2. Si no está la [tabla de cambios](https://docs.google.com/document/d/1adSSM1R9akIkERP9l_7O0JEntWnrYqzkWZj8W8Uge20/edit), agregarla al final del documento.
+2. Si no está la [tabla de cambios](https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit?usp=sharing), agregarla al final del documento.
 3. Si el documento es nuevo Se tiene que agregar en la tabla (que se encuentra hasta el final de cada hoja de Drive) lo siguiente:
 * ID Cambio: Puede ser el ID del requisito funcional o ID del documento que se está cambiando.
 * Categoría: Grande, debido a que el documento es nuevo.
@@ -17,7 +17,7 @@
 * Impacto: Impacto del documento (Al departamento, equipo o otros documentos).
 4. Si el documento sufrió algún cambio se tiene que agregar en la tabla (que se encuentra hasta abajo de cada hoja de Drive) lo siguiente:
 * ID Cambio: Puede ser el ID del requisito funcional o ID del documento que se está cambiando.
-* Categoría: Categoría del cambio. (Minimo, mediano, grande)
+* Categoría: Categoría del cambio. (Mínimo, mediano, grande)
 * Aprobó: Es el nombre de la persona que aprobó el cambio.
 * Realizó: Es el nombre de la persona que realizó el cambio.
 * Descripción: Breve descripción del cambio que se realizó.
