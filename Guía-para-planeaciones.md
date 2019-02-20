@@ -14,9 +14,9 @@ La plantilla mostrada será base para la definición de una planeación en ella 
 6. Las tareas definidas tendrán que tener un tiempo estimado para fines de mejora continua. Al  finalizar se registrará el tiempo que tomó en la casilla de Tiempo de Ejecución.
 7.  Cuando las tareas sean seleccionadas por los involucrados se anotarán en el área de observaciones, así como cualquier nota necesaria relacionada a ajustes tal como: fecha y razón.
 8. Si se cumplió la fecha límite o la de ajuste se marcará la casilla de Alcanzado.
-Conforme a la realización de la planeación se realizará un análisis  y de ser necesario ajustes.
+Conforme a la realización de la planeación se realizará un [análisis](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones#an%C3%A1lisis)  y de ser necesario [ajustes](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones#ajustes).
 
-## Análisis
+### Análisis
 
 Se generará evidencia escrita en la plantilla de planeación, respecto a lo siguiente
 
@@ -25,7 +25,7 @@ Se generará evidencia escrita en la plantilla de planeación, respecto a lo sig
 
 ***
 
-## Ajustes
+### Ajustes
 
 Cuando por razones de fallas de estimación en encargados o de tiempos, de alcance o inclusive factores externos la planeación falle, se realizarán los ajustes pertinentes. Estos se registrarán de la siguiente manera:
 
