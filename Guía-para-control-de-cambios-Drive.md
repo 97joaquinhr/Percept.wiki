@@ -13,10 +13,8 @@
 * Realizó: Es el nombre de la persona que creó el documento.
 * Descripción: Breve descripción del documento.
 * Razón: Razón por la que se creó el documento.
-* Tiempo inicial: Tiempo inicial en el que se creó el documento.
-* Tiempo final: Tiempo final en el que se modifico por primera vez el documento.
-* Tiempo total: Tiempo total en el que se creo y modifico el documento.
-* Impacto: Impacto del documento.
+* Tiempo: Tiempo total en el que se creo y modifico el documento.
+* Impacto: Impacto del documento (Al departamento, equipo o otros documentos).
 4. Si el documento sufrió algún cambio se tiene que agregar en la tabla (que se encuentra hasta abajo de cada hoja de Drive) lo siguiente:
 * ID Cambio: Puede ser el ID del requisito funcional o ID del documento que se está cambiando.
 * Categoría: Categoría del cambio. (Minimo, mediano, grande)
@@ -24,9 +22,7 @@
 * Realizó: Es el nombre de la persona que realizó el cambio.
 * Descripción: Breve descripción del cambio que se realizó.
 * Razón: Razón por la que se realizó el cambio.
-* Tiempo inicial: Tiempo inicial en el que se realizó el cambio.
-* Tiempo final: Tiempo final en el que se realizó el cambio.
-* Tiempo total: Tiempo total en el que se realizó el cambio.
+* Tiempo: Tiempo total en el que se realizó el cambio.
 * Impacto: Impacto del cambio, puede ser el equipo o los archivos a los que impacta.
 5. Guardar el archivo después de terminar el proceso y cerrar.
 
