@@ -2,15 +2,15 @@
 Que los miembros del departamento puedan identificar las situaciones en las cuales se usarán las herramientas de trabajo designadas.
 
 ***
-## Comunicación
+### Comunicación
 * **Slack:** utilizado para todo comunicado formal que necesite ser compartido a todo el departamento, incluyendo a los maestros consultores
 * **WhatsApp:** utilizado para la comunicación informal entre todos los miembros del equipo del departamento
 
-## Organización
+### Organización
 * **Coda:** utilizado para trabajar la organización del departamento, asignación de tareas, roles así como la documentación de las juntas y fases de desarrollo
 * **Google Calendar:** Todo evento relacionado con el desarrollo de los proyectos deberá ser agendado en el calendario correspondiente (Percept, Nefrovida, Prolimp)
 
-## Trabajo
+### Trabajo
 * **Draw.io:** se utilizará para modelar todos los diagramas requeridos para el diseño y desarrollo de los proyectos
 * **Github:** toda la documentación referente a la información general del departamento, políticas, procesos y formatos se documentará en la wiki dentro del repositorio de Percept. Cada proyecto tendrá su repositorio el cual contendrá el código que será actualizado durante el desarrollo de los mismos
 * **Google Drive:** todos los documentos que sean de interés para todo el departamento o requieran de fácil edición deberán almacenarse en la unidad de trabajo de Percept
