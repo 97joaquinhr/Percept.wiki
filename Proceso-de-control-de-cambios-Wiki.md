@@ -46,7 +46,7 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |2.3.1| * Se tiene que informar de 9 a 18 miembros del departamento.|CM|
 |3| Generar una solicitud de cambios: [Solicitud de Cambios](https://docs.google.com/document/d/1Xc3CNqXGMp04hPRmWGksu9Fw1Af_HOaSJi6n3WSp2O8/edit#).|CM|
 |4| Agregar el documento de la solicitud a la carpeta de [Solicitudes de Cambios](https://drive.google.com/drive/u/1/folders/12iyUuqkpftA9V2Jf6-P15oZelIbzjQ6H).|CM|
-|5| Mandar el enlace al documento al responsable del documento a cambiar. El responsable se encuentra en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).|CM|
+|5| Mandar el enlace al documento al responsable del documento a cambiar. El responsable es la persona que creó la página, se puede encontrar en revisiones.|CM|
 |6|**Si la solicitud es aprobada pasar al paso 7.**|CM|
 |7| Editar la página.|CM|
 |8| Se agregará en el cuadro de texto hasta abajo de la página (Edit message) un mensaje con el siguiente formato:|CM|
