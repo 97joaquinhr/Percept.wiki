@@ -30,6 +30,14 @@ Página de Wiki o documento en Drive.
 |8.1|Se agregará el enlace al Wiki si así se requiere.|PPQA, CM|
 |8.2| Se cambiará el estado del documento en la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 |9|Después de hacer los cambios pertinentes, se avisa en el hilo de Slack correspondiente.|PPQA,CM| 
+
+
+
+<br/><br/><br/>
+
+
+| Paso |   Descripción   | Áreas involucradas |
+|------|:---------------:|--------------------|
 |-------|**Páginas de Wiki**|-------| El enlace de la página que se quiera verificar se publicará en el canal de Slack  #Wiki. Si  la página que se quiera verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con: |PPQA, CM|
 |*| Breve descripción. |PPQA, CM|
 |*| Tipo de documento/página.|PPQA, CM|
