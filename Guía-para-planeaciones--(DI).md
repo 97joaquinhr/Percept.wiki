@@ -20,6 +20,8 @@ Conforme a la realización de la planeación se realizará un [análisis](https:
       * Planeaciones de roles (En la carpeta Percept/Planeaciones de roles)
       * Planeaciones de áreas (En la carpeta Percept/Planeaciones de áreas)
       * Planeaciones respecto al proyecto (En la carpeta Proyecto/Planes)
+      * Planeaciones personales (En la carpeta Percept/Planeaciones personales/("Tu Nombre"))
+
 
 ### Análisis
 
