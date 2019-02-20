@@ -24,7 +24,7 @@ Página de Wiki o documento en Drive.
 |*| Breve descripción. |PPQA, CM|
 |*| Tipo de documento/página.|PPQA, CM|
 |*| Cambio de categoría que se quiera hacer.|PPQA, CM|
-|2|**Ejemplo**: " https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit **Descripción:** Esta plantilla nos servirá para tener un mejor formato de documentos/**Tipo de documento:** Plantilla/**Cambio:** Dinámico a Controlado."|PPQA, CM|
+|2|**Ejemplo**: " https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit **Descripción:** Esta plantilla nos servirá para tener un mejor formato de documentos/**Tipo de página:** Plantilla/**Cambio:** Dinámico a Controlado."|PPQA, CM|
 |3|Para que una **página** pase de ser **dinámica a controlada** deberá ser verificada por 33% del departamento o del equipo al que le concierne.|PPQA, CM|
 |4|Para que una **página** pase de ser **controlada a linea base** deberá ser verificado por el 100% del departamento o del equipo al que le concierne.|PPQA, CM|
 |5|Una vez leído y analizado, se debe responder al hilo del mensaje en Slack: se confirma de leído, se indican observaciones y **si es un proceso** se explica en qué pasos está presente las áreas identificadas como en el siguiente ejemplo: _Área: CM en paso 1,2 y 3_.|PPQA, CM|
