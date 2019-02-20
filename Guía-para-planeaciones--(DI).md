@@ -15,6 +15,11 @@ La [plantilla mostrada](https://docs.google.com/spreadsheets/d/1LbC0zPs93N_slaA1
 7.  Cuando las tareas sean seleccionadas por los involucrados se anotarán en el área de observaciones, así como cualquier nota necesaria relacionada a ajustes tal como: fecha y razón.
 8. Si se cumplió la fecha límite o la de ajuste se marcará la casilla de Alcanzado.
 Conforme a la realización de la planeación se realizará un [análisis](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones#an%C3%A1lisis)  y de ser necesario [ajustes](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-planeaciones#ajustes).
+9. La planeaciones se agregarán  a la carpeta correspondiente de drive:
+
+      * Planeaciones de roles (En la carpeta Percept/Planeaciones de roles)
+      * Planeaciones de áreas (En la carpeta Percept/Planeaciones de áreas)
+      * Planeaciones respecto al proyecto (En la carpeta Proyecto/Planes)
 
 ### Análisis
 
