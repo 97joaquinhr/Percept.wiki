@@ -19,7 +19,7 @@ dependiendo si es un documento que concierne a todo el departamento o a un equip
 |2.3|  **Nombre del documento:** Nombre asignado al documento.|CM|
 |2.4|  * Ejemplo: D1_V1.0.0_Tabla Control de Cambios.|CM|
 |3| Editar el documento con la plantilla indicada.|CM|
-|4| Se agregará la [tabla de control de cambios](https://docs.google.com/document/d/1adSSM1R9akIkERP9l_7O0JEntWnrYqzkWZj8W8Uge20/edit) hasta el final del documento con los datos del creador del documento. Favor de seguir la siguiente guía: [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)|CM|
+|4| Se agregará la [tabla de control de cambios](https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit?usp=sharing) hasta el final del documento con los datos del creador del documento. Favor de seguir la siguiente guía: [Guía para control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-control-de-cambios-Drive)|CM|
 |5| Registar el documento en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).|CM|
 |6| Si el documento pertenece a un proyecto nuevo se agregará una hoja nueva al documento con el nombre del proyecto y se le asignará un color azul.|CM|
 |7| Se agregará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) a la hoja nueva.|CM|
