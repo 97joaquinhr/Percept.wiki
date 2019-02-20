@@ -5,10 +5,10 @@ Dar a conocer al departamento el proceso que se debe de seguir para que un eleme
 Página de Wiki o documento en Drive.
 ***
 ## Procedimiento
+### Documentos en Drive
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-|-------|**Documentos en Drive**|-------| 
-|1|El enlace del documento o página que se quiera verificar se publicará en el canal de Slack  #drive. Si el documento o la página que se quiera verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con: |PPQA, CM|
+|1|El enlace del documento que se quiera verificar se publicará en el canal de Slack  #drive. Si el documento que se quiere verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con: |PPQA, CM|
 |*| Breve descripción. |PPQA, CM|
 |*| Tipo de documento/página.|PPQA, CM|
 |*| Cambio de categoría que se quiera hacer.|PPQA, CM|
@@ -35,10 +35,10 @@ Página de Wiki o documento en Drive.
 
 <br/><br/><br/>
 
-
+### Páginas de Wiki
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-|-------|**Páginas de Wiki**|-------| El enlace de la página que se quiera verificar se publicará en el canal de Slack  #Wiki. Si  la página que se quiera verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con: |PPQA, CM|
+|1|El enlace de la página que se quiera verificar se publicará en el canal de Slack  #wiki. Si la página que se quiere verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con: |PPQA, CM|
 |*| Breve descripción. |PPQA, CM|
 |*| Tipo de documento/página.|PPQA, CM|
 |*| Cambio de categoría que se quiera hacer.|PPQA, CM|
