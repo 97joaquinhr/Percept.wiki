@@ -17,8 +17,18 @@ Página de Wiki o documento en Drive.
 |4|Para que un **documento** pase de ser **controlado a linea base** deberá ser verificado por el 100% del departamento o del equipo al que le concierne.|PPQA, CM|
 |5|Una vez leído y analizado, se debe responder al hilo del mensaje en Slack: se confirma de leído y se indican observaciones.|PPQA, CM|
 |6|En caso de que existan dudas o desacuerdos, se comparten en Slack. Si hay 33% personas o más en descuerdo o con dudas, es obligatorio hacer una junta informativa.  Si son menos de 33% las personas interesadas con dudas, el dueño del documento o página debe de acercarse a discutir personalmente.|PPQA, CM|
-|7|Si el **documento de Drive** pasa de ser **dinámico a controlado** se deberá cambiar en el header la categoría del documento a Controlado.|PPQA, CM|
-|8|Si un **documento de Drive** pasa de ser **controlado a linea base** se deberá cambiar en el header la categoría del documento a Linea Base. Se agregará el enlace al Wiki si así se requiere|PPQA, CM|
+|7|Si el **documento de Drive** pasa de ser **dinámico a controlado** se deberá cambiar en el header la categoría del documento a Controlado. Si no tiene header se agregará. (Favor de ver [plantilla de documentos word](https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit#heading=h.9p5by5ke6ps3))|PPQA, CM|
+|7.1| Se agregará el documento a la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) con los siguientes puntos:|PPQA, CM|
+|*| **ID Documento:** Identificador único del documento. (No se debe cambiar)|CM|
+|*| **Nombre del documento:** Nombre asignado al documento.|CM|
+|*| **Fecha de creación:** Fecha de creación del documento. (No se debe cambiar)|CM|
+|*| **Versión:** Versión funcional del documento.|CM|
+|*| **Link a versión:** URL a la versión funcional del documento.|CM|
+|*| **Responsable:** Nombre del responsable del documento que es al que se le tiene que solicitar el cambio de algún documento que sea linea base. (No se debe cambiar)|CM|
+|*| **Estado:** Controlado.|CM|
+|8|Si un **documento de Drive** pasa de ser **controlado a linea base** se deberá cambiar en el header la categoría del documento a Linea Base. |PPQA, CM|
+|8.1|Se agregará el enlace al Wiki si así se requiere.|PPQA, CM|
+|8.2| Se cambiará el estado del documento en la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 |9|Después de hacer los cambios pertinentes, se avisa en el hilo de Slack correspondiente.|PPQA,CM| 
 |-------|**Páginas de Wiki**|-------| El enlace de la página que se quiera verificar se publicará en el canal de Slack  #Wiki. Si  la página que se quiera verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con: |PPQA, CM|
 |*| Breve descripción. |PPQA, CM|
