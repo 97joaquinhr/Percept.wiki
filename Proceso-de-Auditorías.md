@@ -3,23 +3,26 @@ Definir un procedimiento para realizar auditorías a procesos y productos de tra
 ***
 ## Pre-requisitos
 Modelo del proceso
-Produto
+Producto de Trabajo, como lo puede ser un requisito o historia de usuario terminada.
 ***
 ## Procedimiento
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-| 1    | Crear checklist |  PPQA   |       
-| 2    | Comunicar a auditados | PPQA |
-| 3    | Revisar evidencias | PPQA |
-| 4    | Entrevistar auditados | PPQA |
-| 5    | Realizar un reporte de no conformidades | PPQA |
+| 1    | Crear checklist de auditoría |  PPQA   |       
+| 2    | Comunicar a auditados para que tengan las evidencias listas | PPQA |
+| 3    | Revisar evidencias contra la checklist | PPQA |
+| 4    | Entrevistar a auditados | PPQA |
+| 5    | Realizar un [reporte de no conformidades](https://docs.google.com/document/d/1hanLpjXROtQwlK-7mWrfn6dyNi-qjH0IwL_aWgtaLoA/edit) | PPQA |
 | 6    | Dar retroalimentación a auditados | PPQA |
+
+> Nota: Si hay dudas, consultar [guía de auditorías](https://github.com/97joaquinhr/Percept/wiki/Guía-para-auditorías-de-procesos-y-productos)
 
 ***
 ## Salida
 Reporte de no conformidades
 Seguimiento de incidencias
+
 ***
 ## Dueño del proceso
 Bernardo Laing
