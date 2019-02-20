@@ -1,4 +1,4 @@
-`El nombre del proceso debe de ser Proceso x, x siendo un título descriptivo todo en minúsculas, exceptuando nombres propios.`
+`El nombre del proceso debe de ser Proceso x, x siendo un título descriptivo todo en minúsculas, exceptuando nombres propios. Entre paréntesis se pondrá el estado de la página Dinamico: (DI) o Controlado: (CO).`
 ## Objetivo
 Objetivo del proceso
 ***
