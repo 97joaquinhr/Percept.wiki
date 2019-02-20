@@ -36,7 +36,7 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |13.3| **Fecha de creación:** Fecha de creación del documento. (No se debe cambiar)|CM|
 |13.4| **Versión:** Versión funcional del documento. Nueva versión del documento.|CM|
 |13.5| **Link a versión:** URL a la versión funcional del documento.|CM|
-|13.6| **Responsable:** Nombre del responsable del documento al que se le tiene que solicitar el cambio de algún documento que sea linea base. (No se debe cambiar)
+|13.6| **Responsable:** Nombre del responsable del documento al que se le tiene que solicitar el cambio de algún documento que sea linea base. (No se debe cambiar)|CM|
 |14| Se cerrará el documento.||
 |15| Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0)|CM|
 ***
