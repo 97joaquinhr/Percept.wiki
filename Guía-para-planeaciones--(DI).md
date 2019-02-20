@@ -4,7 +4,7 @@ Tener una base para planeaciones donde se observe el progreso en distintos objet
 
 ## Contenido
 
-La plantilla mostrada será base para la definición de una planeación en ella habrá que:
+La [plantilla mostrada](https://docs.google.com/spreadsheets/d/1LbC0zPs93N_slaA1O165sE2wYuiy8lQBqYTb-aW9NWI/edit#gid=0) será base para la definición de una planeación en ella habrá que:
 
 1. Definir la meta a la que se quiere alcanzar.
 2. Romper la meta en distintos objetivos alcanzables que permitan culminar la meta
