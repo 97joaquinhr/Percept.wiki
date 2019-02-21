@@ -21,5 +21,11 @@ Ejemplo:
 ## Salida
 Resultado esperado del proceso
 ***
+## Auditoría
+Area o grupo de personas que checarán que el proceso se este cumpliendo
+***
+
 ## Dueño del proceso
 Aquí se asigna un encargado para el proceso.
+### Estado:
+Dinámico/Controlado (Nota: Cuando se vuelve **linea base** se remueve este apartado.
