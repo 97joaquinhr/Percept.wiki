@@ -23,4 +23,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum in ornare an
 
 ***
 
-## Responsable: **Nombre de responsable de la página** 
+### Responsable: **Nombre de responsable de la página** 
+### Estado: **Dinámico/Controlado** (Nota: Cuando se vuelve **linea base** se remueve este apartado.
