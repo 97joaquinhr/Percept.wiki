@@ -1,7 +1,7 @@
 ### Guía para auditorías de procesos y productos
 
 ## Objetivo
-Proveer a cada miembro del departamento el una manera de realizar auditorías.
+Proveer a cada miembro del departamento una manera de realizar auditorías.
 
 ***
 
