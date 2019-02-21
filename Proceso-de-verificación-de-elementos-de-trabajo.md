@@ -17,7 +17,7 @@ Página de Wiki o documento en Drive.
 |4|Para que un **documento** pase de ser **controlado a linea base** deberá ser verificado por el 100% del departamento o del equipo al que le concierne.|PPQA, CM|
 |5|Una vez leído y analizado, se debe responder al hilo del mensaje en Slack: se confirma de leído y se indican observaciones.|PPQA, CM|
 |6|En caso de que existan dudas o desacuerdos, se comparten en Slack. Si hay 33% personas o más en descuerdo o con dudas, es obligatorio hacer una junta informativa.  Si son menos de 33% las personas interesadas con dudas, el dueño del documento o página debe de acercarse a discutir personalmente.|PPQA, CM|
-|7|Si el **documento de Drive** pasa de ser **dinámico a controlado** se deberá cambiar en el header la categoría del documento a Controlado. Si no tiene header se agregará. (Favor de ver [plantilla de documentos word](https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit#heading=h.9p5by5ke6ps3))|PPQA, CM|
+|7|Si el **documento de Drive** pasa de ser **dinámico a controlado** se deberá cambiar en el header la categoría del documento a Controlado. Si no tiene header se agregará. (Favor de ver [plantilla de documentos word](https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit#heading=h.9p5by5ke6ps3)) Una vez que un documento pase de dinámico a controlado se deberá de empezar a seguir el siguiente proceso: [Proceso de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive) el apartado de Documentos Controlados.|PPQA, CM|
 |7.1| Se agregará el documento a la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) con los siguientes puntos:|PPQA, CM|
 |*| **ID Documento:** Identificador único del documento. (No se debe cambiar)|CM|
 |*| **Nombre del documento:** Nombre asignado al documento.|CM|
@@ -26,7 +26,7 @@ Página de Wiki o documento en Drive.
 |*| **Link a versión:** URL a la versión funcional del documento.|CM|
 |*| **Responsable:** Nombre del responsable del documento que es al que se le tiene que solicitar el cambio de algún documento que sea linea base. (No se debe cambiar)|CM|
 |*| **Estado:** Controlado.|CM|
-|8|Si un **documento de Drive** pasa de ser **controlado a linea base** se deberá cambiar en el header la categoría del documento a Linea Base. |PPQA, CM|
+|8|Si un **documento de Drive** pasa de ser **controlado a linea base** se deberá cambiar en el header la categoría del documento a Linea Base. Una vez que un documento pase de controlado a linea base se deberá de empezar a seguir el siguiente proceso: [Proceso de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive) el apartado de Documentos Linea Base.|PPQA, CM|
 |8.1|Se agregará el enlace al Wiki si así se requiere.|PPQA, CM|
 |8.2| Se cambiará el estado del documento en la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 |9|Después de hacer los cambios pertinentes, se avisa en el hilo de Slack correspondiente.|PPQA,CM| 
