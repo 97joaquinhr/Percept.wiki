@@ -5,6 +5,9 @@ Dar a conocer al departamento el proceso que se debe de seguir para que un eleme
 Página de Wiki o documento en Drive.
 ***
 ## Procedimiento
+
+**Este proceso aplica a los elementos de trabajo que se identifiquen como elementos de configuración favor de leer las [Políticas de identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n).**
+
 ### Documentos en Drive
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
@@ -50,8 +53,6 @@ Página de Wiki o documento en Drive.
 |7| Si una **página en Wiki** pasa de ser **dinámica a controlada** se deberá cambiar el **Estado** Dinámico a Controlado. (Se deberá de encontrar hasta el final de la página, favor de checar: [Formato página Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-p%C3%A1gina-Wiki)). Una vez que haya pasado de dinámico a controlado se deberá de seguir el siguiente proceso: [Proceso de control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki) el apartado de Controlado.|PPQA, CM|
 |8| Si una **página en Wiki** pasa de ser **controlada a linea base** se deberá quitar de la página **Estado** y su contenido. (Que se encuentra hasta el final de la página) El enlace a la página se agregará al Home del Wiki del departamento o del equipo. Una vez que haya pasado de controlado a linea base se deberá de seguir el siguiente proceso: [Proceso de control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki) el apartado de Linea Base.||PPQA, CM|
 |9|Después de hacer los cambios pertinentes, se avisa en el hilo de Slack correspondiente.|PPQA, CM|
-
-**Este proceso aplica a los elementos de trabajo que se identifiquen como elementos de configuración favor de leer las [Políticas de identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n).**
 ***
 ## Salida
 Se logra un acuerdo con respecto al elemento de configuración, si es aprobado, se cambia la categoría del elemento de configuración, **si es un proceso** se identifican las áreas de proceso por pasos y **si es una página del Wiki** se crea un enlace al elemento de configuración en la línea base.
