@@ -19,7 +19,11 @@ Identificar un conflicto ético y haber consultado con al menos otro integrante 
 ***
 
 ## Salida
-Concientización del conflicto y las acciones, en caso de ser necesarias, a seguir para mitigarlo
+Hilo de discusión en el que todos los involucrados reflexionan el conflicto y proponen las acciones, en caso de ser necesarias, a seguir para mitigarlo
+***
+
+## Auditoría
+
 ***
 
 ## Dueños del proceso
@@ -27,4 +31,8 @@ Andres Raygadas
 
 Enrique Posada
 
-Oscar Lermo
+Oscar Lerma
+
+## Estado
+
+Controlado
