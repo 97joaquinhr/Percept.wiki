@@ -154,7 +154,7 @@ Normalmente pensamos:
 
 * Da jerarquía con colores, por ejemplo: el nombre está mas obscuro que el teléfono y el precio que la dirección
 
-* Si el label es evidente, probablemente no sea necesario. Por ejemplo: es evidente que es número de teléfono
+* Si el label es evidente, probablemente no sea necesario. Por ejemplo: es evidente que es un número de teléfono
     * Es evidente que es una dirección
     * Es evidente que es el precio
 
@@ -196,6 +196,13 @@ Normalmente pensamos:
 
 ***
 
+## Responsable
+
+Andres Raygadas
+
+## Estado
+
+Controlado
 
 
 **Fuentes:**
