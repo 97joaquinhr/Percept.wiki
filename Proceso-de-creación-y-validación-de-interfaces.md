@@ -22,7 +22,17 @@ Requisitos aprovados y validados por el cliente.
 Diseños de interfaz a bajo y alto nivel aprobados por el cliente que establecen la línea de diseño a seguir por el equipo de desarrollo. 
 ***
 
+## Auditoría
+Andrés Raygadas 
+
+Albero Martín
+
+***
+
 ## Dueño del proceso
 Andrés Raygadas
 
 Alberto Martín
+
+## Estado
+Controlado
