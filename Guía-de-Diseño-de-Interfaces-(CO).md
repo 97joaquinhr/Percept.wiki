@@ -1,6 +1,8 @@
 ## Objetivo
 Estandarizar el diseño de las aplicaciones desarrolladas por el departamento siguiendo buenas prácticas de UX y UI.
 
+***
+
 ## Índice
 * [1. Elegir paleta de colores](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces-(CO)#1-elegir-paleta-de-colores)
 * [2. Fondo de color, letras del mismo color en otro tono](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces-(CO)#2-fondo-de-color-letras-del-mismo-color-en-otro-tono)
@@ -15,6 +17,8 @@ Estandarizar el diseño de las aplicaciones desarrolladas por el departamento si
 * [11. Usa fondos claros, con letras más obscuras. En lugar de fondos obscuros, con letras en tono claro](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces-(CO)#11-usa-fondos-claros-con-letras-más-obscuras-en-lugar-de-fondos-obscuros-con-letras-en-tono-claro)
 * [12. Escribe los textos en lenguaje más natural](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces-(CO)#12-escribe-los-textos-en-lenguaje-más-natural)
 * [13. Los labels son secundarios, lo que importa es el valor](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Diseño-de-Interfaces-(CO)#13-los-labels-son-secundarios-lo-que-importa-es-el-valor)
+
+***
 
 ## Contenido
 ### 1. Elegir paleta de colores
