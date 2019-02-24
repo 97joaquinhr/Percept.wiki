@@ -23,7 +23,7 @@ Hilo de discusión en el que todos los involucrados reflexionan el conflicto y p
 ***
 
 ## Auditoría
-
+Comité de ética
 ***
 
 ## Dueños del proceso
