@@ -43,8 +43,8 @@ Cuando por razones de fallas de estimación en encargados o de tiempos, de alcan
 
 
 ***
-
-
+### Estado: 
+Dinámico
 
 
 
