@@ -2,7 +2,7 @@
 Que los miembros del departamento ejecuten y tomen decisiones en favor del departamento y con el mayor numero de acuerdos para una convivencia sana.
 ***
 
-## Políticas
+## Contenido
 Cualquier decisión que el departamento tome debe de alinearse a los siguientes parámetros:
 * Comparte la visión y misión del departamento.
 * Si la decisión involucra a varios, se debe llevar a cabo un proceso de votación.
@@ -14,6 +14,10 @@ Cualquier decisión que el departamento tome debe de alinearse a los siguientes 
 
 ## Conclusión 
 Los individuos que conforman el departamento deberán velar por él mismo,  sin olvidar los valores básicos de la organización.
+
+### Estado: 
+Controlado
+
 
 
 
