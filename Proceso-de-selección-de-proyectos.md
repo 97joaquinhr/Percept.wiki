@@ -31,4 +31,7 @@ Comunicado particular (carta) a Stakeholders correspondientes conforme a la deci
 ## Dueño de proceso
 Manuel García Huerta.
 
+### Estado: 
+Controlado
+
 
