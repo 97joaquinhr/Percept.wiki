@@ -43,3 +43,5 @@ Realizar un seguimiento del proceso por medio de auditorías.
 ## Dueño del Proceso
 
 Joaquín Herrera Ramos
+### Estado: 
+Controlado
