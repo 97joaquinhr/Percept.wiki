@@ -27,8 +27,6 @@ Estandarizar la creación de procesos.
 |   8   |         Presentar el proceso resultante como un boceto el cual pueda cambiar, cumpliendo el [formato](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso).        |                    |    
 |    9  |        Aplicar el [proceso de verificación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-procesos).         |                    |    
 |    10  |       Actualizar boceto cómo versión final de linea base (cumpliendo con el formato de procesos y completando el proceso de verificación).          |                    |    
-|     11 |         Informar al área de PMC para definir métricas y  evidencias, si es necesario; Iniciando el proceso de seguimiento cuando este se encuentre en linea base y ejecutándose.         |                    |                    
-
 
 
 
