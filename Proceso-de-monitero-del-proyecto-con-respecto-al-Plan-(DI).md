@@ -14,12 +14,12 @@ Una fecha preestablecida dentro del plan definido para una auditoría.
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-|1|Verificar que se cumplan los costos del proyecto. Las horas planeadas deben corresponder con respecto a las Horas reales|PP|
-|2|Verificar que se cumplan los tiempos del proyecto. Que se sigan las fechas estableciadas dentro del plan y herramientas como Gantt| PP|
+|1|Verificar que se cumplan los costos del proyecto. Las horas planeadas deben corresponder con respecto a las horas reales|PP|
+|2|Verificar que se cumplan los tiempos del proyecto. Que se sigan las fechas establecidas dentro del plan y herramientas como Gantt| PP|
 |3|Verificar que se alcance el desempeño del proyecto. Las herramientas elegidas para el desempeño demuestran evidencias del avance esperado del equipo.| PP|
-|4|Verificar que se este trabajando rumbo a los compromisos del departamento. Que exista un avance tanto en los objetivos del departamento como en los objetivos individuales de los integrantes.| PP|
-|5|Verificar que se Monitoreen y Controlen los riesgos del proyecto. Existir evidencia de las reconsideraciones de riesgos y la implementacion de planes necesarios| PP, RSKM|
-|6|Verificar que el involucramiento de los stakeholders. Se cumplen las reuniones minimas establecidas o se sigue el plan de comunicación establecida| PP|
+|4|Verificar que se esté trabajando rumbo a los compromisos del departamento. Que exista un avance tanto en los objetivos del departamento como en los objetivos individuales de los integrantes.| PP|
+|5|Verificar que se Monitoreen y Controlen los riesgos del proyecto. Existir evidencia de las reconsideraciones de riesgos y la implementación de planes necesarios| PP, RSKM|
+|6|Verificar que el involucramiento de los stakeholders. Se cumplen las reuniones mínimas establecidas o se sigue el plan de comunicación establecida| PP|
 |7|Verificar la Documentación del proyecto. Se siguen los estándares y guías definidos para arquitectura, código y manuales de usuario| PP|
 
 # Salida 
