@@ -1,4 +1,4 @@
-### Titulo con primera letra en mayúsculas y las demás en minúsculas. Nombres propios con Mayúscula en las iniciales. Entre paréntesis el estado de la página Dinámico: (DI) o Controlado: (CO).
+### Titulo con primera letra en mayúsculas y las demás en minúsculas. Nombres propios con Mayúscula en las iniciales. 
 
 ## Objetivo
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum in ornare ante, sed suscipit justo. Praesent pretium neque ut mollis tempus. Duis non ante condimentum, finibus mauris sit amet, iaculis ante. 
