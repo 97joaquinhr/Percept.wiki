@@ -24,5 +24,6 @@ Serán realizadas por el comité de Ética.
 ***
 ## Dueño del proceso
 Manuel García Huerta.
-### Estado: 
+***
+## Estado: 
 Controlado
