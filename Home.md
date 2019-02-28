@@ -26,7 +26,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Guías
-1. [Guía de branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-Branding)
+1. [Guía de branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-branding)
 ***
 
 # Formatos
