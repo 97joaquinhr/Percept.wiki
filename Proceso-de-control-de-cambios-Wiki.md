@@ -44,20 +44,23 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |2.2.1| Se tiene que informar de 3 a 8 miembros del departamento.|CM|
 |2.3| **Cambio grande:**|CM|
 |2.3.1| * Se tiene que informar de 9 a 18 miembros del departamento.|CM|
-|3| Generar una solicitud de cambios: [Solicitud de Cambios](https://docs.google.com/document/d/1Xc3CNqXGMp04hPRmWGksu9Fw1Af_HOaSJi6n3WSp2O8/edit#).|CM|
-|4| Agregar el documento de la solicitud a la carpeta de [Solicitudes de Cambios](https://drive.google.com/drive/u/1/folders/12iyUuqkpftA9V2Jf6-P15oZelIbzjQ6H).|CM|
-|5| Mandar el enlace al documento al responsable del documento a cambiar. El responsable estará anotado hasta el final de la página.|CM|
-|6|**Si la solicitud es aprobada pasar al paso 7.**|CM|
-|7| Editar la página.|CM|
-|8| Se agregará en el cuadro de texto hasta abajo de la página (Edit message) un mensaje con el siguiente formato:|CM|
-|8.1| **[Categoría]:** Categoría del cambio que se realizó entre corchetes.|CM|
-|8.2| **(Aprobó):** Nombre y apellido de quien aprobó el cambio entre paréntesis. |CM|
-|8.3| **Descripción:** Descripción del cambio.|CM|
-|8.4| **{Tiempo total}:** Tiempo total en minutos que tomó en realizar el cambio.|CM|
-|8.5| **`*`Razón:`*`** Razón por la que se realizó el cambio.|CM|
-|8.6| **-Impacto:-** Impacto del cambio.|CM|
-|8.7|**Ejemplo:** [Mínimo] (Jorge Niño) Se agregaron descripciones. {1 min} * Para que sea más fácil entender el documento. * - Solo este documento. -|CM|
-|9| Se guardaran los cambios (Save Page).||
+|3| *Si el cambio se realiza en un proceso* |CM|
+|4| Generar una propuesta de mejora de proyecto (PIP): [Propuesta de mejora de proyecto](https://docs.google.com/document/d/1O-gQBGmiyN9tqy_1iLshi9k46iIvnBC7LT_FY1vmnNo/edit).|CM|
+|5| *Si el cambio se realiza en una página* |CM|
+|6| Generar una solicitud de cambios: [Solicitud de Cambios](https://docs.google.com/document/d/1Xc3CNqXGMp04hPRmWGksu9Fw1Af_HOaSJi6n3WSp2O8/edit#).|CM|
+|7| Agregar el documento de la solicitud a la carpeta de [Solicitudes de Cambios](https://drive.google.com/drive/u/1/folders/12iyUuqkpftA9V2Jf6-P15oZelIbzjQ6H).|CM|
+|8| Mandar el enlace al documento al responsable del documento a cambiar. El responsable estará anotado hasta el final de la página.|CM|
+|9|**Si la solicitud es aprobada pasar al paso 10.**|CM|
+|10| Editar la página.|CM|
+|11| Se agregará en el cuadro de texto hasta abajo de la página (Edit message) un mensaje con el siguiente formato:|CM|
+|11.1| **[Categoría]:** Categoría del cambio que se realizó entre corchetes.|CM|
+|11.2| **(Aprobó):** Nombre y apellido de quien aprobó el cambio entre paréntesis. |CM|
+|11.3| **Descripción:** Descripción del cambio.|CM|
+|11.4| **{Tiempo total}:** Tiempo total en minutos que tomó en realizar el cambio.|CM|
+|11.5| **`*`Razón:`*`** Razón por la que se realizó el cambio.|CM|
+|11.6| **-Impacto:-** Impacto del cambio.|CM|
+|11.7|**Ejemplo:** [Mínimo] (Jorge Niño) Se agregaron descripciones. {1 min} * Para que sea más fácil entender el documento. * - Solo este documento. -|CM|
+|12| Se guardaran los cambios (Save Page).||
 ***
 
 ## Salida
