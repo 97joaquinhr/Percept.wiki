@@ -9,7 +9,7 @@ Que los miembros del departamento puedan identificar las situaciones en las cual
 * **WhatsApp:** utilizado para la comunicación informal entre todos los miembros del equipo del departamento
 
 ### Organización
-* **Coda:** utilizado para trabajar la organización del departamento, asignación de tareas, roles así como la documentación de las juntas y fases de desarrollo
+* **Coda:** utilizado para trabajar la organización del departamento, asignación de roles, tareas,  así como la toma de tiempos de las actividades 
 * **Google Calendar:** Todo evento relacionado con el desarrollo de los proyectos deberá ser agendado en el calendario del departamento
 
 ### Trabajo
