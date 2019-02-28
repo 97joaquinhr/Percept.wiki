@@ -11,4 +11,7 @@ Es importante un espacio de recreación para mantener al equipo motivado, sin em
 - Para el uso de la bocina:
     - El volumen no debe ser muy alto durante las horas de clases para no molestar otros salones.
     - Existe un bot para agregar canciones a la playlist, cualquiera que quiera escuchar algo, puede hacer uso de él.
-- Diktatur esta prohibido después de que el análisis de Customer Journey Map fuera tan deficiente.
+
+***
+### Responsable: 
+Joaquín Herrera Ramos
