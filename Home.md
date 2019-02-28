@@ -25,6 +25,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
 3. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
 4. [Validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos)
+5. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-finalizaci%C3%B3n-de-requisitos-funcionales)
 ***
 
 # Guías
