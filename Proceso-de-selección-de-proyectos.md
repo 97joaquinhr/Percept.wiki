@@ -4,7 +4,7 @@ Definir un procedimiento que brinde la capacidad de decidir como Departamento la
 
 ## Pre-requisitos
 Propuestas de proyectos impartidas por los Stakeholders.
-
+***
 ## Procedimiento
 
 | Paso |   Descripción   | Áreas involucradas |
@@ -16,7 +16,7 @@ Propuestas de proyectos impartidas por los Stakeholders.
 |   5   |     Al terminar las votaciones, se censará una decisión final donde el 66% de los involucrados decidirá el/los proyectos que el departamento trabajará.            |    PP                |    
  
 
-
+***
 ### Categorías
 
      * Conjuntos de proyectos a trabajar.
@@ -24,9 +24,13 @@ Propuestas de proyectos impartidas por los Stakeholders.
      * Ventajas y Desventajas de acuerdo a los objetivos del departamento.
      * Tiempo disponible para el desarrollo de los proyectos.
 
-
+***
 ## Salida
 Comunicado particular (carta) a Stakeholders correspondientes conforme a la decisiones tomadas.
+***
+## Auditoría
+Los PM's encargados.
+***
 
 ## Dueño de proceso
 Manuel García Huerta.
