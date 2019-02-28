@@ -18,5 +18,8 @@ Necesidad de una junta.
 ## Salida
 Un evento en el calendario, un plan de trabajo, una minuta y una grabación en la carpeta correspondiente.
 ***
+##Auditorías
+Francisco Palacios y Maritza Rosales
+***
 ## Dueño del proceso
 Francisco Palacios y Maritza Rosales
