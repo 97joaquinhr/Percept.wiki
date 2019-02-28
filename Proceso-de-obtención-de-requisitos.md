@@ -28,6 +28,3 @@ SEPG de Gestión de Requisitos
 ## Dueño del proceso
 Alberto Martin.
 Francisco Palacios.
-
-### Estado:
-Controlado
