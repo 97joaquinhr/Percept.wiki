@@ -8,7 +8,7 @@ Definir una práctica concisa por medio de la cual podamos obtener los requerimi
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
 |1 |Establecer claramente los criterios para distinguir proveedores de requisitos |REQM |
-|2 |Identificar necesidades concretas a solucionar |REQM, PP |  
+|2 |Identificar necesidades concretas a solucionar |REQM, PP, RSKM |  
 |3 |Identificar de roles involucrados |REQM, PP |  
 |4 |Priorizar necesidades con base al conocimiento tanto del problema/negocio/situación como la experiencia previa |REQM, PP |  
 |5 |Desglosar las necesidades en requisitos |REQM |  
