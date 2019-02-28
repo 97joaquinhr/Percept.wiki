@@ -1,3 +1,7 @@
+### _Para procesos en pagina Wiki_
+
+_Seguir el siguiente [enlace](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso)_
+
 ### Titulo con primera letra en mayúsculas y las demás en minúsculas. Nombres propios con Mayúscula en las iniciales. 
 
 ## Objetivo
@@ -14,6 +18,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum in ornare an
 * Lorem ipsum dolor sit amet
 * Lorem ipsum dolor sit amet
 * Lorem ipsum dolor sit amet
+
+
+
 
 ***
 
