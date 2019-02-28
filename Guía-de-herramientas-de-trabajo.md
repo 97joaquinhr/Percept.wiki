@@ -14,6 +14,7 @@ Que los miembros del departamento puedan identificar las situaciones en las cual
 
 ### Trabajo
 * **Draw.io:** se utilizará para modelar todos los diagramas requeridos para el diseño y desarrollo de los proyectos
+* **Lucid Chart:** al igual que Draw.io, se utilizará para modelar todos los diagramas requeridos para el diseño y desarrollo de los proyectos
 * **Github:** toda la documentación referente a la información general del departamento, políticas, procesos y formatos se documentará en la wiki dentro del repositorio de Percept. Cada proyecto tendrá su repositorio el cual contendrá el código que será actualizado durante el desarrollo de los mismos
 * **Google Drive:** todos los documentos que sean de interés para todo el departamento o requieran de fácil edición deberán almacenarse en la unidad de trabajo de Percept
 * **IDE:** para la elección del IDE con el que trabajará el equipo se deberá seguir la [Guía de Entorno de Desarrollo Integrado](https://github.com/97joaquinhr/Percept/wiki/Guía-de-Entorno-de-Desarrollo-Integrado-(IDE))
