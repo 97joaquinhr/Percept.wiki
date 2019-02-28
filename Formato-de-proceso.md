@@ -22,7 +22,7 @@ Ejemplo:
 Resultado esperado del proceso
 ***
 ## Auditoría
-Area o grupo de personas que checarán que el proceso se este cumpliendo
+Área o grupo de personas que checarán que el proceso se este cumpliendo
 ***
 
 ## Dueño del proceso
