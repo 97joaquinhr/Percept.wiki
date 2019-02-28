@@ -21,6 +21,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 # Procesos
 1. [Proceso de verificación de elementos de trabajo](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo)
 2. [Proceso para presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
+3. [Proceso de obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
 ***
 
 # Guías
