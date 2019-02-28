@@ -16,6 +16,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 
 # Políticas
 1. [Políticas de recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-recreaci%C3%B3n)
+2. [Política de toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-toma-de-decisiones)
 ***
 
 # Procesos
