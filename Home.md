@@ -15,19 +15,20 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Políticas
-1. [Políticas de recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-recreaci%C3%B3n)
-2. [Política de toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-toma-de-decisiones)
+1. [Recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-recreaci%C3%B3n)
+2. [Toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-toma-de-decisiones)
+3. [Código](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-c%C3%B3digo)
 ***
 
 # Procesos
-1. [Proceso de verificación de elementos de trabajo](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo)
-2. [Proceso para presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
-3. [Proceso de obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
-4. [Proceso de validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos)
+1. [Verificación de elementos de trabajo](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo)
+2. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
+3. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
+4. [Validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos)
 ***
 
 # Guías
-1. [Guía de branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-branding)
+1. [Branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-branding)
 ***
 
 # Formatos
