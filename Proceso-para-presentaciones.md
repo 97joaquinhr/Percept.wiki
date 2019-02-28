@@ -27,5 +27,10 @@ El objetivo de este proceso es asegurar la calidad de las presentaciones que hag
 * Encargado de minuta
 * Mensajes informando a los interesados de la duración de la presentación
 ***
+## Auditoría
+Program Managers
+***
 ## Dueño del proceso
 Joaquín Herrera Ramos
+### Estado:
+Controlado
