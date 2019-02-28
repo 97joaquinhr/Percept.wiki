@@ -32,6 +32,3 @@ SEPG de Gestión de Requisitos
 ***
 ## Dueño del proceso
 Francisco Palacios 
-
-### Estado:
-Controlado
