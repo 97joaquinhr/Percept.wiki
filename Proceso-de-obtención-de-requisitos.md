@@ -20,7 +20,14 @@ Definir una práctica concisa por medio de la cual podamos obtener los requerimi
 ## Salida
 Paquetes de requisitos respecto al proyecto.
 ***
+
+## Auditoría
+SEPG de Gestión de Requisitos
+***
+
 ## Dueño del proceso
 Alberto Martin.
-
 Francisco Palacios.
+
+### Estado:
+Controlado
