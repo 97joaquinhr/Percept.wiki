@@ -14,13 +14,7 @@ Necesidad de una junta.
 | 5    | Durante la junta es necesario grabar con un celular el audio y las conversaciones para referencias futuras, el responsable de esta acción debe corresponder al designado durante el plan de junta. |  |
 | 6    | Los archivos generados, el plan de junta, la minuta, y el audio, deben de ser subidos a una carpeta nueva dentro de la carpeta llamada Juntas, dentro de la carpeta correspondiente a cada proyecto. El nombre de la carpeta nueva debe de tener la estructura siguiente: Número_Tema_Fecha. Ejemplo: 1_Requisitos_iniciales_23ene2019
 
-
-Por otra parte, después de cada semana se generará una relación gráfica de los tiempos estimados contra los reales en torno a la cantidad de temas tratados, se gestionará alrededor de una rúbrica de 4 puntos:
-
-         * Ideal: Dentro de un rango de 0-20% de error de estimación.
-         * Mejorable: Dentro de un rango de 20-30% de error de estimación.
-         * Irreal: Dentro de un rango de 30-50% de error de estimación.
-         * Crítico: Rango mayor a 50% de error de estimación. |  |
+| 7    | Después de cada semana se generará una relación gráfica de los tiempos estimados contra los reales en torno a la cantidad de temas tratados, se gestionará alrededor de una rúbrica de 4 puntos: <ul align="left"><li><u> Ideal:</li></u> Dentro de un rango de 0-20% de error de estimación. <li><u> Mejorable: </li></u>  Dentro de un rango de 20-30% de error de estimación. <li><u> Irreal: </li></u>  Dentro de un rango de 30-50% de error de estimación.<li><u> Crítico: </li></u> Rango mayor a 50% de error de estimación. |  |
 ***
 ## Salida
 Un evento en el calendario, un plan de trabajo, una minuta y una grabación en la carpeta correspondiente.
