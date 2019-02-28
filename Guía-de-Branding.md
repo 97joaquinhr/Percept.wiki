@@ -18,3 +18,11 @@ Todos los documentos producidos por Percept tengan el mismo estilo y mantengan l
 * Índice (De ser necesario)
 * Bibliografía y/o anexos (De ser necesario y en itálicas y en formato APA)
 * * Ejemplo: UCA. (2007). EL DOCUMENTO. Retrieved January 30, 2019, from http://bibrepo.uca.es:81/biblioteca/guiasymanuales/BUCA_Documento_Concepto.pdf
+
+***
+
+### Responsable:
+Francisco Palacios
+
+### Estado:
+Controlado
