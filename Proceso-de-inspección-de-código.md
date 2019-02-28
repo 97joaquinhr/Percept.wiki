@@ -10,7 +10,7 @@ Pull-Request de una funcionalidad terminada y previamente verificada por el desa
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
 |   1  | Asegurar el entendimiento de la funcionalidad implementada por parte del revisor. Esto incluye proveer al revisor de la documentación de diseño de la funcionalidad. |  PPQA |
-| 2 | Crear una copia de la [checklist de inspección de código](https://docs.google.com/spreadsheets/d/1FuH0sB9KxrHh3-E6hvXoDBo6-_qhCwaMXf7jgqDkwEs/edit#gid=0) en la carpeta de drive del equipo | PPQA |
+| 2 | Crear una copia de la [checklist de inspección de código](https://docs.google.com/spreadsheets/d/1FuH0sB9KxrHh3-E6hvXoDBo6-_qhCwaMXf7jgqDkwEs/edit#gid=0) en la carpeta de drive del equipo | PPQA, MA |
 | 3 | Busqueda de defectos por parte del revisor, buscando línea por línea para cada punto de la checklist. Se registran los defectos que se encontraron, y la línea en la que fueron encontrados | PPQA |
 | 4 | Detallar los defectos encontrados, especificando si se considera un error mayor o menor | PPQA |
 | 5 | Por cada defecto, estimar el tiempo de tomará al desarrollador corregirlo. | PPQA |
