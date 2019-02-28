@@ -7,7 +7,7 @@ Necesidad de una junta.
 ## Procedimiento
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-| 1    | Llenar la plantilla del [plan de junta](https://drive.google.com/open?id=1l_y8MCPQlVNLaAjBexZnIl9Ll_wg2LHbgAIoYS_-Edk).
+| 1     Llenar la plantilla del [plan de junta](https://drive.google.com/open?id=1l_y8MCPQlVNLaAjBexZnIl9Ll_wg2LHbgAIoYS_-Edk).
 Dentro de esta plantilla se encuentran las siguientes secciones:
 	* Motivo
 
