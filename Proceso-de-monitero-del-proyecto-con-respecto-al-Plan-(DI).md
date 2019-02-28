@@ -1,8 +1,10 @@
-# Objetivo
+## Objetivo
 
 El objetivo del proceso es definir el nivel de seguimiento del plan del proyecto.
 
-# Pre-requisitos
+***
+
+## Pre-requisitos
 
 Un plan del proyecto a evaluar y una bitácora del mismo en donde se registre el avance del proyecto. Ésta nos servirá como guía para darle seguimiento al proyecto.
 
@@ -10,7 +12,8 @@ Se requiere una petición formal por parte de algún líder de equipo, miembro d
 
 Una fecha preestablecida dentro del plan definido para una auditoría.
 
-# Procedimiento
+***
+## Procedimiento
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
@@ -22,20 +25,24 @@ Una fecha preestablecida dentro del plan definido para una auditoría.
 |6|Verificar que el involucramiento de los stakeholders. Se cumplen las reuniones mínimas establecidas o se sigue el plan de comunicación establecida| PP|
 |7|Verificar la Documentación del proyecto. Se siguen los estándares y guías definidos para arquitectura, código y manuales de usuario| PP|
 
-# Salida 
+***
+## Salida 
 
 Reporte general de todos los campos mencionados anteriormente, donde se comparará y evaluará el nivel en el que siguen las estipulaciones marcadas en el plan de proyecto.
 o
 Reporte de un área específica que necesita un chequeo especial.
 
-# Auditoría
+***
+## Auditoría
 
 SPGE de PMC - Lino Contreras
 
-# Dueño del Proceso
+***
+## Dueño del Proceso
 
 Huitznahui Bolaños Mejía
 
-# Estado
+***
+## Estado
 
 Documento dinámico 
