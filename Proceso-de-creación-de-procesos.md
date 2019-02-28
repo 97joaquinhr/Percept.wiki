@@ -39,6 +39,9 @@ Anexar el proceso definido a la wiki indexado (en linea base).
 Realizar un seguimiento del proceso por medio de auditorías.
 
 ***
+## Auditoría
+Los PM's asignados por el departamento
+***
 
 ## Dueño del Proceso
 
