@@ -7,7 +7,7 @@ Necesidad de una junta.
 ## Procedimiento
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-| 1    |: Llenar la plantilla del [plan de junta](https://drive.google.com/open?id=1l_y8MCPQlVNLaAjBexZnIl9Ll_wg2LHbgAIoYS_-Edk).
+| 1    || Llenar la plantilla del [plan de junta](https://drive.google.com/open?id=1l_y8MCPQlVNLaAjBexZnIl9Ll_wg2LHbgAIoYS_-Edk).
 Dentro de esta plantilla se encuentran las siguientes secciones:
 	* Motivo
 
@@ -29,7 +29,7 @@ Dentro de esta plantilla se encuentran las siguientes secciones:
 		Se espera un estimado en horas o minutos de la duración de la junta.
 	* Otros responsables
 
-		 Persona designadas tanto a tomar minuta como grabación durante la ejecución de la junta. |  |  
+		 Persona designadas tanto a tomar minuta como grabación durante la ejecución de la junta. ||  |  
 | 2    | Se debe agendar la junta con los interesados. La forma para llevar a cabo este paso queda a la discreción del equipo. Se recomienda hacerlo a través de un servicio de mensajería instantánea, por ejemplo WhatsApp. |  |
 | 3    | Crear un evento en un calendario virtual, haciéndoles llegar la invitación a los interesados. |  |
 |4     | Llevar a cabo la junta y llenar una [minuta](https://drive.google.com/open?id=11y8J7dQa-K0Dv-5GokyJ7kINne5sPPMfMrN-LJtCWns) esta deberá tener asignado un responsable correspondiente al plan de junta. Dentro de esta plantilla se encuentran las siguientes secciones:
