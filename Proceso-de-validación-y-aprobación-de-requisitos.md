@@ -18,7 +18,14 @@ Aprobar los distintos requisitos identificados y en caso de ser rechazados, modi
 ## Salida
 Documento de aprobación de visión común firmado por los responsables.
 ***
+
+## Auditoría
+SEPG de Gestión de Requisitos
+**
+
 ## Dueño del proceso
 Francisco Palacios.
-
 Alberto Martin.
+
+### Estado:
+Controlado
