@@ -19,7 +19,7 @@ Uno o más conflictos identificados.
 ## Salida
 Conflicto resuelto entre los involucrados.
 ***
-### Auditorías
+## Auditorías
 Serán realizadas por el comité de Ética.
 ***
 ## Dueño del proceso
