@@ -23,3 +23,5 @@ Francisco Palacios y Maritza Rosales
 ***
 ## Dueño del proceso
 Francisco Palacios y Maritza Rosales
+## Estado
+Dinámico
