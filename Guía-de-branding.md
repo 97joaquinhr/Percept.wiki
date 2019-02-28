@@ -1,4 +1,4 @@
-# Guía de Branding
+# Guía de branding
 
 ## Objetivo 
 Todos los documentos producidos por Percept tengan el mismo estilo y mantengan la imagen del departamento en todo momento
