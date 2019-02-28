@@ -1,5 +1,5 @@
 ## Objetivo
-Nuestro objetivo por medio del proceso descrito a continuación es mejorar la eficiencia de nuestros tiempos de junta.
+Mejorar la eficiencia de nuestros tiempos de junta.
 Dentro de la siguiente [carpeta](https://drive.google.com/open?id=1Qe_PEqs5NQ6OmWW26_BD-4B1-4QZh_DV) se encuentran las plantillas necesarias para seguir el proceso aquí redactado.
 ***
 ## Pre-requisitos
