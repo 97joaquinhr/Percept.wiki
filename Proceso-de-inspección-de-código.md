@@ -13,7 +13,7 @@ Pull-Request de una funcionalidad terminada y previamente verificada por el desa
 | 2 | Crear una copia del [documento de inspección de código](https://docs.google.com/spreadsheets/d/1FuH0sB9KxrHh3-E6hvXoDBo6-_qhCwaMXf7jgqDkwEs/edit#gid=0) en la carpeta de drive del equipo | PPQA, MA |
 | 3 | Busqueda de defectos por parte del revisor, buscando línea por línea para cada punto de la checklist. Se registran los defectos que se encontraron, y la línea en la que fueron encontrados | PPQA |
 | 4 | Detallar los defectos encontrados en la hoja de defectos en el documento de inspección de código, especificando si se considera un error mayor o menor | PPQA |
-| 5 | Por cada defecto, estimar el tiempo de tomará al desarrollador corregirlo. | PPQA |
+| 5 | Por cada defecto, estimar el tiempo que tomará al desarrollador corregirlo. | PPQA |
 | 6 | Para cada defecto, si la estimación es menor a 30 minutos, seguir al paso 7. Si la estimación es mayor a 30 minutos, seguir al paso 8 | PPQA |
 |7| Si la estimación es menor a 30 minutos, se corrige el defecto en el momento, y el revisor verifica la correción | PPQA |
 |8| Si la estimación es mayor a 30 minutos, se agrega la correción del defecto a las tareas por realizar del equipo y se reprioriza la work item list | PPQA |
