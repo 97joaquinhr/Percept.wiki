@@ -44,9 +44,9 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |2.2.1| Se tiene que informar de 3 a 8 miembros del departamento.|CM|
 |2.3| **Cambio grande:**|CM|
 |2.3.1| * Se tiene que informar de 9 a 18 miembros del departamento.|CM|
-|3| *Si el cambio se realiza en un proceso* |CM|
+|3| **Si el cambio se realiza en un proceso** |CM|
 |4| Generar una propuesta de mejora de proyecto (PIP): [Propuesta de mejora de proyecto](https://docs.google.com/document/d/1O-gQBGmiyN9tqy_1iLshi9k46iIvnBC7LT_FY1vmnNo/edit).|CM|
-|5| *Si el cambio se realiza en una página* |CM|
+|5| **Si el cambio se realiza en una página** |CM|
 |6| Generar una solicitud de cambios: [Solicitud de Cambios](https://docs.google.com/document/d/1Xc3CNqXGMp04hPRmWGksu9Fw1Af_HOaSJi6n3WSp2O8/edit#).|CM|
 |7| Agregar el documento de la solicitud a la carpeta de [Solicitudes de Cambios](https://drive.google.com/drive/u/1/folders/12iyUuqkpftA9V2Jf6-P15oZelIbzjQ6H).|CM|
 |8| Mandar el enlace al documento al responsable del documento a cambiar. El responsable estará anotado hasta el final de la página.|CM|
