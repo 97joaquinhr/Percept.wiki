@@ -38,9 +38,10 @@ Reporte de un área específica que necesita un chequeo especial.
 SPGE de PMC - Lino Contreras
 
 ***
-## Dueño del Proceso
+## Dueños del Proceso
 
 Huitznahui Bolaños Mejía
+Maritza Rosales
 
 ***
 ## Estado
