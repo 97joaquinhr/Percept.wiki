@@ -19,6 +19,9 @@ Uno o más conflictos identificados.
 ## Salida
 Conflicto resuelto entre los involucrados.
 ***
+### Auditorías
+Serán realizadas por el comité de Ética.
+***
 ## Dueño del proceso
 Manuel García Huerta.
 ### Estado: 
