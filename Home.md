@@ -14,6 +14,9 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [Visión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#visi%C3%B3n)
 ***
 
+# Roles
+***
+
 # Políticas
 1. [Recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-recreaci%C3%B3n)
 2. [Toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-toma-de-decisiones)
