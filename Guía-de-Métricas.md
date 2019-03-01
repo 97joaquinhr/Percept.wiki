@@ -1,10 +1,10 @@
 ## Objetivo
 El objetivo de ésta guía es establecer:
-* Qué métricas se van a recolectar
-* Cómo se van a recolectar
-* La manera en la que se van a registrar
-* Cuándo y cuáles se van a analizar
-* Cómo establecer objetivos de acuerdo a las métricas
+* ¿Qué métricas se van a recolectar?
+* ¿Cómo se van a recolectar?
+* ¿La manera en la que se van a registrar?
+* ¿Cuándo y cuáles se van a analizar?
+* ¿Cómo establecer objetivos de acuerdo a las métricas?
 ## Contenido
 
 ### ¿Qué métricas se analizarán?
