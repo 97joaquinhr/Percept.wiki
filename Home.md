@@ -18,6 +18,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 1. [Recreación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-recreaci%C3%B3n)
 2. [Toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-toma-de-decisiones)
 3. [Código](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-c%C3%B3digo)
+4. [Identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n)
 ***
 
 # Procesos
