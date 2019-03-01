@@ -2,8 +2,9 @@
 Definir un procedimiento para realizar auditorías a procesos y productos de trabajo.
 ***
 ## Pre-requisitos
-Modelo del proceso
-Producto de Trabajo, como lo puede ser un requisito o historia de usuario terminada.
+Modelo del proceso (Página de Wiki)
+
+Producto de Trabajo (Documento, entregable)
 ***
 ## Procedimiento
 
