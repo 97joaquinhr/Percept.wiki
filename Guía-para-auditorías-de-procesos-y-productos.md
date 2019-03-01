@@ -49,3 +49,10 @@ Este documento representa el reporte de no conformidades.
 
 ### Seguimiento de incidencias
 Se debe de realizar un plan para prevención de las no conformidades y defectos encontrados, y debe de haber un seguimiento de ese plan.
+
+***
+
+### Responsable: 
+Bernardo Laing
+### Estado: 
+Dinámico
