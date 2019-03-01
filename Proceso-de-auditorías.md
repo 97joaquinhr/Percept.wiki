@@ -24,5 +24,11 @@ Reporte de no conformidades
 Seguimiento de incidencias
 
 ***
+## Auditoría
+PPQA
+***
+
 ## Dueño del proceso
 Bernardo Laing
+### Estado:
+Controlado 
