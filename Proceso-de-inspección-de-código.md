@@ -30,5 +30,3 @@ Los miembros del equipo deberan de ser los revisores de sus compañeros.
 
 ## Dueño del proceso
 Bernardo Laing
-### Estado:
-Dinámico
