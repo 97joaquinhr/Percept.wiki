@@ -51,13 +51,13 @@ Esta tabla muestra las tareas que están disponibles para ser trabajadas. Puedes
 
 La tabla muestra otros detalles que permiten conocer la disponibilidad de la tarea, así como su prioridad. 
 ![](https://drive.google.com/uc?export=view&id=1urjhSULQKOXfu7pN97yyU_lRA97NP2iN)
-####Columnas:
+#### Columnas:
 - Nombre. Es el nombre de la tarea a describir
 - Botón "Yo lo hago". Al presionar este botón se te asignará esta tarea y podrás verla en la tabla de **Asignados a mí** . El número que se muestra en la parte inferior derecha se muestra la cantidad de personas que tienen actualmente la tarea asignada.
 - Espacios disponibles. Se muestran los espacios que quedan disponibles si es que un trabajo no es individual.
 - Escala de prioridad. Se muetra la prioridad o urgencia para trabajar en un item
 
-####Códigos de color
+#### Códigos de color
 - *Amarillo.* El color amarillo mostrará las tareas que están asignadas a ti y que siguen disponibles para otros
 - *Rojo.* Mostrará las tareas que están retrasadas según la planeación y que dene comnpletarse.
 
