@@ -31,6 +31,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 4. [Validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos)
 5. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-finalizaci%C3%B3n-de-requisitos-funcionales)
 6. [Inspección de código](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-inspección-de-código)
+7. [Auditorías](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Auditorías)
 ***
 
 # Guías
