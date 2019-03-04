@@ -31,5 +31,3 @@ PPQA
 
 ## Dueño del proceso
 Bernardo Laing
-### Estado:
-Controlado 
