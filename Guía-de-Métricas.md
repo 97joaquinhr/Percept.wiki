@@ -18,7 +18,7 @@ El objetivo de ésta guía es establecer:
     De Nefrovida: https://docs.google.com/spreadsheets/d/1YHlMfXHMfZpj5xTFcjMn5CLYZekNcfxqRsLYvc5lNHw/edit?usp=sharing
 
     ### ¿Cómo se introducen nuevas métricas?
-       Las métricas se introducen a través del proceso de verificación de elementos de trabajo: https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo
+Las métricas se introducen a través del proceso de verificación de elementos de trabajo: https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo
 
 ### ¿Qué métricas se analizarán?
 
