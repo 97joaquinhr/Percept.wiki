@@ -27,6 +27,8 @@ En "¿Se cumplió?", se registra si el paso se realizó o no.
 En "Comentarios", se escribe cualquier observación que exista sobre la realización del paso.
 En "Justificación", se escribe la razón por la que los auditados no siguieron el paso, si aplica.
 
+Los pasos que deben de ser incluídos son los que puedan ser comprobados con evidencia, por ejemplo, un documento o un registro en una tabla.
+
 Se puede consultar el formato para la checklist en la siguiente liga: [Checklist para procesos](https://docs.google.com/document/d/1PIlNcK79qL15-vnPt0gASNMHjkbJGUHf9vYIR-_dLYk/edit)
 
 * Checklist para productos
@@ -35,6 +37,15 @@ La checklist debe de estar en formato de tabla, y contener al menos las siguient
 En "Producto realizado", se escribe el nombre del documento que debió de ser generado.
 En "¿Se realizó?", se regista si el producto fue realizado o no.
 En "Comentarios", el auditor escribe sus observaciones sobre lo que se realizó.
+
+Por ejemplo, para el producto de una historia de usuario terminada, los productos mínimos que debe de tener son:
+Análisis del requisito
+Diseño
+Implementación
+Pruebas
+Verificación
+Validación
+Despliegue
 
 Se puede consultar el formato para la checklist en la siguiente liga: [Checklist para productos](https://docs.google.com/document/d/1vrgrqUiK6uemhU957LICfIQvlARt2QSVe4C6VOdPiKw/edit)
 
