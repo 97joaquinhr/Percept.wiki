@@ -26,7 +26,8 @@ Estandarizar la creación de procesos.
 |  7    |        Asignar e identificar al encargado de ser "dueño del proceso".         |          PP          |    
 |   8   |         Presentar el proceso resultante como un boceto el cual pueda cambiar, cumpliendo el [formato](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso).        |                    |    
 |    9  |        Aplicar el [proceso de verificación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-procesos).         |    PPQA                |    
-|    10  |       Actualizar boceto cómo versión final de linea base (cumpliendo con el formato de procesos y completando el proceso de verificación).          |                    |    
+| 10 |  Crear una checklist que se usará para auditar el proceso. Consultar la [guía de auditorías](https://github.com/97joaquinhr/Percept/wiki/Guía-para-auditorías-de-procesos-y-productos) en la sección de Checklist de seguimiento de procesos. | PPQA |
+|    11  |       Actualizar boceto cómo versión final de linea base (cumpliendo con el formato de procesos y completando el proceso de verificación).          |                    |    
 
 
 
