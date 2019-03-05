@@ -35,3 +35,9 @@ _¿Está el equipo trabajando efectivamente?_
 Esta pregunta se puede analizar con el tiempo planeado de trabajo, el tiempo trabajado y el tiempo muerto.
 
 Se planteará un objetivo del tipo SMART, mismo que se irá ajustando cada planeación.
+
+## Responsable:
+José Pablo Prado Ayala
+
+## Estado:
+Dinámico
