@@ -16,7 +16,8 @@ Producto de Trabajo (Documento, entregable)
 | 4    | Entrevistar a auditados | PPQA |
 | 5    | Realizar un [reporte de no conformidades](https://docs.google.com/document/d/1hanLpjXROtQwlK-7mWrfn6dyNi-qjH0IwL_aWgtaLoA/edit) | PPQA |
 | 6    | Dar retroalimentación a auditados | PPQA |
-| 7 | Si es necesario, informar a los Program Managers del departamento | PPQA |
+| 7 | Definir una fecha de seguimiento, en la que se volverá a auditar para confirmar que se han resuelto las no-conformidades | PPQA |
+| 8 | Si se considera necesario por los auditores, informar a los Program Managers del departamento | PPQA |
 
 > Nota: Si hay dudas, consultar [guía de auditorías](https://github.com/97joaquinhr/Percept/wiki/Guía-para-auditorías-de-procesos-y-productos)
 
