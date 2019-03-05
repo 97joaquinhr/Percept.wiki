@@ -53,6 +53,28 @@ Página de Wiki o documento en Drive.
 |7| Si una **página en Wiki** pasa de ser **dinámica a controlada** se deberá cambiar el **Estado** Dinámico a Controlado. (Se deberá de encontrar hasta el final de la página, favor de checar: [Formato página Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-p%C3%A1gina-Wiki)). Una vez que haya pasado de dinámico a controlado se deberá de seguir el siguiente proceso: [Proceso de control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki) el apartado de Controlado.|PPQA, CM|
 |8| Si una **página en Wiki** pasa de ser **controlada a linea base** se deberá quitar de la página **Estado** y su contenido. (Que se encuentra hasta el final de la página) El enlace a la página se agregará al Home del Wiki del departamento o del equipo. Una vez que haya pasado de controlado a linea base se deberá de seguir el siguiente proceso: [Proceso de control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki) el apartado de Linea Base.||PPQA, CM|
 |9|Después de hacer los cambios pertinentes, se avisa en el hilo de Slack correspondiente.|PPQA, CM|
+
+## Métricas
+
+| Paso |   Descripción   | Áreas involucradas |
+|------|:---------------:|--------------------|
+|1|El enlace del documento que se quiera verificar se publicará en el canal de Slack  #metrics. Si el documento que se quiere verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con: |PPQA, CM|
+|*| Filas donde esta ubicada la métrica. |PPQA, CM|
+|*| Breve descripción. |PPQA, CM|
+|2|**Ejemplo**: https://docs.google.com/spreadsheets/d/17VfC7eLWBZt1yeh0E0E4rgpBUoeLoUTR6SzEeY4ZTvM/edit#gid=0 
+**Filas:** 5,6 y 7/ **Descripción:** Esta métrica nos servirá para tener un mejor control de la puntualidad. |PPQA, CM|
+|3|Para que una **métrica** pase a ser **parte del documento** deberá ser verificado por 33% del departamento o del equipo al que le concierne.|PPQA, CM|
+|4|Una vez leído y analizado, se debe responder al hilo del mensaje en Slack: se confirma de leído y se indican observaciones.|PPQA, CM|
+|5|En caso de que existan dudas o desacuerdos, se comparten en Slack. Si hay 33% personas o más en descuerdo o con dudas, es obligatorio hacer una junta informativa.  Si son menos de 33% las personas interesadas con dudas, el dueño del documento o página debe de acercarse a discutir personalmente.|PPQA, CM|
+|6| Se registrara el cambio en la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) con los siguientes puntos:|PPQA, CM|
+|*| **ID Documento:** Identificador único del documento. (No se debe cambiar)|CM|
+|*| **Nombre del documento:** Nombre asignado al documento.|CM|
+|*| **Fecha de creación:** Fecha de creación del documento. (No se debe cambiar)|CM|
+|*| **Versión:** Versión funcional del documento.|CM|
+|*| **Link a versión:** URL a la versión funcional del documento.|CM|
+|*| **Responsable:** Nombre del responsable del documento que es al que se le tiene que solicitar el cambio de algún documento que sea linea base. (No se debe cambiar)|CM|
+|*| **Estado:** Controlado.|CM|
+|7|Después de hacer los cambios pertinentes, se avisa en el hilo de Slack correspondiente.|PPQA,CM| 
 ***
 ## Salida
 Se logra un acuerdo con respecto al elemento de configuración, si es aprobado, se cambia la categoría del elemento de configuración, **si es un proceso** se identifican las áreas de proceso por pasos y **si es una página del Wiki** se crea un enlace al elemento de configuración en la línea base.
