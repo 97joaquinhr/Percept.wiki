@@ -1,11 +1,8 @@
 ## Objetivo
 El objetivo de ésta guía es establecer:
 * ¿Qué métricas se van a recolectar?
-* ¿Cómo se van a recolectar?
-* ¿La manera en la que se van a registrar?
 * ¿Cuándo y cuáles se van a analizar?
 * ¿Cómo establecer objetivos de acuerdo a las métricas?
-* ¿Cuándo una métrica es parte de la forma de trabajo?
 ## Contenido
 
 ### ¿Qué métricas se van a recolectar?
@@ -14,14 +11,14 @@ El objetivo de ésta guía es establecer:
     Aún no hay métricas que sean parte de la forma de trabajo de Percept.
 * Otras métricas:
 
-    Del departamento: 
+    Del departamento: https://docs.google.com/spreadsheets/d/17VfC7eLWBZt1yeh0E0E4rgpBUoeLoUTR6SzEeY4ZTvM/edit?usp=sharing
 
     De Prolimp: https://docs.google.com/spreadsheets/d/1PdpQa0Uv-z-P-W4pEjjDPkHGugjOOjd_EUs68QFUtrE/edit?usp=sharing
 
-    De Nefrovida:
+    De Nefrovida: https://docs.google.com/spreadsheets/d/1YHlMfXHMfZpj5xTFcjMn5CLYZekNcfxqRsLYvc5lNHw/edit?usp=sharing
 
-    ### ¿Cómo introducir nuevas métricas?
-
+    ### ¿Cómo se introducen nuevas métricas?
+        Las métricas se introducen a través del proceso de verificación de elementos de trabajo: https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo
 
 ### ¿Qué métricas se analizarán?
 
@@ -38,4 +35,3 @@ _¿Está el equipo trabajando efectivamente?_
 Esta pregunta se puede analizar con el tiempo planeado de trabajo, el tiempo trabajado y el tiempo muerto.
 
 Se planteará un objetivo del tipo SMART, mismo que se irá ajustando cada planeación.
-
