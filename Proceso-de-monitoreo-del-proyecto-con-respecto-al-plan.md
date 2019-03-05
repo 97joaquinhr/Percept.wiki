@@ -17,13 +17,16 @@ Una fecha preestablecida dentro del plan definido para una auditoría.
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-|1|Verificar que se cumplan los costos del proyecto a travez de comparar las horas planeadas con respecto a las horas reales|PP|
-|2|Verificar que se cumplan los tiempos del proyecto a travez del cumplimiento de las fechas establecidas dentro del plan y herramientas como Gantt| PP|
-|3|Verificar que se alcance el desempeño del proyecto a travez de las herramientas elegidas para el desempeño. Ejemplo: Burndow chart, valor ganado, burn up chart| PP|
-|4|Verificar que se esté trabajando rumbo a los compromisos del departamento.| PP|
-|5|Verificar que se Monitoreen y Controlen los riesgos del proyecto a travez de las evidencias producidas en las reconsideraciones de riesgos y la implementación de planes necesarios| PP, RSKM|
-|6|Verificar que el involucramiento de los stakeholdersa trave del seguimiento de la matriz de involucramiento de los stakehorlders| PP|
-|7|Verificar la Documentación del proyecto a travez del seguimiento de los estándares y guías definidos para arquitectura, código y manuales de usuario| PP|
+|1|Verificar que se cumplan los costos del proyecto a través de comparar las horas planeadas con respecto a las horas reales. <ul align="left"><li><u>Verificar que los costos no sobrepasen los recursos acordados.</u></li> </ul> |PP, PMC|
+|2|Verificar que se cumplan los tiempos del proyecto a través del cumplimiento de las fechas establecidas dentro del plan y herramientas como Gantt| PP, PMC|
+|3|Verificar que se alcance el desempeño del proyecto a través de las herramientas elegidas para el desempeño. Ejemplo: Burndow chart, valor ganado, burn up chart| PP, PMC|
+|4|Verificar que se estén trabajando: <ul align="left"><li><u>Compromisos sobre los objetivos del departamento.</u></li> <li><u>Compromisos sobre los objetivos del equipo.</u></li><li><u>Compromisos sobre los objetivos individuales.</u></li><li><u>Compromisos sobre los objetivos con los stakeholders acordados en el vision statement.</u></li>  </ul>| PP, PMC|
+|5|Verificar que se monitoreen y controlen los riesgos del proyecto a través de las evidencias producidas en las re- consideraciones de riesgos y la implementación de planes necesarios| PP, RSKM, PMC|
+|6|Verificar que el involucramiento de los stakeholders través del seguimiento de la matriz de involucramiento de los stakehorlders| PP, PMC|
+|7|Verificar la Documentación del proyecto a través del seguimiento de los estándares y guías definidos para arquitectura, código y manuales de usuario| PP, PMC|
+|8|Verificar que el (los) PM(s) gestionen el desarrollo de las habilidades de cada uno de los miembros de equipo. |PMC|
+|9|Verificar que se realice el proceso de control de cambios en caso de que se requiera una mejora de proceso.  |PMC|
+|10|Verificar que en las inspecciones, se realice un documento de salida que permita mejorar los productos de trabajo. |PMC|
 
 ***
 ## Salida 
@@ -42,9 +45,9 @@ SPGE de PMC - Lino Contreras
 
 Huitznahui Bolaños Mejía
 
-Maritza Rosales
+Maritza Rosales Hernández
 
 ***
 ## Estado
 
-Documento dinámico 
+Documento controlado
