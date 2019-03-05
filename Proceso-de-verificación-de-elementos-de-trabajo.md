@@ -61,8 +61,7 @@ Página de Wiki o documento en Drive.
 |1|El enlace del documento que se quiera verificar se publicará en el canal de Slack  #metrics. Si el documento que se quiere verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con: |PPQA, CM|
 |*| Filas donde esta ubicada la métrica. |PPQA, CM|
 |*| Breve descripción. |PPQA, CM|
-|2|**Ejemplo**: https://docs.google.com/spreadsheets/d/17VfC7eLWBZt1yeh0E0E4rgpBUoeLoUTR6SzEeY4ZTvM/edit#gid=0 
-**Filas:** 5,6 y 7/ **Descripción:** Esta métrica nos servirá para tener un mejor control de la puntualidad. |PPQA, CM|
+|2|**Ejemplo**: https://docs.google.com/spreadsheets/d/17VfC7eLWBZt1yeh0E0E4rgpBUoeLoUTR6SzEeY4ZTvM/edit#gid=0 /**Filas:** 5,6 y 7/ **Descripción:** Esta métrica nos servirá para tener un mejor control de la puntualidad. |PPQA, CM|
 |3|Para que una **métrica** pase a ser **parte del documento** deberá ser verificado por 33% del departamento o del equipo al que le concierne.|PPQA, CM|
 |4|Una vez leído y analizado, se debe responder al hilo del mensaje en Slack: se confirma de leído y se indican observaciones.|PPQA, CM|
 |5|En caso de que existan dudas o desacuerdos, se comparten en Slack. Si hay 33% personas o más en descuerdo o con dudas, es obligatorio hacer una junta informativa.  Si son menos de 33% las personas interesadas con dudas, el dueño del documento o página debe de acercarse a discutir personalmente.|PPQA, CM|
