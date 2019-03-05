@@ -20,7 +20,7 @@ El objetivo de ésta guía es establecer:
 
     De Nefrovida:
 
-    ¿Cómo introducir nuevas métricas?
+    ### ¿Cómo introducir nuevas métricas?
 
 
 ### ¿Qué métricas se analizarán?
