@@ -16,6 +16,7 @@ Producto de Trabajo (Documento, entregable)
 | 4    | Entrevistar a auditados | PPQA |
 | 5    | Realizar un [reporte de no conformidades](https://docs.google.com/document/d/1hanLpjXROtQwlK-7mWrfn6dyNi-qjH0IwL_aWgtaLoA/edit) | PPQA |
 | 6    | Dar retroalimentación a auditados | PPQA |
+| 7 | Si es necesario, informar a los Program Managers del departamento | PPQA |
 
 > Nota: Si hay dudas, consultar [guía de auditorías](https://github.com/97joaquinhr/Percept/wiki/Guía-para-auditorías-de-procesos-y-productos)
 
@@ -31,3 +32,6 @@ PPQA
 
 ## Dueño del proceso
 Bernardo Laing
+
+### Estado:
+Controlado
