@@ -13,18 +13,18 @@ Es de suma importancia que el encargado del rol no olvide la relevancia del depa
 1. Planear cada semana estas horas.
 1. Leer la bibliografía recomendada.
 1. Responsabilizar a un PM en específico por proyecto:
-1. Estar al pendiente de cada uno de los miembros de los equipos.
-1. Conocer el proyecto.
-1. Estar presente en los daily meetings.
-1. Remover impedimentos del equipo y ayudar al Team Leader a motivar.
-1. Aconsejar pero no tomar decisiones por los equipos.
+    1. Estar al pendiente de cada uno de los miembros de los equipos.
+    1. Conocer el proyecto.
+    1. Estar presente en los daily meetings.
+    1. Remover impedimentos del equipo y ayudar al Team Leader a motivar.
+    1. Aconsejar pero no tomar decisiones por los equipos.
 1. Conocer todas las áreas del nivel de CMMI que se está trabajando.
 1. Tener contacto constante de retroalimentación con los maestros.
 1. Decisiones por asesoramiento.
 1. Kanban board.
 1. Manejo de Coda.
 1. Reconocer el trabajo realizado.
-1. Apoyar al crecimiento de las habilidades del departamento.
+1. Monitorear y apoyar al crecimiento de las habilidades del departamento.
 1. Priorizar el trabajo.
 
 
