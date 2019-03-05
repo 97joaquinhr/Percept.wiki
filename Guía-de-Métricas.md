@@ -5,8 +5,17 @@ El objetivo de ésta guía es establecer:
 * ¿La manera en la que se van a registrar?
 * ¿Cuándo y cuáles se van a analizar?
 * ¿Cómo establecer objetivos de acuerdo a las métricas?
+* ¿Cuándo una métrica es parte de la forma de trabajo?
 ## Contenido
 
+### ¿Qué métricas se van a recolectar?
+* Métricas que son parte de la forma de trabajo de Percept:
+    Aún no hay métricas que sean parte de la forma de trabajo de Percept.
+* Otras métricas:
+    Del departamento: 
+    De Prolimp: https://docs.google.com/spreadsheets/d/1PdpQa0Uv-z-P-W4pEjjDPkHGugjOOjd_EUs68QFUtrE/edit?usp=sharing
+    De Nefrovida: 
+    ¿Cómo introducir nuevas métricas?
 ### ¿Qué métricas se analizarán?
 
 Será necesario analizar todas las métricas que se recolecten. Al menos una vez a la semana, antes de evaluar el estado del proyecto.
