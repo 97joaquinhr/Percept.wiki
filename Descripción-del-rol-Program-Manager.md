@@ -8,7 +8,7 @@ Las responsabilidades del rol incluyen:
 Es de suma importancia que el encargado del rol no olvide la relevancia del departamento desde un enfoque personal. La motivación de todos los involucrados es la llave al éxito.
 ***
 ## Acciones
-1. Pláticas 1-on-1 para medir el motivación del grupo.
+1. Pláticas 1-on-1 para medir la motivación del grupo.
 1. Trabajar 2 horas diariamente para cumplir con los objetivos.
 1. Planear cada semana estas horas.
 1. Leer la bibliografía recomendada.
