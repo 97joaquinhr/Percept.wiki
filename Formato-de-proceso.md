@@ -3,7 +3,9 @@
 Objetivo del proceso
 ***
 ## Pre-requisitos
-Entrada del proceso.
+Qué debe de estar presente antes de empezar.
+## Entrada del proceso
+Detonante del proceso.
 ***
 ## Procedimiento
 Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña la tarea), quien se encarga del paso y que áreas de CMMI se involucran.
