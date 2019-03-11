@@ -25,13 +25,14 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Procesos
-1. [Verificación de elementos de trabajo](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo)
-2. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
-3. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
-4. [Validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos)
-5. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-finalizaci%C3%B3n-de-requisitos-funcionales)
-6. [Inspección de código](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-inspección-de-código)
-7. [Auditorías](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Auditorías)
+1. [Verificación de elementos de trabajo Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Drive)
+2. [Verificación de elementos de trabajo Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Wiki)
+3. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
+4. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
+5. [Validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos)
+6. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-finalizaci%C3%B3n-de-requisitos-funcionales)
+7. [Inspección de código](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-inspección-de-código)
+8. [Auditorías](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Auditorías)
 ***
 
 # Guías
