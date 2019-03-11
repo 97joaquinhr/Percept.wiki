@@ -12,7 +12,7 @@ Gestionar el cambio en los roles de liderazgo dentro del departamento.
 |------|:---------------:|--------------------|
 |1|Que la persona en el rol haga una lista de los interesados en el mismo.||
 || _NOTA: Los interesados deben de leer la descripción del rol en la wiki._||
-|2|Los interesados deben de hacer una lista de sus objetivos en el rol de forma SMART.||
+|2|Los interesados deben de hacer una lista de sus objetivos en el rol de forma SMART (Specific, Mesurable, Attainable, Relevant, Time bound).||
 |3|Se convoca a una votación con los involucrados y afectados.||
 || _Nota: Antes de la votación, los candidatos deben de compartir sus objetivos al equipo o al departamento._||
 |4|La votación tendrá un formato público. Se levantará la mano para votar por el candidato. ||
