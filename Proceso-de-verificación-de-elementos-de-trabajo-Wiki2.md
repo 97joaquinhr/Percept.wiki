@@ -31,7 +31,7 @@ Elemento de trabajo que requiera estar bajo gestión de la configuración. (Ver 
 Se logra un acuerdo con respecto al elemento de configuración, si es aprobado, se cambia la categoría del elemento de configuración, **si es un proceso** se identifican las áreas de proceso por pasos y **si es una página del Wiki** se crea un enlace al elemento de configuración en la línea base.
 ***
 ## Auditoría
-Jorge Niño - Configuration Manager
+Jorge Niño - Configuration Manager<br/>
 Huitz Bolaños - SEPG Configuration Management
 ***
 ## Dueños del proceso
