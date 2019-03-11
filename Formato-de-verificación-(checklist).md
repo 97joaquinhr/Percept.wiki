@@ -9,16 +9,13 @@ Durante la verificación de en el canal de slack se deben de seguir estos pasos:
 3. Revisar los pasos que correspondan a tu área de proceso. Si no se encontraron, escribir: PP: no se encontraron pasos.
 
 El mensaje tendrá la siguiente forma:
-1. Ortografía
-
+1. Ortografía:
 Los errores que encontré son:
 Línea no está con acento.
 (Foto si es necesaria).
-2. Formato
-
+2. Formato:
 Te falta la sección de auditoría.
-3. Pasos por área de proceso.
-
+3. Pasos por área de proceso:
 PP: 1, 2 y 6.
 ***
 
