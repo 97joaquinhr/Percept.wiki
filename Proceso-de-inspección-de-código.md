@@ -2,7 +2,10 @@
 Asegurarse que se realicen inspecciones de código completas para cada funcionalidad implementada.
 ***
 ## Pre-requisitos
-Pull-Request de una funcionalidad terminada y previamente verificada por el desarrollador en el sistema de control de versiones elegido para el proyecto.
+Task terminada y previamente verificada por el desarrollador en el sistema de control de versiones elegido para el proyecto.
+***
+## Entrada
+Pull-Request de la funcionalidad desarrollada.
 ***
 ## Procedimiento
 
@@ -30,3 +33,5 @@ Los miembros del equipo deberan de ser los revisores de sus compañeros.
 
 ## Dueño del proceso
 Bernardo Laing
+## Estado:
+Dinámico
