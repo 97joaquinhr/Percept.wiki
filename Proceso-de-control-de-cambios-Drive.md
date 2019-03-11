@@ -88,4 +88,4 @@ Los miembros del Configuration Control Board que son parte de cada equipo tienen
 
 ## Dueño del proceso
 
-**Configuration Control Board**
+**[Configuration Control Board CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))**
