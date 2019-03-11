@@ -33,4 +33,4 @@ Resolver aquellos conflictos mayores que se presenten en el departamento con el 
 Manuel García Huerta.
 ***
 ## Estado: 
-Dinámico
+Controlado
