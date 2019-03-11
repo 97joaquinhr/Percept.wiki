@@ -22,6 +22,6 @@ Te falta la sección de auditoría.
 ***
 
 ### Responsable: 
-Joaquín Herrera Ramos
+Jorge Niño - Configuration Manager
 ### Estado: 
 Dinámico
