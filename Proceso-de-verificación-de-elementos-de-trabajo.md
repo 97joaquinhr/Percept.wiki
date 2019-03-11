@@ -15,7 +15,7 @@ Elemento de trabajo que requiera estar bajo gestión de la configuración. (Ver 
 |*| Nombre del documento.|PPQA, CM|
 |*| Breve descripción. |PPQA, CM|
 |*| Tipo de documento/página.|PPQA, CM|
-|*| Cambio de categoría que se quiera hacer.|PPQA, CM|
+|*| Tipo de cambio.|PPQA, CM|
 |2|**Ejemplo**: " https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit **Descripción:** Esta plantilla nos servirá para tener un mejor formato de documentos/**Tipo de documento:** Plantilla/**Cambio:** Dinámico a Controlado."|PPQA, CM|
 |3|Para que un **documento** pase de ser **dinámico a controlado** deberá ser verificado por 33% del departamento o del equipo al que le concierne.|PPQA, CM|
 |4|Para que un **documento** pase de ser **controlado a línea base** deberá ser verificado por el 66% del departamento o del equipo al que le concierne.|PPQA, CM|
@@ -48,7 +48,7 @@ Elemento de trabajo que requiera estar bajo gestión de la configuración. (Ver 
 |*| Nombre de la página. |PPQA, CM|
 |*| Breve descripción. |PPQA, CM|
 |*| Tipo de documento/página.|PPQA, CM|
-|*| Cambio de categoría que se quiera hacer.|PPQA, CM|
+|*| Tipo de cambio.|PPQA, CM|
 |2|**Ejemplo**: " https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit **Descripción:** Esta plantilla nos servirá para tener un mejor formato de documentos/**Tipo de página:** Plantilla/**Cambio:** Dinámico a Controlado."|PPQA, CM|
 |3|Los encargados de verificar y controlar la página son el [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)). Los miembros del éste deben leer y verificar contra la [checklist](https://github.com/97joaquinhr/Percept/wiki/Formato-de-verificaci%C3%B3n-(checklist))|PPQA, CM|
 |4|Para que una **página** pase de ser **dinámica a controlada** deberá ser verificada por al menos 1 miembro del CCB.|PPQA, CM|
