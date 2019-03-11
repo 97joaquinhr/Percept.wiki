@@ -1,9 +1,11 @@
 `El nombre del proceso debe de ser Proceso x, x siendo un título descriptivo todo en minúsculas, exceptuando nombres propios.`
 ## Objetivo
-Objetivo del proceso
+* Objetivo del proceso
 ***
 ## Pre-requisitos
-Qué debe de estar presente antes de empezar.
+* Qué debe de estar presente antes de empezar.
+* Pre-requisito 2
+* Pre-requisito 3
 ## Entrada del proceso
 Detonante del proceso.
 ***
