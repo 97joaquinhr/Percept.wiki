@@ -33,4 +33,4 @@ Gestionar el cambio en los roles de liderazgo dentro del departamento.
 ## Dueño del proceso
 * Joaquín Herrera
 ### Estado:
-Dinámico
+Controlado
