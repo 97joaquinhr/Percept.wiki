@@ -32,4 +32,4 @@ Dentro de la siguiente [carpeta](https://drive.google.com/open?id=1Qe_PEqs5NQ6Om
 * Francisco Palacios
 * Maritza Rosales
 ## Estado
-Dinámico
+Controlado
