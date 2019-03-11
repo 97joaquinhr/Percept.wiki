@@ -40,6 +40,7 @@ El objetivo de esta página es describir el proceso que se seguirá para cambiar
 |11| Se cerrará la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0)|CM|
 |12| Se notificará al departamento o al equipo que le concierne a través de Slack, en el canal #drive o en el canal #**nombre del equipo** el cambio que se realizó.
 <br/><br/><br/>
+
 ###  Documentos en Linea Base
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
@@ -49,7 +50,7 @@ El objetivo de esta página es describir el proceso que se seguirá para cambiar
 |1.3|**Cambio grande:** * Se tiene que informar de 9 a 18 miembros del departamento.|CM|
 |2| Generar una solicitud de cambios: [Solicitud de Cambios](https://docs.google.com/document/d/1Xc3CNqXGMp04hPRmWGksu9Fw1Af_HOaSJi6n3WSp2O8/edit#).|CM|
 |3| Agregar el documento de la solicitud a la carpeta de [Solicitudes de Cambios](https://drive.google.com/drive/u/1/folders/12iyUuqkpftA9V2Jf6-P15oZelIbzjQ6H).|CM|
-|4| Mandar el enlace al documento al responsable del documento a cambiar. El responsable se encuentra en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).|CM|
+|4| Mandar el enlace al documento al responsable del documento a cambiar y a una persona del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)) elegida si le concierne al equipo o al departamento. El responsable se encuentra en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).|CM|
 |5|**Si la solicitud es aprobada pasar al paso 6.**|CM|
 |6|Editar el documento.||
 |7|Si el cambio es **grande o mediano** se clonará el documento para guardar la versión previa a la edición.|CM|
