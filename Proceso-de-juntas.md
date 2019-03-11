@@ -23,9 +23,11 @@ Dentro de la siguiente [carpeta](https://drive.google.com/open?id=1Qe_PEqs5NQ6Om
 * Grabación
 ***
 ## Auditorías
-Francisco Palacios y Maritza Rosales
+* Francisco Palacios
+* Maritza Rosales
 ***
 ## Dueño del proceso
-Francisco Palacios y Maritza Rosales
+* Francisco Palacios
+* Maritza Rosales
 ## Estado
 Dinámico
