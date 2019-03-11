@@ -12,7 +12,7 @@ Dar a conocer al departamento quienes son los miembros del Configuration Control
 * Enrique Posada<br>
 * Oscar Lerma
 ### Program Manager
-* Joaquín Herrera
+* Joaquín Herrera (Alias "El Chapo")
 ***
 ### Responsable
 Jorge Niño
