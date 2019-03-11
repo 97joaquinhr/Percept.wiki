@@ -4,7 +4,7 @@ Dar a conocer al departamento quienes son los miembros del Configuration Control
 
 ## Configuration Control Board
 ### Configuration Manager
-* Jorge Niño
+* Jorge Niño (Alias "Niño")
 ### Nefrovida
 * Fátima Sanchez<br>
 * Martin Helmut (Alias "El Zombie Ruso")
@@ -15,6 +15,6 @@ Dar a conocer al departamento quienes son los miembros del Configuration Control
 * Joaquín Herrera (Alias "El Chapo")
 ***
 ### Responsable
-Jorge Niño
+Jorge Niño - Configuration Manager
 ### Estado
 Dinámico
