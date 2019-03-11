@@ -34,4 +34,4 @@ El objetivo de este proceso es asegurar la calidad de las presentaciones que hag
 ## Dueño del proceso
 * Joaquín Herrera Ramos
 ### Estado:
-Controlado
+Dínamico
