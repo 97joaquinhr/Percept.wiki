@@ -3,7 +3,9 @@ Validar con el socio formador el diseño de las interfaces del sistema a desarro
 ***
 
 ## Pre-requisitos
-Requisitos aprovados y validados por el cliente.
+* Requisitos aprobados y validados por el cliente.
+## Entrada del proceso
+* Nuevo diseño de interfaz a validar.
 ***
 
 ## Procedimiento
@@ -19,13 +21,13 @@ Requisitos aprovados y validados por el cliente.
 ***
 
 ## Salida
-Diseños de interfaz a bajo y alto nivel aprobados por el cliente que establecen la línea de diseño a seguir por el equipo de desarrollo. 
+* Diseños de interfaz a bajo y alto nivel aprobados por el cliente que establecen la línea de diseño a seguir por el equipo de desarrollo. 
 ***
 
 ## Auditoría
-Andrés Raygadas 
+* Andrés Raygadas 
 
-Albero Martín
+* Albero Martín
 
 ***
 
