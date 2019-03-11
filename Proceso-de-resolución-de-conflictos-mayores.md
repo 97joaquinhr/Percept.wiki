@@ -24,10 +24,10 @@ Resolver aquellos conflictos mayores que se presenten en el departamento con el 
 
 ***
 ## Salida
-Conflicto resuelto entre los involucrados.
+* Un documento con la solución propuesta para los involucrados y las consecuencias esperadas
 ***
 ## Auditorías
-Serán realizadas por el comité de Ética.
+* Los program managers
 ***
 ## Dueño del proceso
 Manuel García Huerta.
