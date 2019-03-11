@@ -6,7 +6,7 @@ Definir un procedimiento que brinde la capacidad de decidir como departamento lo
 * Conocer las capacidades del departamento
 * Conocer los recursos con los que cuenta el departamento
 ## Entrada del proceso
-Propuestas de proyectos impartidas por los Stakeholders
+* Propuestas de proyectos impartidas por los Stakeholders
 ***
 ## Procedimiento
 
@@ -19,14 +19,14 @@ Propuestas de proyectos impartidas por los Stakeholders
  
 
 ## Salida
-Comunicado particular (carta) a Stakeholders correspondientes conforme a la decisiones tomadas.
+* Comunicado particular (carta) a Stakeholders correspondientes conforme a la decisiones tomadas.
 ***
 ## Auditoría
-Los PM's encargados.
+* Los PM's encargados.
 ***
 
-## Dueño de proceso
-Manuel García Huerta.
+## Dueño del proceso
+* Manuel García Huerta.
 
 ### Estado: 
 Dinámico
