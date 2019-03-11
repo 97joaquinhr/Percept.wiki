@@ -14,6 +14,7 @@ La página está indexada en línea base de la wiki
 |2|El 100% de los miembros del departamento deben de leer la página||
 |3|Escribir "confirmo" para corroborar que se leyo la página y se está de acuerdo con él. En caso de que no, hacer solicitud de cambio||
 |3.1|En caso de que sea un proceso, identificar las áreas de proceso por paso, y publicar en el mensaje.||
+
 Nota: este proceso se debe de seguir también cuando un proceso tiene un cambio grande.
 
 ***
