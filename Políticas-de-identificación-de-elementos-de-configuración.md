@@ -36,6 +36,8 @@ _Son productos utilizados por el departamento para dar soporte en el desarrollo 
 * Matriz de trazabilidad
 * Control de Cambios
 
+**Todo aquello que no sirva para describir la/el solución/proyecto no es considerado como un elemento de trabajo que necesite estar bajo gestión de la configuración.**
+
 ***
 
 ## Conclusión 
