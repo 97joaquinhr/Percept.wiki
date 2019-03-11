@@ -3,11 +3,12 @@
 Objetivo del proceso
 ***
 ## Pre-requisitos
-* Qué debe de estar presente antes de empezar.
+* Qué debe de estar presente antes de empezar
 * Pre-requisito 2
 * Pre-requisito 3
 ## Entrada del proceso
-Detonante del proceso.
+* Detonante del proceso 1
+* Detonante del proceso 2
 ***
 ## Procedimiento
 Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña la tarea), quien se encarga del paso y que áreas de CMMI se involucran.
@@ -23,13 +24,17 @@ Ejemplo:
 | 1    | Crear plantilla | CM                |
 ***
 ## Salida
-Resultado esperado del proceso
+* Resultado esperado del proceso
+* Resultado esperado del proceso 2
+* Resultado esperado del proceso 3
 ***
 ## Auditoría
-Área o grupo de personas que checarán que el proceso se este cumpliendo
+* Área o grupo de personas 1 que checarán que el proceso se este cumpliendo
+* Área o grupo de personas 2 que checarán que el proceso se este cumpliendo
 ***
 
 ## Dueño del proceso
-Aquí se asigna un encargado para el proceso.
+* Aquí se asigna un encargado para el proceso.
+* Aquí se asigna un encargado 2 para el proceso.
 ### Estado:
 Dinámico/Controlado (Nota: Cuando se vuelve **linea base** se remueve este apartado.
