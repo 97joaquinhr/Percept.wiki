@@ -1,10 +1,9 @@
 ## Objetivo
 Dar a conocer al departamento quienes son los miembros del Configuration Control Board (CCB).
 ***
-
-## Configuration Control Board
-### Configuration Manager
+#Configuration Manager
 * Jorge Niño (Alias "Niño")
+## Configuration Control Board
 ### Nefrovida
 * Fátima Sanchez<br>
 * Martin Helmut (Alias "El Zombie Ruso")
