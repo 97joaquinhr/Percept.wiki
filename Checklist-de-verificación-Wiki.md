@@ -5,8 +5,12 @@ Este formato es parte del proceso de verificación de elementos de trabajo.
 ## Contenido
 Durante la verificación de en el canal de slack se deben de seguir estos pasos:
 1. Revisar la ortografía y enlistar los errores encontrados.
-2. Revisar contra el formato de la plantilla de Drive que pertenezca al tipo de documento (Ver [Plantilla de documentos word controlados o en linea base](https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit?usp=sharing)). Enlistar los defectos encontrados o escribir que no se encontraron.
-3. Revisar utilidad de la información para el departamento.
+2. Revisar contra el formato de la página a la que pertenezca el tipo de página favor de ver:
+* [Formato de proceso](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso)
+* [Formato de página de rol](https://github.com/97joaquinhr/Percept/wiki/Formato-de-p%C3%A1gina-de-rol)
+* [Formato página Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-p%C3%A1gina-Wiki)
+3. Enlistar los defectos encontrados o escribir que no se encontraron.
+4. Revisar utilidad de la información para el departamento.
 
 El mensaje tendrá la siguiente forma:
 1. Ortografía:
