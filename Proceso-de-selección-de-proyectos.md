@@ -29,6 +29,6 @@ Los PM's encargados.
 Manuel García Huerta.
 
 ### Estado: 
-Controlado
+Dinámico
 
 
