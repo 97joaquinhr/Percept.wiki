@@ -1,11 +1,14 @@
 ## Objetivo
-El objetivo de está página es describir el proceso que se seguirá para la clasificación de riesgos en el proyecto. Esto con el fin de identificar, clasificar, mitigar y de ser necesario tener un plan para contener los posibles riesgos en cada proyecto.
+Clasificación de riesgos en el proyecto, así como identificar, clasificar, mitigar y de ser necesario tener un plan para contener los posibles riesgos en cada proyecto y del departamento.
 ***
 ## Pre-requisitos
 
 * Identificar la fase de vida en la que se encuentra el proyecto.
-* Haber identificado riesgos 
+ 
+***
+## Entrada de proceso
 
+* Haber identificado riesgos
 ***
 
 ## Procedimiento
@@ -21,8 +24,8 @@ El objetivo de está página es describir el proceso que se seguirá para la cla
 | 6. | Estimar la probabilidad de que el riego suceda, dicha escala se encontrara en el rango de 1 a 5, siendo 1 poco probable y 5 muy probable.     | RSKM |
 | 7. | Estimar el nivel de impacto que puede traer el riesgo al proyecto, este es acordado por el responsable de la categoría del riesgo.   | RSKM |
 | 8. | Calcular la magnitud del riesgo basándose en la siguiente tabla: ![Tabla de Urgencia](https://drive.google.com/uc?export=view&id=1Gk-4uMueW6MgEcZtG0V0Yj3xOcdxnnR6) | RSKM |
-| 9. | A partir de la magnitud generar un plan, tomando como referencia la información en la siguiente tabla: <br>   ![Tabla de Planes](https://drive.google.com/uc?export=view&id=1q7a9b1R1gQ-Y6pKXz2j7khuocxSgGst6) <br> <blockquote> Se sugiere seguir la <a href="https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-manejo-de-riesgos">Guía de manejo de riesgos</a></blockquote> <ul align="left"><li><u>Plan de mitigación:</u> Acciones a seguir para reducir la probabilidad del riesgo.</li> <li><u>Plan de contingencia:</u> Acciones a seguir en dado caso que el riesgo esté sucediendo. </li> <li><u>Aceptar el riesgo:</u> El riesgo es mínimo y no se requiere mitigar o contener.</li></ul>  | RSKM |
-| 10.|  Realizar `sticky notes` de los riesgos que requieran de un Plan de mitigación y de contingencia    | RSKM |
+| 9. | A partir de la magnitud generar un plan, tomando como referencia la información en la siguiente tabla: <br>   ![Tabla de Planes](https://drive.google.com/uc?export=view&id=1q7a9b1R1gQ-Y6pKXz2j7khuocxSgGst6) <br>  <ul align="left"><li><u>Plan de mitigación:</u> Acciones a seguir para reducir la probabilidad del riesgo.</li> <li><u>Plan de contingencia:</u> Acciones a seguir en dado caso que el riesgo esté sucediendo. </li> <li><u>Aceptar el riesgo:</u> El riesgo es mínimo y no se requiere mitigar o contener.</li></ul>  | RSKM |
+| 10.|  Realizar `sticky notes` de los riesgos que requieran de un Plan de mitigación y de contingencia, y de aquellos que se consideren necesarios tener en mente hasta su fecha de reconsidereción    | RSKM |
 | 11. | Proponer fecha de reconsideración y registrar un recordatorio en Google calendar.   | RSKM |
 
 ***
@@ -32,9 +35,6 @@ Análisis y documento actualizado de gestión de riesgos en las siguientes tabla
  * [Prolimp](https://docs.google.com/spreadsheets/d/1GkCGJsPN9X8rVovEyUPKDNsS90-I_G-qrwtQcVCVH6o/edit?usp=sharing).
 ***
 ## Dueño del proceso
-Angel Peña.
-
-Enrique Posada.
-
-
+* Angel Peña
+* Enrique Posada
 
