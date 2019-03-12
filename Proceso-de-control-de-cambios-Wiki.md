@@ -1,8 +1,11 @@
 ## Objetivo 
 El objetivo de está página es describir el proceso que se seguirá para cambiar una página en Wiki.
 ***
-
 ## Pre-requisitos
+
+* Ninguno
+ 
+## Entrada
 
 * Tener la necesidad de cambiar una página, no importa el tamaño del cambio.
 
@@ -33,7 +36,7 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |6| Se guardaran los cambios (Save Page).||
 
 <br/><br/><br/>
-### Páginas en Linea Base
+### Páginas en Línea Base
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
@@ -60,7 +63,7 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |11.5| **`*`Razón:`*`** Razón por la que se realizó el cambio.|CM|
 |11.6| **-Impacto:-** Impacto del cambio.|CM|
 |11.7|**Ejemplo:** [Mínimo] (Jorge Niño) Se agregaron descripciones. {1 min} * Para que sea más fácil entender el documento. * - Solo este documento. -|CM|
-|12| Se guardaran los cambios (Save Page).||
+|12| Se guardarán los cambios (Save Page).||
 ***
 
 ## Salida
