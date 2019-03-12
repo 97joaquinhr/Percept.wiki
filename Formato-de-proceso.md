@@ -37,4 +37,4 @@ Ejemplo:
 * Aquí se asigna un encargado para el proceso
 * Aquí se asigna un encargado 2 para el proceso
 ### Estado:
-Dinámico/Controlado (Nota: Cuando se vuelve **linea base** se remueve este apartado).
+Dinámico/Controlado (Nota: Cuando se vuelve **línea base** se remueve este apartado).
