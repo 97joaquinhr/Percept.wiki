@@ -9,6 +9,13 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 
 ***
 
+# Infraestructura
+* El departamento trabaja en el salón 2001, edificio 2 del [Tec de Monterrey Campus Querétaro](https://goo.gl/maps/PPHm6h5adyn)
+* Se requiere de al menos una computadora por grupo de trabajo. Por ejemplo, si se trabaja en Pair Programming, se necesita una computadora por pareja
+* Los integrantes de los equipos son responsables de encontrar un medio de traslado para reuniones con el cliente
+
+***
+
 # Información General
 1. [Misión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#misi%C3%B3n)
 2. [Visión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#visi%C3%B3n)
