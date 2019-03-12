@@ -78,16 +78,16 @@ El objetivo de esta página es describir el proceso que se seguirá para cambiar
 
 ## Salida
 
-Se realiza y se registra el cambio tanto en el documento editado como en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
+* Se realiza y se registra el cambio tanto en el documento editado como en la tabla de [Control de Cambios General](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 
 ***
 
 ## Auditoría
 
-Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares.
+* Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares.
 
 ***
 
 ## Dueño del proceso
 
-**[Configuration Control Board CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))**
+* **[Configuration Control Board CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))**
