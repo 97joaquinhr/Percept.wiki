@@ -5,7 +5,7 @@ Estandarizar la creación de procesos.
 * Ninguno
 
 ## Entrada del proceso
-* Práctica común del departamento que al estandarizarla tiene como fin aumentar la eficacia y brindar apoyo.
+* Práctica común del departamento que al estandarizarla tiene como fin aumentar la eficacia y brindar apoyo a la realización de tareas comunes o particulares.
 * Necesidad de resultados predecibles.
 * Problemática que al definir su solución, resuelva los conflictos existentes.
 
