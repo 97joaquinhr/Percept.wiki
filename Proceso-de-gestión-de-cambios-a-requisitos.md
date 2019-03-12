@@ -4,7 +4,7 @@ Evaluar, aceptar y documentar los cambios que se realicen a los requisitos de lo
 ## Pre-requisitos
 Necesidad de cambio de requisitos
 ## Entrada
-Solicitud de cambio al canal de Slack del equipo del proyecto al que corresponda el requisito con el siguiente formato:
+Solicitud de cambio al canal de Slack del equipo del proyecto al que corresponda el requisito con el siguiente formato: <br>
 **Solicitud de cambio al requisito** _id_requisito_ <br>**Requisito** _Nombre del requisito_ <br> **Razón:** _Breve descripción de la necesidad del cambio_ 
 ***
 ## Procedimiento
