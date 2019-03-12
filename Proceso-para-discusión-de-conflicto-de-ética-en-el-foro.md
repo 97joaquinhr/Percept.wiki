@@ -29,10 +29,10 @@ Discutir y reflexionar los problemas éticos identificados en los proyectos con 
 ***
 
 ## Dueños del proceso
-* Andres Raygadas
+* Andrés Raygadas
 * Enrique Posada
 * Oscar Lerma
 
-## Estado
+### Estado
 
 Controlado
