@@ -1,5 +1,5 @@
 ## Objetivo
-Discutir y reflexionar los problemas éticos identificados en los proyectos con base en el código de ética del ACM y de Percept. 
+Discutir y reflexionar los problemas éticos identificados en los proyectos con base en el código de ética de ACM y de Percept. 
 
 `Esto no incluye los problemas entre integrantes, que se tratarán en el comité de ética.`
 ***
