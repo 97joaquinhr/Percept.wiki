@@ -68,16 +68,16 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 
 ## Salida
 
-Se realiza y se registra el cambio.
+* Se realiza y se registra el cambio.
 
 ***
 
 ## Auditoría
 
-Los miembros del Configuration Control Board que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares.
+* Los miembros del [Configuration Control Board (CCB)](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)) que son parte de cada equipo tienen que encargarse de revisar que se estén siguiendo estos estándares.
 
 ***
 
 ## Dueños del proceso
 
-**Configuration Control Board**
+* **[Configuration Control Board (CCB)](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))**
