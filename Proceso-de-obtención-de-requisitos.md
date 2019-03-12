@@ -18,7 +18,7 @@ Definir una práctica concisa por medio de la cual podamos obtener los requerimi
 |9 |Empaquetar los requisitos conforme al criterio del negocio |REQM | 
 *** 
 ## Salida
-Paquetes de requisitos respecto al proyecto.
+Paquetes de requisitos respecto al proyecto documentados en la herramienta a elegir por el equipo de desarrollo (Jira, Coda, Docs de Drive)
 ***
 
 ## Auditoría
