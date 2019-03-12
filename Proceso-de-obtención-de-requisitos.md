@@ -4,6 +4,10 @@ Definir una práctica concisa por medio de la cual podamos obtener los requerimi
 ## Pre-requisitos
  * Junta programada de acuerdo al [Proceso de Junta.](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas) con el cliente o interesado en el proyecto.
 ***
+## Entradas
+ * Carta de aceptación del proyecto por parte de Percept
+ * Minuta o audio de junta con el cliente o interesado en el proyecto
+***
 ## Procedimiento
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
