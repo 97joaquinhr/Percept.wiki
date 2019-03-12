@@ -2,8 +2,12 @@
 Dar a conocer al departamento el proceso que se debe de seguir para que un elemento de trabajo dinámico pase a controlado y un elemento controlado a línea base.
 ***
 ## Pre-requisitos
-Elemento de trabajo que requiera estar bajo gestión de la configuración. (Ver [Políticas de identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n))
+* Revisar [Políticas de identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n).
+
+## Entrada
+* Elemento de trabajo que requiera estar bajo gestión de la configuración. 
 ***
+
 ## Procedimiento
 
 **Este proceso aplica a los elementos de trabajo que se identifiquen como elementos de configuración favor de leer las [Políticas de identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n).**
@@ -24,15 +28,16 @@ Elemento de trabajo que requiera estar bajo gestión de la configuración. (Ver 
 |7| Si una **página en Wiki** pasa de ser **controlada a línea base** se deberá quitar de la página **Estado** y su contenido. (Que se encuentra hasta el final de la página) El enlace a la página se agregará al Home del Wiki del departamento o del equipo. Una vez que haya pasado de controlado a línea base se deberá de seguir el siguiente proceso: [Proceso de control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki) el apartado de Línea Base.||PPQA, CM|
 |8|Después de hacer los cambios pertinentes se debe de seguir el [Proceso de capacitación de contenido en linea base](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-capacitaci%C3%B3n-de-contenido-en-l%C3%ADnea-base).|PPQA, CM|
 
-##  Nota:
-**Una vez que un elemento de configuración pasa a ser controlado, tiene que repetir el proceso para pasar a ser línea base.**
+**Nota:**
+<br/>
+Una vez que un elemento de configuración pasa a ser controlado, tiene que repetir el proceso para pasar a ser línea base.
 
 ## Salida
-Se logra un acuerdo con respecto al elemento de configuración, si es aprobado, se cambia la categoría del elemento de configuración, **si es un proceso** se identifican las áreas de proceso por pasos y **si es una página del Wiki** se crea un enlace al elemento de configuración en la línea base.
+* Se logra un acuerdo con respecto al elemento de configuración, si es aprobado, se cambia la categoría del elemento de configuración, **si es un proceso** se identifican las áreas de proceso por pasos y **si es una página del Wiki** se crea un enlace al elemento de configuración en la línea base.
 ***
 ## Auditoría
-Jorge Niño - Configuration Manager<br/>
-Huitz Bolaños - SEPG Configuration Management
+* Jorge Niño - Configuration Manager<br/>
+* Huitz Bolaños - SEPG Configuration Management
 ***
 ## Dueños del proceso
-**[Configuration Control Board (CCB)](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))**
+* **[Configuration Control Board (CCB)](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))**
