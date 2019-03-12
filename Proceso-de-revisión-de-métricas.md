@@ -32,6 +32,7 @@ Dar a conocer al departamento el proceso que se debe de seguir para establecer n
 * Se logra un acuerdo con respecto a la métrica, si es aprobado, se agrega a la lista de otras métricas.
 ***
 ## Auditoría
-* José Pablo Prado Ayala
+* José Pablo Prado Ayala (Encargado)
+* Alejandro Ochoa (SEPG)
 ### Estado
 Dinámico
