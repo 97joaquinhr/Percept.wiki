@@ -38,8 +38,8 @@ Dar a conocer al departamento el proceso que se debe de seguir para que un eleme
 |7.2| Se cambiará el estado del documento en la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0).
 |8|Después de hacer los cambios pertinentes se debe de seguir el [Proceso de capacitación de contenido en línea base](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-capacitaci%C3%B3n-de-contenido-en-l%C3%ADnea-base).|PPQA,CM| 
 
-##  Nota:
-**Una vez que un elemento de configuración pasa a ser controlado, tiene que repetir el proceso para pasar a ser línea base.**
+**Nota:**<br/>
+Una vez que un elemento de configuración pasa a ser controlado, tiene que repetir el proceso para pasar a ser línea base.
 
 ## Salida
 * Se logra un acuerdo con respecto al elemento de configuración, si es aprobado, se cambia la categoría del elemento de configuración, **si es un proceso** se identifican las áreas de proceso por pasos y **si es una página del Wiki** se crea un enlace al elemento de configuración en la línea base.
