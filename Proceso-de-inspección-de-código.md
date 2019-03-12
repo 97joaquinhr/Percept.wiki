@@ -29,10 +29,10 @@ Asegurarse que se realicen inspecciones de código completas para cada funcional
 * Funcionalidad libre de defectos, o work item list actualizado y re-priorizado.
 ***
 ## Auditoría
-Los miembros del equipo deberan de ser los revisores de sus compañeros.
+* Los miembros del equipo deberan de ser los revisores de sus compañeros.
 ***
 
 ## Dueño del proceso
-Bernardo Laing
-### Estado:
+* Bernardo Laing
+### Estado: 
 Dinámico
