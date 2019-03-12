@@ -1,8 +1,9 @@
 ## Objetivo
-El objetivo de ésta guía es establecer:
+El objetivo de esta guía es establecer:
 * ¿Qué métricas se van a recolectar?
 * ¿Cuándo y cuáles se van a analizar?
 * ¿Cómo establecer objetivos de acuerdo a las métricas?
+***
 ## Contenido
 
 ### ¿Qué métricas se van a recolectar?
@@ -35,9 +36,9 @@ _¿Está el equipo trabajando efectivamente?_
 Esta pregunta se puede analizar con el tiempo planeado de trabajo, el tiempo trabajado y el tiempo muerto.
 
 Se planteará un objetivo del tipo SMART, mismo que se irá ajustando cada planeación.
-
-## Responsable:
-José Pablo Prado Ayala
+***
+### Responsable:
+* José Pablo Prado Ayala
 
 ### Estado:
 Dinámico
