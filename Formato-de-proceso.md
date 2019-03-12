@@ -11,7 +11,7 @@ Objetivo del proceso
 * Detonante del proceso 2
 ***
 ## Procedimiento
-Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña la tarea), quien se encarga del paso y que áreas de CMMI se involucran
+Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña la tarea), quién se encarga del paso y qué áreas de CMMI se involucran
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
@@ -37,4 +37,4 @@ Ejemplo:
 * Aquí se asigna un encargado para el proceso
 * Aquí se asigna un encargado 2 para el proceso
 ### Estado:
-Dinámico/Controlado (Nota: Cuando se vuelve **linea base** se remueve este apartado.
+Dinámico/Controlado (Nota: Cuando se vuelve **linea base** se remueve este apartado).
