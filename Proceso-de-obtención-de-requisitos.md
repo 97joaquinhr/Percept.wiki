@@ -2,7 +2,7 @@
 Definir una práctica concisa por medio de la cual podamos obtener los requerimientos de un proyecto.
 ***
 ## Pre-requisitos
- * Junta programada de acuerdo al [Proceso de Junta.](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
+ * Junta programada de acuerdo al [Proceso de Junta.](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas) con el cliente o interesado en el proyecto.
 ***
 ## Procedimiento
 | Paso |   Descripción   | Áreas involucradas |
