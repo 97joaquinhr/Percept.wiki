@@ -6,7 +6,7 @@ Objetivo del proceso
 * Qué debe de estar presente antes de empezar
 * Pre-requisito 2
 * Pre-requisito 3
-## Entrada del proceso
+## Entrada del proceso *(Obligatoria)*
 * Detonante del proceso 1
 * Detonante del proceso 2
 ***
