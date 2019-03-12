@@ -9,11 +9,27 @@ Aprobar los distintos requisitos identificados y en caso de ser rechazados, modi
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
 |1 |Presentar formalmente los requisitos al equipo de desarrollo |REQM | 
-|2 |El equipo de desarrollo analizará el impacto de los requisitos solicitados conforme a la métrica "factible-viable" |REQM, RSKM | 
+|2 |El equipo de desarrollo analizará el impacto y la correcta definición de los requisitos de acuerdo a los criterios abajo de la tabla |REQM, RSKM | 
 |3 |Se generará una confirmación de los requisitos realizables, la cual será entregada al área de Gestión de Requisitos, en caso de encontrar algunos que no cumplan con la métrica se deberá informar al área de Gestión de Requisitos la razón y los cambios propuestos para ser aceptados. La forma del informe puede ser verbal o escrito y queda a consideración de la Gestión de Requisitos |REQM | 
 |4 |La Gestión de Requisitos revisará y evaluará los cambios propuestos con el proveedor de los mismos hasta llegar a un acuerdo, iterando este proceso hasta confirmar todos |REQM | 
             En caso de que el proveedor de requisitos sea el "dueño del producto",
             la Gestión se encargará de recabar las firmas de acuerdo.
+
+## Criterios para aceptación de requisitos
+El requisito 
+* es realizable por el equipo de desarrollo en cuanto a tecnologías existentes
+* es claro por sí solo y no presenta ambigüedad
+* está ligado a una o más necesidades identificadas del proyecto
+* no entra en conflicto con otro requisito
+* será posible determinar si fue satisfecho durante el desarrollo y las pruebas de aceptación
+* está definido de tal manera que su cambio no impacta de manera excesiva en otros requisitos
+* no presenta la solución en su descripción 
+
+            Ej. Requisito incorrecto: Hacer login con la autentificación de Django 
+                Requisito correcto: Login
+
+
+
 ***
 ## Salida
 Documento de aprobación de visión común firmado por los responsables.
@@ -26,3 +42,4 @@ SEPG de Gestión de Requisitos
 ## Dueño del proceso
 Francisco Palacios.
 Alberto Martin.
+ 
