@@ -29,6 +29,6 @@ Definir un procedimiento que brinde la capacidad de decidir como departamento lo
 * Manuel García Huerta.
 
 ### Estado: 
-Dinámico
+Controlado
 
 
