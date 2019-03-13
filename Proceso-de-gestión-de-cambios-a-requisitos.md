@@ -18,7 +18,7 @@ Solicitud de cambio al canal de Slack del equipo del proyecto al que corresponda
 | 2 | En caso de aceptarse el cambio, se realizan los cambios pertinentes en la planeación de la iteración:| REQM |    
 | - | Si el cambio es de un requisito de la iteración en curso, se agrega como un nuevo elemento de trabajo a la iteración actual. |  |    
 | - | Si el cambio es de un requisito de una iteración pasada o futura, se agrega como un nuevo elemento de trabajo a la work item list en su respectivo lugar respecto a su priorización |  | 
-| 3 | Llenar en la tabla de gestión de cambios de requisitos: <br> [Control de cambios de requisitos](https://docs.google.com/spreadsheets/d/1JkxU0f0kvuAy7wP-CJwARgelLSLZoZNEF4Z_nBVAFC8/edit?usp=sharing) | REQM |                 
+| 3 | Registrar el cambio en la tabla de gestión de <br> [Control de requisitos](https://docs.google.com/spreadsheets/d/1JkxU0f0kvuAy7wP-CJwARgelLSLZoZNEF4Z_nBVAFC8/edit?usp=sharing) | REQM |                 
 
 ***
 ## Salida
