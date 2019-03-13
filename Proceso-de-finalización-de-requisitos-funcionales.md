@@ -17,7 +17,7 @@ Cada requisito funcional de cualquier proyecto llevado a cabo por Percept deber�
 |2 |Los casos de prueba están codificados y pasa todas las pruebas definidas | |
 |3 |El requisito se ha desplegado localmente sin errores | |
 |4 |Al menos otro miembro del equipo ha checado el requisito localmente y ha dado retroalimentación  | |
-|5 |El requisito está aprobado (firmado si es necesario de acuerdo a la visión establecida al inicio del proyecto) por el interesado (stakeholder) correspondiente | |
+|5 |El requisito está aprobado (firmado en el [formato de aceptación de requisitos](https://docs.google.com/document/d/1LgpV8DwzHKaXbjy7Tw_lXDinHyYNirIRXixHrsaB898/edit) si es necesario de acuerdo a la visión establecida al inicio del proyecto) por el interesado (stakeholder) correspondiente | |
 |6 |El requisito está desplegado en producción sin errores | | 
 
 ***
