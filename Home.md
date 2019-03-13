@@ -13,7 +13,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 * El departamento trabaja en el salón 2001, edificio 2 del [Tec de Monterrey Campus Querétaro](https://goo.gl/maps/PPHm6h5adyn)
 * Se requiere de al menos una computadora por grupo de trabajo. Por ejemplo, si se trabaja en Pair Programming, se necesita una computadora por pareja
 * Los integrantes de los equipos son responsables de encontrar un medio de traslado para reuniones con el cliente
-
+* [Configuration Control Board (CCB)](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))
 ***
 
 # Información General
