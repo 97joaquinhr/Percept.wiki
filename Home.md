@@ -50,7 +50,3 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 
 # Estándares
 ***
-***
-## Controlados
-1. [Formato página Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-p%C3%A1gina-Wiki)
-***
