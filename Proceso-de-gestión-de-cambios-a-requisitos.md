@@ -28,6 +28,7 @@ Evaluar, aceptar y documentar los cambios que se realicen a los requisitos de lo
 ***
 ## Auditoría
 * REQM - Requirements Management (Gestión de requisitos)
+* Fátima Sánchez
 ***
 
 ## Dueño del proceso
