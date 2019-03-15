@@ -13,10 +13,12 @@ Cualquier decisión que el departamento tome debe de alinearse a los siguientes 
 ***
 
 ## Conclusión 
-Los individuos que conforman el departamento deberán velar por él mismo,  sin olvidar los valores básicos de la organización.
+Los individuos que conforman el departamento deberán velar por el mismo,  sin olvidar los valores básicos de la organización.
 ***
 ### Responsable
 Manuel García
+### Estado:
+Dinámico
 ***
 
 
