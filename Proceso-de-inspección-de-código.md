@@ -4,7 +4,7 @@ Asegurarse que se realicen inspecciones de código completas para cada funcional
 ## Pre-requisitos
 * Task terminada y previamente verificada por el desarrollador en el sistema de control de versiones elegido para el proyecto.
 * [Log de defectos](https://docs.google.com/spreadsheets/d/1_rzIJ3DPXmAcfCMgHVVub9xYch2hJDqSNzMPXoY672I/edit#gid=0) presente en la carpeta de drive del equipo.
-***
+
 ## Entrada
 * Pull-Request de la funcionalidad desarrollada.
 ***
@@ -14,7 +14,7 @@ Asegurarse que se realicen inspecciones de código completas para cada funcional
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
 |   1  | Asegurar el entendimiento de la funcionalidad implementada por parte del revisor. Esto incluye proveer al revisor de la documentación de diseño de la funcionalidad. |  PPQA |
-| 2 | Busqueda de defectos por parte del revisor, buscando línea por línea para cada punto de la checklist. La checklist se encuentra en la [Plantilla de Log de Defectos](https://docs.google.com/spreadsheets/d/1_rzIJ3DPXmAcfCMgHVVub9xYch2hJDqSNzMPXoY672I/edit#gid=0). | PPQA |
+| 2 | Búsqueda de defectos por parte del revisor, buscando línea por línea para cada punto de la checklist. La checklist se encuentra en la [Plantilla de Log de Defectos](https://docs.google.com/spreadsheets/d/1_rzIJ3DPXmAcfCMgHVVub9xYch2hJDqSNzMPXoY672I/edit#gid=0). | PPQA |
 | 3 | Detallar los defectos encontrados en el documento de log de defectos del equipo, especificando el tipo de defecto, la fase en la que se inyectó el defecto, en la que se detectó y la fecha de detección. Si se encontró un defecto que no es parte de ninguno de los tipos en la checklist, agregarlo a la checklist. | PPQA, PP, MA|
 | 4 | Por cada defecto, estimar el tiempo que tomará al desarrollador corregirlo, y registrarlo en el log de defectos. | PPQA, PP |
 | 5 | Agregar el número de cada defecto dentro del comentario de revisión de pull request. | PPQA |
