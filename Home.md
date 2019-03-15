@@ -51,4 +51,5 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 ***
 ## Controlados
+1. [Formato página Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-p%C3%A1gina-Wiki)
 ***
