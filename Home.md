@@ -32,9 +32,10 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 1. [Juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
 2. [Creación y validación de interfaces](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-y-validaci%C3%B3n-de-interfaces)
 3. [Cambio de rol](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-cambio-de-rol)
-4. [Proceso de resolución de conflictos mayores](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-resoluci%C3%B3n-de-conflictos-mayores)
+4. [Resolución de conflictos mayores](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-resoluci%C3%B3n-de-conflictos-mayores)
 1. [Discusión de conflicto de ética en el foro](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-discusi%C3%B3n-de-conflicto-de-%C3%A9tica-en-el-foro)
 1. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos)
+1. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
 
 
 ## Drive
