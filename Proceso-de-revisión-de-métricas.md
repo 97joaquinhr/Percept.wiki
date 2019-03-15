@@ -35,4 +35,4 @@ Dar a conocer al departamento el proceso que se debe de seguir para establecer n
 * José Pablo Prado Ayala (Encargado)
 * Alejandro Ochoa (SEPG)
 ### Estado
-Dinámico
+Controlado
