@@ -49,6 +49,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 
 # Guías
 1. [Branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-branding)
+1. [Métricas](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-m%C3%A9tricas)
 ***
 
 # Formatos
