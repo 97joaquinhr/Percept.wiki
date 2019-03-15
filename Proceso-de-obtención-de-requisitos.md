@@ -13,7 +13,7 @@ Establecer y definir de manera completa los requisitos necesarios en la creacion
 |------|:---------------:|--------------------|
 |1 |Establecer claramente los criterios para distinguir proveedores de requisitos |REQM |
 |2 |Identificar necesidades concretas a solucionar |REQM, PP, RSKM |  
-|3 |Identificar de roles involucrados |REQM, PP |  
+|3 |Identificar los roles involucrados |REQM, PP |  
 |4 |Priorizar necesidades con base al conocimiento tanto del problema/negocio/situación como la experiencia previa |REQM, PP |  
 |5 |Desglosar las necesidades en requisitos |REQM |  
 |6 |Categorizar de acuerdo a los tipos de requisitos identificados |REQM, PP |  
