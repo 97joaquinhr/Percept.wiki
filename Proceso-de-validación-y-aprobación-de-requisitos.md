@@ -1,7 +1,7 @@
 ## Objetivo
 Aprobar los distintos requisitos identificados y en caso de ser rechazados, modificarlos hasta llegar a un acuerdo con los desarrolladores y stakeholder.
 ***
-## Pre-requisito
+## Entrada
 * Requisitos obtenidos de acuerdo al [Proceso de obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Obtenci%C3%B3n-de-Requisitos)
 ***
 ## Procedimiento
