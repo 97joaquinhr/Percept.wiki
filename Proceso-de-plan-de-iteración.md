@@ -1,17 +1,17 @@
-### Objetivo
+## Objetivo
 Obtener un plan viable con tiempos y recursos asignados para completar los ítems de trabajo y obtener el compromiso del equipo para lograr el objetivo de la iteración.
 ***
-### Prerrequisitos
+## Pre-requisitos
 * Tener una junta de iteración agendada. 
 
 * Duración tentativa de la iteración. 
 
 * Tener el WBS actualizado.
 ***
-### Entrada de proceso
-* Tener una lista de wok items priorizados; conforme al objetivo de la iteración. 
+## Entrada de proceso
+* Tener una lista de work items priorizados; conforme al objetivo de la iteración. 
 ***
-### Contenido
+## Contenido
 | Paso |   Descripción   |Áreas involucradas |
 |------|:---------------:|-------------------|
 | 1    | Acordar la disponibilidad de recursos. | PP               |
@@ -30,17 +30,17 @@ Obtener un plan viable con tiempos y recursos asignados para completar los ítem
 | 14   | Obtener el compromiso de todos los integrantes, donde se busque acabar en tiempo y alcance. | PP     |
 
 ***
-### Salida
+## Salida
 * Milestones de la iteración.
 
 * Paquetes de trabajo del WBS acordados, para cada ítem de trabajo.
 ***
-### Auditoría
+## Auditoría
 * Miembros de PP.
 ***
-### Dueño del proceso:
-* Martin Helmut
-* Andres Raygadas
+## Dueño del proceso:
+* Martín Helmut
+* Andrés Raygadas
 * Oscar Lerma
 
 ### Estado:
