@@ -35,4 +35,4 @@ Asegurarse que se realicen inspecciones de código completas para cada funcional
 ## Dueño del proceso
 * Bernardo Laing
 ### Estado: 
-Dinámico
+Controlado
