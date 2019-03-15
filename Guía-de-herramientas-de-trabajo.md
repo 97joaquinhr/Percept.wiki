@@ -17,8 +17,8 @@ Que los miembros del departamento puedan identificar las situaciones en las cual
 * **Lucid Chart:** al igual que Draw.io, se utilizará para modelar todos los diagramas requeridos para el diseño y desarrollo de los proyectos
 * **Github:** toda la documentación referente a la información general del departamento, políticas, procesos y formatos se documentará en la wiki dentro del repositorio de Percept. Cada proyecto tendrá su repositorio el cual contendrá el código que será actualizado durante el desarrollo de los mismos
 * **Google Drive:** todos los documentos que sean de interés para todo el departamento o requieran de fácil edición deberán almacenarse en la unidad de trabajo de Percept
-* **IDE:** para la elección del IDE cada equipo necesitara evaluar y seleccionar el más apropiado para su proyecto.
-* **Gestion de Proyecto:** Cada equipo tiene la libertad de seleccionar el gestionador de proyectos que consideren más apto para su proyecto. 
+* **IDE:** para la elección del IDE cada equipo necesitará evaluar y seleccionar el más apropiado para su proyecto.
+* **Gestión de Proyecto:** Cada equipo tiene la libertad de seleccionar la herramienta de gestión que considere más apta para su proyecto. Por ejemplo, se puede utilizar Coda, Jira, entre otras. 
 
 ***
 
