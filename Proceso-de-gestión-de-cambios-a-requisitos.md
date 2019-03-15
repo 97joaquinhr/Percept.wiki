@@ -2,10 +2,12 @@
 Evaluar, aceptar y documentar los cambios que se realicen a los requisitos de los proyectos.
 ***
 ## Pre-requisitos
-Necesidad de cambio de requisitos
+* Necesidad de cambio de requisitos
 ## Entrada
-Solicitud de cambio al canal de Slack del equipo del proyecto al que corresponda el requisito con el siguiente formato: <br>
-**Solicitud de cambio al requisito** _id_requisito_ <br>**Requisito** _Nombre del requisito_ <br> **Razón:** _Breve descripción de la necesidad del cambio_ 
+* Solicitud de cambio al canal de Slack del equipo del proyecto al que corresponda el requisito con el siguiente formato: <br>
+* **Solicitud de cambio al requisito** _id_requisito_
+* **Requisito** _Nombre del requisito_ 
+* **Razón:** _Breve descripción de la necesidad del cambio_ 
 ***
 ## Procedimiento
 
@@ -22,15 +24,14 @@ Solicitud de cambio al canal de Slack del equipo del proyecto al que corresponda
 
 ***
 ## Salida
-Cambio en algún requisito de ser aceptado después de su evaluación.
+* Cambio en algún requisito de ser aceptado después de su evaluación.
 ***
 ## Auditoría
-REQM - Requirements Management (Gestión de requisitos)
+* REQM - Requirements Management (Gestión de requisitos)
 ***
 
 ## Dueño del proceso
-Fátima Sánchez Suárez
-<br>
-Alberto Martín Vélez
+* Fátima Sánchez Suárez
+* Alberto Martín Vélez
 ### Estado:
-Dinámico
+Controlado
