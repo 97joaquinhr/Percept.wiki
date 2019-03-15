@@ -2,11 +2,11 @@
 Mantener coherencia dentro de Percept para tener estándares de criterios a cumplir para finalizar un requisito funcional
 ***
 
-## Pre-requisitos
+## Entrada del proceso
 Lista de requisitos funcionales del proyecto, salida del proceso de [obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
 ***
 
-## Contenido
+## Procedimiento
 Para llevar un control de los requisitos, se usará una [matriz de trazabilidad](https://docs.google.com/spreadsheets/d/1dKuxM78SzcGrhiFkosBmmGG6QmeUkigFOjWNYhv4WuM/edit?usp=sharing) que ayudará al registro de los mismos y sus casos de prueba
 
 Cada requisito funcional de cualquier proyecto llevado a cabo por Percept deberá cumplir con los siguientes criterios en el orden enlistado para poder ser marcado como finalizado y aprobado. Un criterio no podrá ser cumplido si los anteriores no lo han sido:
@@ -23,12 +23,17 @@ Cada requisito funcional de cualquier proyecto llevado a cabo por Percept deber�
 ***
 
 ## Salida
-Requisito(s) funcionales completos y aprobados por todos los interesados
+* Requisito(s) funcionales completos y aprobados por todos los interesados
 
 ***
 ## Auditoría
-SEPG de Gestión de Requisitos
+* SEPG de Gestión de Requisitos
 
 ***
 ## Dueño del proceso
-Francisco Palacios 
+* Francisco Palacios 
+
+### Estado:
+Dinámico.
+
+
