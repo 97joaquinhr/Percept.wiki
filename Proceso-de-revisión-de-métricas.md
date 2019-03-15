@@ -1,4 +1,4 @@
-## Objetivos
+## Objetivo
 Dar a conocer al departamento el proceso que se debe de seguir para establecer nuevas métricas para el equipo o departamento
 ***
 ## Pre-requisitos
@@ -32,7 +32,11 @@ Dar a conocer al departamento el proceso que se debe de seguir para establecer n
 * Se logra un acuerdo con respecto a la métrica, si es aprobado, se agrega a la lista de otras métricas.
 ***
 ## Auditoría
-* José Pablo Prado Ayala (Encargado)
 * Alejandro Ochoa (SEPG)
+***
+
+## Dueño del proceso
+* José Pablo Prado 
+
 ### Estado
 Controlado
