@@ -6,7 +6,7 @@ Definir un procedimiento que brinde la capacidad de decidir como departamento lo
 * Conocer las capacidades del departamento
 * Conocer los recursos con los que cuenta el departamento
 ## Entrada del proceso
-* Propuestas de proyectos impartidas por los stakeholders
+* Propuestas de proyectos de los stakeholders
 ***
 ## Procedimiento
 
