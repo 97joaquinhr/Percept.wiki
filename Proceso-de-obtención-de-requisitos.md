@@ -1,5 +1,5 @@
 ## Objetivo
-Definir una práctica concisa por medio de la cual podamos obtener los requerimientos de un proyecto.
+Establecer y definir de manera completa los requisitos necesarios en la creacion de un producto satisfactorio para el cliente
 ***
 ## Pre-requisitos
  * Junta programada de acuerdo al [Proceso de Junta.](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas) con el cliente o interesado en el proyecto.
@@ -22,13 +22,16 @@ Definir una práctica concisa por medio de la cual podamos obtener los requerimi
 |9 |Empaquetar los requisitos conforme al criterio del negocio |REQM | 
 *** 
 ## Salida
-Paquetes de requisitos respecto al proyecto documentados en la herramienta a elegir por el equipo de desarrollo (Jira, Coda, Docs de Drive)
+* Paquetes de requisitos respecto al proyecto documentados en la herramienta a elegir por el equipo de desarrollo (Jira, Coda, Docs de Drive)
 ***
 
 ## Auditoría
-SEPG de Gestión de Requisitos
+* SEPG de Gestión de Requisitos
 ***
 
 ## Dueño del proceso
-Alberto Martin.
-Francisco Palacios.
+* Alberto Martin.
+* Francisco Palacios.
+
+### Estado:
+Dinámico
