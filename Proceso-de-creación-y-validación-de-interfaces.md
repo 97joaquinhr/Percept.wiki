@@ -11,12 +11,12 @@ Validar con el socio formador el diseño de las interfaces del sistema a desarro
 ## Procedimiento
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-| 1 | En equipo, crear los wireframes con base en los requisitos previamente aprobados por el cliente | REQM, RSKM |
-| 2 | Exponer los wireframes al cliente para validar que la idea de diseño propuesta a alto nivel esté alineada con la idea del cliente| PP |
+| 1 | En equipo, crear los wireframes con base en los requisitos previamente aprobados por el cliente. | REQM, RSKM |
+| 2 | Exponer los wireframes al cliente para validar que la idea de diseño propuesta a alto nivel esté alineada con la idea del cliente.| PP |
 | 3 | De ser necesario, el equipo debe realizar los cambios pertinentes a los wireframes y regresar al paso 2. | CM |
-| 4 | En equipo, crear los diseños de interfaz más representativos del sistema con base en los wireframes previamente aprobados. Las interfaces más representativas son las que el usuario final usará con mayor frecuencia y permiten dar una idea de cómo será el resto de la aplicación. La elección de estas interfaces queda a discreción del equipo y para diseñarlas se recomienda Adobe XD o Figma. | REQM |
+| 4 | Crear los diseños de interfaz más representativos del sistema con base en los wireframes previamente aprobados. Las interfaces más representativas son las que el usuario final usará con mayor frecuencia y permiten dar una idea de cómo será el resto de la aplicación. La elección de estas interfaces queda a discreción del equipo y para digitalizarlas se recomienda Adobe XD o Figma. | REQM |
 | 5 | Presentar los diseños de interfaz al cliente para comunicar la línea de diseño y aclarar funcionalidades representativas del sistema.  | PP, RSKM |
-| 6 | De ser necesario, el equipo debe realizar los cambios pertinentes a los diseños de interfaz y regresa al paso 5 | CM |
+| 6 | De ser necesario, el equipo debe realizar los cambios pertinentes a los diseños de interfaz y regresa al paso 5. | CM |
 
 ***
 
@@ -26,15 +26,11 @@ Validar con el socio formador el diseño de las interfaces del sistema a desarro
 
 ## Auditoría
 * Andrés Raygadas 
-
-* Albero Martín
-
+* Alberto Martín
 ***
-
 ## Dueño del proceso
-Andrés Raygadas
+* Andrés Raygadas
+* Alberto Martín
 
-Alberto Martín
-
-## Estado
-Controlado
+### Estado:
+Línea base
