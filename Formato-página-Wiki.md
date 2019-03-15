@@ -39,4 +39,4 @@ Dinámico/Controlado (Nota: Cuando se vuelve **línea base** se remueve este apa
 ### Responsable:
 * Jorge Niño - Configuration Manager.
 ### Estado:
-Dinámico
+Controlado
