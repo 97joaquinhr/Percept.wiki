@@ -31,6 +31,3 @@ Validar con el socio formador el diseño de las interfaces del sistema a desarro
 ## Dueño del proceso
 * Andrés Raygadas
 * Alberto Martín
-
-### Estado:
-Línea base
