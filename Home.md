@@ -53,6 +53,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Formatos
+1. [De procesos](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso)
 ***
 
 # Estándares
