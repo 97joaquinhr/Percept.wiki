@@ -5,7 +5,7 @@ Dar a conocer al departamento el proceso que se debe de seguir para establecer n
 ***
 ## Entrada
 * El enlace del documento que se quiera verificar se publicará en el canal de Slack  #metrics. Si el documento que se quiere verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con:
-    * Filas donde esta ubicada la métrica.
+    * Filas donde está ubicada la métrica.
     * Nombre de la métrica.
     * Breve descripción.
 
@@ -17,8 +17,8 @@ Dar a conocer al departamento el proceso que se debe de seguir para establecer n
 |------|:---------------:|--------------------|
 |1|Para que una **métrica** pase a ser **parte del documento** deberá ser verificado por 33% del departamento o del equipo al que le concierne.|PPQA, CM|
 |2|Una vez leído y analizado, se debe responder al hilo del mensaje en Slack: se confirma de leído y se indican observaciones.|PPQA, CM|
-|3|En caso de que existan dudas o desacuerdos, se comparten en Slack. Si hay 33% personas o más en descuerdo o con dudas, es obligatorio hacer una junta informativa.  Si son menos de 33% las personas interesadas con dudas, el dueño del documento o página debe de acercarse a discutir personalmente.|PPQA, CM|
-|4| Se registrara el cambio en la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) con los siguientes puntos:|PPQA, CM|
+|3|En caso de que existan dudas o desacuerdos, se comparten en Slack. Si hay 33% personas o más en desacuerdo o con dudas, es obligatorio hacer una junta informativa.  Si son menos de 33% las personas interesadas con dudas, el dueño del documento o página debe de acercarse a discutir personalmente.|PPQA, CM|
+|4| Se registrará el cambio en la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) con los siguientes puntos:|PPQA, CM|
 |*| **ID Documento:** Identificador único del documento. (No se debe cambiar)|CM|
 |*| **Nombre del documento:** Nombre asignado al documento.|CM|
 |*| **Fecha de creación:** Fecha de creación del documento. (No se debe cambiar)|CM|
