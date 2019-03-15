@@ -31,5 +31,3 @@ Dentro de la siguiente [carpeta](https://drive.google.com/open?id=1Qe_PEqs5NQ6Om
 ## Dueño del proceso
 * Francisco Palacios
 * Maritza Rosales
-## Estado
-Controlado
