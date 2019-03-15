@@ -18,9 +18,8 @@ Gestionar el cambio en los roles de liderazgo dentro del departamento.
 |4|La votación tendrá un formato público. Se levantará la mano para votar por el candidato. ||
 |5|Si hay un empate, los candidatos decidirán quién se queda con el rol.||
 |6|El ganador y la persona actual desempeñando el rol deberán acordar un periodo de tiempo de transición. En este periodo de tiempo, el aspirante al rol debe de trabajar de cerca con la persona que dejará el rol. El tiempo necesario queda a discreción de ambos.||
-|7|Terminando el tiempo de transición, el cambio de rol es bilateral. El rol actual cambia por el rol que tenía la persona entrante.||
 
-**Nota**: Los responsables del rol deben de cumplir con la política de rol.
+**Nota**: Los responsables del rol deben de cumplir con la [Política de rol](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-rol).
 
 ***
 ## Salida
@@ -32,5 +31,3 @@ Gestionar el cambio en los roles de liderazgo dentro del departamento.
 
 ## Dueño del proceso
 * Joaquín Herrera
-### Estado:
-Controlado
