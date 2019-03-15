@@ -25,3 +25,10 @@ Si la simbología utilizada no está apegada a un estándar conocido (ej. UML), 
 5. **Colores.**
 
 Los colores utilizados en el diagrama deberán tener significado específico. Por ejemplo, utilizar el mismo color para indicar que varios componentes son parte de la misma capa.
+***
+
+### Responsable: 
+* Bernardo Laing
+* Lino Contreras
+### Estado: 
+Dinámico
