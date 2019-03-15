@@ -1,17 +1,16 @@
 ## Objetivo
-Dar a conocer al departamento el proceso que se debe de seguir para establecer nuevas métricas para el equipo o departamento
+Llevar métricas objetivas y disminuir la entrada de métricas inútiles.
 ***
 ## Pre-requisitos
-***
-## Entrada
+## Entrada del proceso
 * El enlace del documento que se quiera verificar se publicará en el canal de Slack  #metrics. Si el documento que se quiere verificar concierne a un equipo se compartirá en el canal #**nombre de equipo**. El contenido del mensaje deberá contar con:
     * Filas donde está ubicada la métrica.
-    * Nombre de la métrica.
+    * Objetivo.
     * Breve descripción.
 
-    ```**Ejemplo**: https://docs.google.com/spreadsheets/d/17VfC7eLWBZt1yeh0E0E4rgpBUoeLoUTR6SzEeY4ZTvM/edit#gid=0 /**Filas:** 5,6 y 7/ **Descripción:** Esta métrica nos servirá para tener un mejor control de la puntualidad. ```
+    ```**Ejemplo**: https://docs.google.com/spreadsheets/d/17VfC7eLWBZt1yeh0E0E4rgpBUoeLoUTR6SzEeY4ZTvM/edit#gid=0 /**Filas:** 5,6 y 7/ **Objetivo:** Puntualidad **Descripción:** Esta métrica nos servirá para tener un mejor control de la puntualidad.  ```
 ***
-## Métricas
+## Procedimiento
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
@@ -37,6 +36,3 @@ Dar a conocer al departamento el proceso que se debe de seguir para establecer n
 
 ## Dueño del proceso
 * José Pablo Prado 
-
-### Estado
-Controlado
