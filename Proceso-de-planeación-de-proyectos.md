@@ -8,10 +8,11 @@ Asegurar que hay al planear un proyecto se tomen en cuenta todas las actividades
 * Arquitectura inicial del proyecto definida
 ***
 ## Procedimiento
+[WBS disponible aquí](https://www.draw.io/?state=%7B%22ids%22:%5B%221bwdIe7NHL8nnRYrws99Ynipb6PRUNJIK%22%5D,%22action%22:%22open%22,%22userId%22:%22100994164477977513740%22%7D#G1bwdIe7NHL8nnRYrws99Ynipb6PRUNJIK)
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-|1|Establecer la complejidad en agile points de cada requisito, usando métodos como planning poker y/o mass grid evaluation||
+|1|Establecer la complejidad en agile points de cada requisito, usando y siguiendo los métodos de [planning poker](https://es.wikipedia.org/wiki/Planning_poker#Procedimiento) y/o [mass grid evaluation](https://www.jeremyjarrell.com/using-an-estimation-grid-to-improve-user-story-estimation/)||
 |2|Acordar los paquetes de trabajo del WBS que se van a hacer por cada requisito||
 |3|Calcular el tiempo total en el peor de los casos por requisito según los paquetes de trabajo acordados y los tiempos estimados en el WBS de Gestión de Requisitos||
 |4|Identificar restricciones que puedan aumentar el esfuerzo y complejidad del proyecto a grandes rasgos ej. Desconocimiento del Framework a utilizar, disponibilidad de Stakeholders||
@@ -24,7 +25,7 @@ Asegurar que hay al planear un proyecto se tomen en cuenta todas las actividades
 |11|Sumar a cada entregable el tiempo de gestión de proyecto correspondiente, estimado en el WBS de Gestión Proyecto||
 |12|Agregar el 30% al tiempo total de cada entregable||
 |13|Establecer presupuesto para cada entregable: horas de trabajo semanales y personas disponibles||
-|14|Hacer gantt de los entregables en el Coda del equipo basado en el tiempo total entre presupuesto||
+|14|Hacer gantt de los entregables basado en el tiempo total entre presupuesto. Usar la herramienta de trabajo seleccionada por el equipo, ej. Coda, Excel, Paymo||
 |15|Verificar con el gantt de entregables que se puede cumplir con la fecha máxima de entrega acordada con el cliente, en dado caso de que esta exista||
 |16|Si de acuerdo al gantt de entregables, el proyecto no es realizable dentro del tiempo, renegociar el alcance, tiempo o el costo con el cliente||                   
 
@@ -38,7 +39,7 @@ Iterar sobre este proceso en caso de:
 * Riesgos y acciones definidas de mitigación
 ***
 ## Auditoría
-PP
+Área de Project Planning
 ***
 ## Dueño del proceso
 Andrés Raygadas
