@@ -16,7 +16,7 @@ Clasificación de riesgos en el proyecto, así como identificar, clasificar, mit
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
-| 1. | Se analizarán cuales son los posibles riesgos para cada una de las siguientes categorías, esta identificación la realiza el líder de equipo al que le corresponde la categoría. <ul align="left"><li><u>De negocio:</u> Cambios significativos en los requisitos del proyecto debido al cambio o transición de prioridades del negocio. (<i><b>Product Owner</b></i>)</li><li><u>De proceso:</u> La implicación de los riesgos al aplicar una técnica fuera del área donde puede ser aplicada o aplicar una técnica fuera de la zona de confort de un integrante del equipo (<i><b>Architecture Owner, Team Leader</b></i>)</li> <li><u>Técnico:</u> Aquel que involucre a la estructura, funcionamiento e interacción entre las partes del software. (<i><b>Architecture Owner</b></i>)</li><li><u>Operacional:</u>  Los problemas que conciernen el soporte y desarrollo de la solución para la organización (<i><b>Team Leader, Product Owner</b></i>)</li><li><u>Organizacional:</u> Aquello que impide la transformación ágil del equipo (<i><b>Team Leader</b></i>)</li></ul> | RSKM |
+| 1. | Se analizarán cuáles son los posibles riesgos para cada una de las siguientes categorías, esta identificación la realiza el líder de equipo al que le corresponde la categoría. <ul align="left"><li><u>De negocio:</u> Cambios significativos en los requisitos del proyecto debido al cambio o transición de prioridades del negocio. (<i><b>Product Owner</b></i>)</li><li><u>De proceso:</u> La implicación de los riesgos al aplicar una técnica fuera del área donde puede ser aplicada o aplicar una técnica fuera de la zona de confort de un integrante del equipo (<i><b>Architecture Owner, Team Leader</b></i>)</li> <li><u>Técnico:</u> Aquél que involucre a la estructura, funcionamiento e interacción entre las partes del software. (<i><b>Architecture Owner</b></i>)</li><li><u>Operacional:</u>  Los problemas que conciernen el soporte y desarrollo de la solución para la organización (<i><b>Team Leader, Product Owner</b></i>)</li><li><u>Organizacional:</u> Aquello que impide la transformación ágil del equipo (<i><b>Team Leader</b></i>)</li></ul> | RSKM |
 | 2. | Se identificará a qué tipo de fuente pertenece el riesgo (<i><b>Interna / Externa</b></i>) <ul align="left"><li><u>Interna:</u> Cuando se ven involucrados sólo los miembros del departamento.</li><li><u>Externa:</u> Cuando se ven involucradas personas ajenas al departamento. </li></ul>   | RSKM |
 | 3. | Asignar un ID de reconocimiento al riesgo.   | RSKM |
 | 4. | Describir de forma clara el riesgo.   | RSKM |
@@ -34,7 +34,12 @@ Análisis y documento actualizado de gestión de riesgos en las siguientes tabla
  * [Nefrovida](https://docs.google.com/spreadsheets/d/1q_hCYySZpdSj_rmADB4qUV5QeTNFZ-oFpvRXJpR9Fa8/edit?usp=sharing).
  * [Prolimp](https://docs.google.com/spreadsheets/d/1GkCGJsPN9X8rVovEyUPKDNsS90-I_G-qrwtQcVCVH6o/edit?usp=sharing).
 ***
+## Auditoría
+* Líderes de equipo.
+***
 ## Dueño del proceso
 * Angel Peña
 * Enrique Posada
 
+### Estado
+Dinámico
