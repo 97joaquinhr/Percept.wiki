@@ -28,7 +28,7 @@ Seguimiento de incidencias
 
 ***
 ## Auditoría
-PPQA
+Hugo Pérez - SEPG PPQA
 ***
 
 ## Dueño del proceso
