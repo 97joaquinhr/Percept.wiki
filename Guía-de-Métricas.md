@@ -41,4 +41,4 @@ Se planteará un objetivo del tipo SMART, mismo que se irá ajustando cada plane
 * José Pablo Prado Ayala
 
 ### Estado:
-Dinámico
+Controlado
