@@ -32,14 +32,17 @@ El requisito
 
 ***
 ## Salida
-Documento de aprobación de visión común firmado por los responsables.
+* Documento de aprobación de visión común firmado por los responsables.
 ***
 
 ## Auditoría
-SEPG de Gestión de Requisitos
-**
+* SEPG de Gestión de Requisitos
+***
 
 ## Dueño del proceso
-Francisco Palacios.
-Alberto Martin.
+* Francisco Palacios.
+* Alberto Martin.
+
+### Estado:
+Dinámico
  
