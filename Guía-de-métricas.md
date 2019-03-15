@@ -39,6 +39,3 @@ Se planteará un objetivo del tipo SMART, mismo que se irá ajustando cada plane
 ***
 ### Responsable:
 * José Pablo Prado Ayala
-
-### Estado:
-Controlado
