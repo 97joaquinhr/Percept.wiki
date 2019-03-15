@@ -5,7 +5,7 @@ Asegurar que hay al planear un proyecto se tomen en cuenta todas las actividades
 * Requisitos obtenidos
 * Tiempo acordado con el cliente para entregar el proyecto
 * WBS definido y actualizado
-* Arquitectura inical del proyecto definida
+* Arquitectura inicial del proyecto definida
 ***
 ## Procedimiento
 
