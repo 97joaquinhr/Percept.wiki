@@ -29,7 +29,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Procesos
-## Competencias
+1. [Juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
 ## Drive
 1. [Verificación de elementos de trabajo Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Drive)
 2. [Control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive)
