@@ -33,7 +33,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum in ornare an
 ### Responsable: 
 * Nombre de responsable de la página 
 ### Estado: 
-Dinámico/Controlado (Nota: Cuando se vuelve **línea base** se remueve este apartado.
+Dinámico/Controlado (Nota: Cuando se vuelve **línea base** se remueve este apartado.)
 ***
 ***
 ### Responsable:
