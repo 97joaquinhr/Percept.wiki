@@ -70,4 +70,4 @@ Se debe de realizar un plan para prevención de las no conformidades y defectos 
 ### Responsable: 
 Bernardo Laing
 ### Estado: 
-Dinámico
+Controlado
