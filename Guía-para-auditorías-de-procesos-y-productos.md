@@ -21,7 +21,12 @@ Se debe de verificar que existan todos los documentos que debieron de haber sido
 ### Checklists
 * Checklist de seguimiento de procesos
 
-La checklist del seguimiento de procesos debe de estar en formato de tabla, que contenga al menos 4 columnas: Paso del proceso, ¿Se cumplió?, Comentarios, Justificación.
+La checklist del seguimiento de procesos debe de estar en formato de tabla, que contenga al menos 4 columnas: 
+* Paso del proceso
+* ¿Se cumplió?
+* Comentarios
+* Justificación
+
 En "paso del proceso", se escribe el número y nombre del paso. 
 En "¿Se cumplió?", se registra si el paso se realizó o no.
 En "Comentarios", se escribe cualquier observación que exista sobre la realización del paso.
@@ -33,19 +38,18 @@ Se puede consultar el formato para la checklist en la siguiente liga: [Checklist
 
 * Checklist para productos
 
-La checklist debe de estar en formato de tabla, y contener al menos las siguientes 3 columnas: Producto realizado, ¿Se realizó?, Comentarios.
+La checklist debe de estar en formato de tabla, y contener al menos las siguientes 3 columnas: 
+* Producto realizado
+* ¿Se realizó?
+* Comentarios
+
 En "Producto realizado", se escribe el nombre del documento que debió de ser generado.
 En "¿Se realizó?", se regista si el producto fue realizado o no.
 En "Comentarios", el auditor escribe sus observaciones sobre lo que se realizó.
 
 Por ejemplo, para el producto de una historia de usuario terminada, los productos mínimos que debe de tener son:
-Análisis del requisito
-Diseño
-Implementación
-Pruebas
-Verificación
-Validación
-Despliegue
+
+Análisis del requisito, Diseño, Implementación, Pruebas, Verificación, Validación, Despliegue
 
 Se puede consultar el formato para la checklist en la siguiente liga: [Checklist para productos](https://docs.google.com/document/d/1vrgrqUiK6uemhU957LICfIQvlARt2QSVe4C6VOdPiKw/edit)
 
