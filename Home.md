@@ -36,7 +36,6 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 1. [Discusión de conflicto de ética en el foro](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-discusi%C3%B3n-de-conflicto-de-%C3%A9tica-en-el-foro)
 1. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos)
 1. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
-1. [Proceso de revisión de métricas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-revisi%C3%B3n-de-m%C3%A9tricas)
 1. [Selección de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-selecci%C3%B3n-de-proyectos)
 
 ## Drive
