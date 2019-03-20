@@ -36,7 +36,7 @@ Que los miembros del departamento sepan como recuperar versiones de páginas de 
 |5| Presionar el botón de revisiones. ![Revisiones Imagen](https://drive.google.com/uc?id=1ad95AWhQtp9DlbezL4XAx7VTuez1eWd3)|CM|
 |6|Seleccionar la versión actual y la versión a la que se quiere regresar. ![Imagen de selección](https://drive.google.com/uc?id=1QIiDDkyP1ZZ7dJOEq_GPFMU_iSmwwb3L)|CM|
 |7|Presionar el botón "Compare revisions". ![Imagen de comparar](https://drive.google.com/uc?id=1yul3vV_-l_utzByAfeuL5Q71V1X3p4Xd)|CM|
-|8|Presionar el botón "Revert Changes". ![Imagen de revertir](https://drive.google.com/open?id=15lMRon-hwbFXCPGEG5pJ9CAGkLRAQDYQ)|CM|
+|8|Presionar el botón "Revert Changes". ![Imagen de revertir](https://drive.google.com/uc?id=15lMRon-hwbFXCPGEG5pJ9CAGkLRAQDYQ)|CM|
 
 ***
 
