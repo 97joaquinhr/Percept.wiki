@@ -21,5 +21,3 @@ Todos los documentos producidos por Percept tengan el mismo estilo y mantengan l
 
 ### Responsable:
 * Francisco Palacios
-### Tipo de página:
-Dinámico
