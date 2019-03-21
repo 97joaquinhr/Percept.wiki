@@ -30,7 +30,9 @@ Los siguientes pasos son sugeridos para las inspecciones de código en todos los
 * Log de defectos actualizado.
 * Funcionalidad libre de defectos, o work item list actualizado y re-priorizado.
 ***
-
+## Posible Auditoría
+* Auditor de PPQA
+***
 ## Responsable
 * Bernardo Laing
 ### Estado: 
