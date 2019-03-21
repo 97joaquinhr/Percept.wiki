@@ -1,12 +1,16 @@
 ## Objetivo
-Asegurar que al terminar cada iteración se reevalúe en los tiempos definidos por tamaño de requisito con respecto a las mediciones realizadas de los requisitos de la iteración.
+Asegurar que las estimaciones de tiempo para los diferentes paquetes de trabajo en cada equipo sean más acertadas.
+
 ***
-## Pre-requisitos
-Datos de costos previos de requisitos.
+## Posibles Pre-requisitos
+* Datos de costos previos de requisitos.
+* WBS previamente definido.
 ***
 
-## Entrada del proceso
-Un WBS previamente definido.
+## Posible entrada del proceso
+* Bitácora de tiempo actualizada.
+* Fecha pre-establecida de actualización
+* Fin de iteración
 ***
 
 ## Procedimiento
@@ -20,19 +24,22 @@ Un WBS previamente definido.
 
 ***
 
-## Salida
-WBS actualizado.
+## Posible Salida
+* WBS actualizado.
+* Estimación actualizada.
 
 ***
 
-## Auditoría
-Huitz Bolaños
+## Posible Auditoría
+* Huitz Bolaños
+* Auditor de PMC
+* Auditor de PP
 
 ***
 
-## Dueño de Proceso
-Oscar Lerma
-Alejandro Ochoa
+## Responsable
+* Oscar Lerma
+* Alejandro Ochoa
 
 ***
 
