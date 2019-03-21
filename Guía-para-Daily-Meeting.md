@@ -3,12 +3,14 @@ Que el departamento pueda tener una guía para el proceso de daily meeting que p
 ***
 ## Contenido
 
-1. El equipo se reúne alrededor del taskboard con los integrantes de pie.
+1. El equipo se reúne alrededor del task board con los integrantes de pie.
 2. Cada equipo o individuo del equipo responde a las siguientes preguntas:
-<ul align="left"> <li>¿Qué hicimos ayer? </li>
-<li>¿Qué vamos a hacer hoy?
-<li>¿Tenemos algún impedimento? </li></ul>
-3. Al finalizar la junta, el equipo debe actualizar el burn-up o burn-down chart.  
+<ul align="left"> 
+  <li>¿Qué hicimos ayer? </li>
+  <li>¿Qué vamos a hacer hoy? </li>
+  <li>¿Tenemos algún impedimento? </li>
+</ul>
+3. Al finalizar la junta, el equipo debe actualizar el burn-up o burn-down chart.<br>
 4. Se actualiza el número de ítems terminados durante el día anterior y planeados para el día.
 
 ***
