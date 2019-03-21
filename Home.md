@@ -13,47 +13,47 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 * El departamento trabaja en el salón 2001, edificio 2 del [Tec de Monterrey Campus Querétaro](https://goo.gl/maps/PPHm6h5adyn)
 * Se requiere de al menos una computadora por grupo de trabajo. Por ejemplo, si se trabaja en Pair Programming, se necesita una computadora por pareja
 * Los integrantes de los equipos son responsables de encontrar un medio de traslado para reuniones con el cliente
-* [Configuration Control Board (CCB)](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))
+* [Configuration Control Board (CCB)](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)/849cd5c5b789d6a74d6346264616ff37680b09ee)
 ***
 
 # Información General
-1. [Misión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#misi%C3%B3n)
-2. [Visión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI#visi%C3%B3n)
+1. [Misión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI/fb5b3b184441b40eeb2959afd492c1fee5670577)
+2. [Visión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI/fb5b3b184441b40eeb2959afd492c1fee5670577)
 ***
 
 # Roles
 ***
 
 # Políticas
-1. [Identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n)
+1. [Identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n/8e461c1e99ea9ab02676a195ac6434a1a31e488d)
 ***
 
 # Procesos
-1. [Juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas)
+1. [Juntas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas/1f7a91d955db647c9f6415b0399e45a60bb642d4)
 2. [Creación y validación de interfaces](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-y-validaci%C3%B3n-de-interfaces)
-3. [Cambio de rol](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-cambio-de-rol)
-4. [Resolución de conflictos mayores](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-resoluci%C3%B3n-de-conflictos-mayores)
-1. [Discusión de conflicto de ética en el foro](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-discusi%C3%B3n-de-conflicto-de-%C3%A9tica-en-el-foro)
-1. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos)
-1. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones)
-1. [Selección de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-selecci%C3%B3n-de-proyectos)
+3. [Cambio de rol](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-cambio-de-rol/4a541dd5447628718aab735e002af285be1e4eca)
+4. [Resolución de conflictos mayores](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-resoluci%C3%B3n-de-conflictos-mayores/ee7f9095e23c7f1c350861dc06549ebedb11fea0)
+1. [Discusión de conflicto de ética en el foro](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-discusi%C3%B3n-de-conflicto-de-%C3%A9tica-en-el-foro/4233a05cfd97eb853f88fb53cf96b6c8a7f4283b)
+1. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos/0a669c2128b59a5eb4443f169bc9f462e77ce2b7)
+1. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones/686eba1097979b78b45e2553dfbfcfa9b74a80d1)
+1. [Selección de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-selecci%C3%B3n-de-proyectos/0b6dbcd8e2594e038d2e7501ff870b8c3b644e6b)
 
 ## Drive
-1. [Verificación de elementos de trabajo Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Drive)
-2. [Control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive)
+1. [Verificación de elementos de trabajo Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Drive/0b2539692614030628cf1fd25b8189b8121728a9)
+2. [Control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive/3b341c95442eb4bc19195957fb24eb5e59c3a86a)
 ## Wiki
-1. [Verificación de elementos de trabajo Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Wiki)
-2. [Control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki)
+1. [Verificación de elementos de trabajo Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Wiki/a52d106e153108faae48065249920fc556514549)
+2. [Control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki/b7459da1961a363869d11bfa979d50b3d2cdd2a8)
 
 ***
 
 # Guías
-1. [Branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-branding)
-1. [Métricas](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-m%C3%A9tricas)
+1. [Branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-branding/da4f92049a259f74d7bfd005b047b6fab7cfbdef)
+1. [Métricas](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-m%C3%A9tricas/144e4b9a9254cdf9a2bc3d9adc7bb22394bb1623)
 ***
 
 # Formatos
-1. [De procesos](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso)
+1. [De procesos](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso/843d7dfdd32d0f76ff400d496ccd0451333ac575)
 ***
 
 # Estándares
