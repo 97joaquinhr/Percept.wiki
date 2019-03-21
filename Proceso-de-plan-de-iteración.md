@@ -19,7 +19,7 @@ Obtener un plan viable con tiempos y recursos asignados para completar los ítem
 | 3    | Verficar que cumple los [criterios de aceptación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos#criterios-para-aceptaci%C3%B3n-de-requisitos)| PP               |
 | 4    | Acordar los paquetes de trabajo del WBS, siguiendo el [formato](https://docs.google.com/spreadsheets/d/11IVe7hFYduUrwH0UOJIjljMy9XVV2j9WBkfCsvkjnjA/edit#gid=0) | PP         |
 | 5    | Verificar y clarificar requisitos que necesiten análisis en conjunto. | PP               |
-| 6    | Hacer los paquetes de trabajo de análisis  y diseño que el equipo considere necesarios para asegurar su entendimiento. | PP               |
+| 6    | Hacer los paquetes de trabajo de análisis  y diseño que el equipo considere necesarios para asegurar su entendimiento. Incluyendo los casos de aceptación para ese requisito| PP               |
 | 7    | Actualizar la estimación de tiempo del ítem de trabajo, basado en los paquetes de trabajo acordados del WBS.| PP               |
 | 8    | Repetir desde el paso 2, para todos los ítems de trabajo. | PP               |
 | 9    | Actualizar la duración de la iteración, con los nuevos tiempos de los ítems de trabajo, obtenidos en el paso 7. | PP               |
