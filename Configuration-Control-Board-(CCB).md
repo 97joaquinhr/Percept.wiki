@@ -4,13 +4,10 @@ Dar a conocer al departamento quienes son los miembros del Configuration Control
 #Configuration Manager
 * Jorge Niño (Alias "Niño")
 ## Configuration Control Board
-### Nefrovida
 * Fátima Sanchez<br>
 * Martin Helmut (Alias "El Zombie Ruso")
-### Prolimp
 * Enrique Posada<br>
 * Oscar Lerma
-### Program Manager
 * Joaquín Herrera (Alias "El Chapo")
 ***
 ### Responsable
