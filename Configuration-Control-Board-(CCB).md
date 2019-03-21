@@ -1,7 +1,7 @@
 ## Objetivo
 Dar a conocer al departamento quienes son los miembros del Configuration Control Board (CCB).
 ***
-# Configuration Manager
+## Configuration Manager
 * Jorge Niño (Alias "Niño")
 ## Configuration Control Board
 * Fátima Sanchez<br>
