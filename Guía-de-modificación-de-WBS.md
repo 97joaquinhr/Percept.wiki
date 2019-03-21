@@ -13,7 +13,7 @@ Asegurar que las estimaciones de tiempo para los diferentes paquetes de trabajo 
 * Fin de iteración
 ***
 
-## Procedimiento
+## Posible Procedimiento
 
 | Paso |   Descripción   |Áreas involucradas |
 |------|:---------------:|-------------------|
