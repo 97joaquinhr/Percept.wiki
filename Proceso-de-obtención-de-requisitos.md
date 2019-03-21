@@ -22,7 +22,7 @@ Establecer y definir de manera completa los requisitos necesarios en la creacion
 |9 |Empaquetar los requisitos conforme al criterio del negocio |REQM | 
 *** 
 ## Salida
-* Paquetes de requisitos respecto al proyecto documentados en la herramienta a elegir por el equipo de desarrollo (Jira, Coda, Docs de Drive)
+* Paquetes de requisitos respecto al proyecto documentados en la herramienta a elegir por el equipo de desarrollo (Jira, Coda, Docs de Drive). Listos para ser validados y aprobados por el [Proceso de validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos#criterios-para-aceptaci%C3%B3n-de-requisitos)
 ***
 
 ## Auditoría
