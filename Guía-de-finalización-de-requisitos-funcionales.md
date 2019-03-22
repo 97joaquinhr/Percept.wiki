@@ -1,5 +1,5 @@
 ## Objetivo
-Sugerirle estándares de criterios a cumplir para finalizar un requisito funcional a los equipos de desarrollo de Percept. 
+Sugerirle una lista de criterios a cumplir para finalizar un requisito funcional a los equipos de desarrollo de Percept. 
 ***
 
 ## Posible entrada
