@@ -1,15 +1,15 @@
 ## Objetivo
-Mantener coherencia dentro de Percept para tener estándares de criterios a cumplir para finalizar un requisito funcional
+Sugerirle estándares de criterios a cumplir para finalizar un requisito funcional a los equipos de desarrollo de Percept. 
 ***
 
-## Entrada del proceso
+## Posible entrada
 Lista de requisitos funcionales del proyecto, salida del proceso de [obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
 ***
 
-## Procedimiento
+## Pasos sugeridos
 Para llevar un control de los requisitos, se usará una [matriz de trazabilidad](https://docs.google.com/spreadsheets/d/1dKuxM78SzcGrhiFkosBmmGG6QmeUkigFOjWNYhv4WuM/edit?usp=sharing) que ayudará al registro de los mismos y sus casos de prueba
 
-Cada requisito funcional de cualquier proyecto llevado a cabo por Percept deberá cumplir con los siguientes criterios en el orden enlistado para poder ser marcado como finalizado y aprobado. Un criterio no podrá ser cumplido si los anteriores no lo han sido:
+Se sugiere enlistar los criterios en el orden que se quiera que se cumplan y así poder establecer que un criterio no podrá ser cumplido si el anterior no lo ha sido:
 
 | Criterio |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
