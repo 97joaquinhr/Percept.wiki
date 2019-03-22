@@ -22,15 +22,11 @@ Se sugiere enlistar los criterios en el orden que se quiera que se cumplan y as�
 
 ***
 
-## Salida
+## Posible salida
 * Requisito(s) funcionales completos y aprobados por todos los interesados
 
 ***
-## Auditoría
-* SEPG de Gestión de Requisitos
-
-***
-## Dueño del proceso
+## Responsable
 * Francisco Palacios 
 
 ### Estado:
