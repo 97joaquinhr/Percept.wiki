@@ -17,6 +17,7 @@ Existen lineamientos establecidos por Percept que deben de ser tomados en cuenta
 * La gestión de requisitos de un proyecto debe estar definida, incluyendo un control de cambios de los mismos en donde se pueda mantener la trazabilidad. 
 * Realizar inspecciones de código durante el desarrollo de los proyectos, para asegurar que el código implementado cumpla con los estándares establecidos por el equipo, y encontrar defectos para que puedan ser corregidos.
 * Actualizar las estimaciones de tiempo en los productos de trabajo en un WBS (Work Breakdown Structure), para poder realizar planeaciones basadas en datos más confiables.
+* Definir los criterios para finalizar un requisito funcional, para tener claro lo que se tiene que cumplir antes de dar por terminado un requisito.
 
 A continuación se enlistan guías sugeridas por el departamento de Percept que apoyan al cumplimiento de los lineamientos anteriores. Incluyen pasos ya completos y aprobados que pueden ser procesos, sin embargo pueden también agregar o quitar pasos para apegarse a la forma de trabajo de los equipos
 
@@ -25,6 +26,7 @@ A continuación se enlistan guías sugeridas por el departamento de Percept que 
 3. [Guía para gestión de cambios a requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-gesti%C3%B3n-de-cambios-a-requisitos)
 4. [Guía para inspección de código](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-inspecci%C3%B3n-de-c%C3%B3digo)
 5. [Guía para modificación de WBS](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-modificaci%C3%B3n-de-WBS)
+6. [Guía para finalización de requisitos funcionales](https://github.com/97joaquinhr/Percept/wiki/Guía-de-finalización-de-requisitos-funcionales)
 
 ***
 ### Responsable:
