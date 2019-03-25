@@ -1,15 +1,13 @@
 ## Objetivo
 Clasificación de riesgos en el proyecto, así como identificar, clasificar, mitigar y de ser necesario tener un plan para contener los posibles riesgos en cada proyecto y del departamento.
-***
+
 ## Pre-requisitos
 
 * Identificar la fase de vida en la que se encuentra el proyecto.
  
-***
 ## Entrada de proceso
 
 * Haber identificado riesgos
-***
 
 ## Procedimiento
 
@@ -28,15 +26,18 @@ Clasificación de riesgos en el proyecto, así como identificar, clasificar, mit
 | 10.|  Realizar `sticky notes` de los riesgos que requieran de un Plan de mitigación y de contingencia, y de aquellos que se consideren necesarios tener en mente hasta su fecha de reconsideración    | RSKM, PP |
 | 11. | Proponer fecha de reconsideración y registrar un recordatorio en Google calendar. (Esto debería llevarse a cabo a media iteración )  | RSKM, PP |
 
-***
+* <i>NOTA: Un `sticky note` es una pequeña hoja de papel autoadhesivo en la cual se escribirá el nombre del riesgo y su fecha de reconsideración, así como su nivel de urgencia actual, dicha nota se recomienda colocarla en un lugar visible para todo el equipo, como el tablero de trabajo </i>
+
+
 ## Salida
-Análisis y documento actualizado de gestión de riesgos en las siguientes tablas: 
- * [Nefrovida](https://docs.google.com/spreadsheets/d/1q_hCYySZpdSj_rmADB4qUV5QeTNFZ-oFpvRXJpR9Fa8/edit?usp=sharing).
- * [Prolimp](https://docs.google.com/spreadsheets/d/1GkCGJsPN9X8rVovEyUPKDNsS90-I_G-qrwtQcVCVH6o/edit?usp=sharing).
-***
+* Planes de Mitigacion y/o Planes de Contingencia (de ser necesarios) para cada uno de los proyectos
+* Análisis y documento actualizado de gestión de riesgos en las siguientes tablas:
+  * [Nefrovida](https://docs.google.com/spreadsheets/d/1q_hCYySZpdSj_rmADB4qUV5QeTNFZ-oFpvRXJpR9Fa8/edit?usp=sharing).
+  * [Prolimp](https://docs.google.com/spreadsheets/d/1GkCGJsPN9X8rVovEyUPKDNsS90-I_G-qrwtQcVCVH6o/edit?usp=sharing).
+
 ## Auditoría
 * Líderes de equipo.
-***
+
 ## Dueño del proceso
 * Angel Peña
 * Enrique Posada
