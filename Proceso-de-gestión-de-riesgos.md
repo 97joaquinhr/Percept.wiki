@@ -19,7 +19,7 @@ Clasificación de riesgos en el proyecto, así como identificar, clasificar, mit
 | 3. | Asignar un ID de reconocimiento al riesgo.   | RSKM |
 | 4. | Describir de forma clara el riesgo.   | RSKM |
 | 5. | Describir claramente las posibles consecuencias.   | RSKM |
-| 6. | Estimar la probabilidad de que el riego suceda, dicha escala se encontrara en el rango de 1 a 5, siendo 1 poco probable y 5 muy probable.     | RSKM |
+| 6. | Estimar la probabilidad de que el riego suceda, dicha escala se encontrara en el rango de 1 a 5, siendo 1 poco probable y 5 muy probable. Tomando como referencia los sigunetes valores  <ul><li>0% a 20% de Probabilida = 1</li><li>21% a 40% de Probabilida = 2</li><li>41% a 60% de Probabilida = 3</li><li>61% a 80% de Probabilida = 4</li><li>81% a 100% de Probabilida = 5</li></ul>   | RSKM |
 | 7. | Estimar el nivel de impacto que puede traer el riesgo al proyecto, este es acordado por el responsable de la categoría del riesgo.   | RSKM |
 | 8. | Calcular la magnitud del riesgo basándose en la siguiente tabla: ![Tabla de Urgencia](https://drive.google.com/uc?export=view&id=1Gk-4uMueW6MgEcZtG0V0Yj3xOcdxnnR6) | RSKM |
 | 9. | A partir de la magnitud generar un plan, tomando como referencia la información en la siguiente tabla: <br>   ![Tabla de Planes](https://drive.google.com/uc?export=view&id=1q7a9b1R1gQ-Y6pKXz2j7khuocxSgGst6) <br>  <ul align="left"><li><u>Plan de mitigación:</u> Acciones a seguir para reducir la probabilidad del riesgo.</li> <li><u>Plan de contingencia:</u> Acciones a seguir en dado caso que el riesgo esté sucediendo. </li> <li><u>Aceptar el riesgo:</u> El riesgo es mínimo y no se requiere mitigar o contener.</li></ul>  | RSKM |
