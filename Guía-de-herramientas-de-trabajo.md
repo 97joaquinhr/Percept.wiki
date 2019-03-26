@@ -24,5 +24,3 @@ Que los miembros del departamento puedan identificar las situaciones en las cual
 
 ### Responsable: 
 * Fátima Sánchez 
-### Estado: 
-Controlado
