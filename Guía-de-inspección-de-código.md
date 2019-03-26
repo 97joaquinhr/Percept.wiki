@@ -8,7 +8,7 @@ Asegurar que el código implementado por los miembros de Percept cumple con los 
 ## Posibles entradas
 * Pull-Request de la funcionalidad desarrollada.
 * Solicitud de revisión por parte de un miembro del equipo.
-***
+
 ## Procedimiento
 
 Los siguientes pasos son sugeridos para las inspecciones de código en todos los equipos.
@@ -33,7 +33,5 @@ Los siguientes pasos son sugeridos para las inspecciones de código en todos los
 ## Posible Auditoría
 * Auditor de PPQA
 ***
-## Responsable
+### Responsable:
 * Bernardo Laing
-### Estado: 
-Controlado
