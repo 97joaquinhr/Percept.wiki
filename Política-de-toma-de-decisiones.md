@@ -17,8 +17,6 @@ Los individuos que conforman el departamento deberán velar por el mismo,  sin o
 ***
 ### Responsable:
 * Manuel García
-### Estado:
-Controlado
 
 
 
