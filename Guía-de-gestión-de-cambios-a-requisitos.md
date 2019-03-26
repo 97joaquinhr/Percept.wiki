@@ -8,7 +8,7 @@ Establecer pasos sugeridos para una correcta gestión de cambios a requisitos, i
     * **Solicitud de cambio al requisito** _id_requisito_
     * **Requisito** _Nombre del requisito_ 
     * **Razón:** _Breve descripción de la necesidad del cambio_ 
-***
+
 ## Procedimiento
 
 | Pasos Sugeridos |   Descripción   | Áreas involucradas |
