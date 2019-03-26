@@ -21,14 +21,10 @@ Evaluar las habilidades de los miembros de los equipos regularmente para tener m
 * La auto-evaluación deberá llevarse a cabo en periodos no mayores a una semana.
 
 ***
-### Responsables
-Maritza Rosales 
-
-Lino Contreras
-
-Alejandro Ochoa
+### Responsables:
+* Maritza Rosales 
+* Lino Contreras
+* Alejandro Ochoa
 ### Estado:
 Dinámico
-***
-
 
