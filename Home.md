@@ -37,7 +37,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 6. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos/0a669c2128b59a5eb4443f169bc9f462e77ce2b7)
 7. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones/686eba1097979b78b45e2553dfbfcfa9b74a80d1)
 8. [Selección de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-selecci%C3%B3n-de-proyectos/0b6dbcd8e2594e038d2e7501ff870b8c3b644e6b)
-9. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtención-de-requisitos/5f4e99ad6bb13fa95abe32a349d68265298e50ef)
+9. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/d178408fe7218f397bff6e9f77a06420a6fb393d)
 
 ## Drive
 1. [Verificación de elementos de trabajo Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Drive/0b2539692614030628cf1fd25b8189b8121728a9)
