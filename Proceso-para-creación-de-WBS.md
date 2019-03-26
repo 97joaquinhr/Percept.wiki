@@ -1,0 +1,46 @@
+## Objetivo
+Tener un WBS que sirva como base para estimar la duración de cada item del trabajo y/o del proyecto
+***
+## Pre-requisitos
+* Haber seleccionado y analizado un proyecto
+* Métricas de complejidad establecidas para los elementos de trabajo. Ejemplo: *Agile Points, Function Points*
+
+## Entrada del proceso *(Obligatoria)*
+* Conocimiento de las necesidades y riesgos del proyecto
+
+***
+## Procedimiento
+
+
+|Paso|Descripción|Áreas involucradas|
+|---|--|--|
+|1| [NIvel 1] Identificar las áreas del proyecto críticas . Ejemplo: *Requisitos, Gestión de proyectos*|PP|    
+|2| [Nivel 2] Desglosar el área en componentes o entregables| PP |
+|3| [Nivel 3] Fragmentar e identificar los paquetes necesarios para completar un componente o entregable |PP|
+|3.1| Repetir PASO 3 para cada componente |PP|
+|4| Construir un diagrama considerando los tres niveles anteriores en una estructura jerárquica|PP|
+|5| Crear un documento en la herramienta detrabajo del equipo (*por jemplo Drive*) para mantener un control de las estimaciones.|PP|
+|6| En el documento, crear una matriz para cada área (Nivel 1) del WBS con: métricas de complejidad vs paquetes de trabajo por componente o entregable. **Nota:** Los paquetes de trabajo pueden ser de complejidad única, por ejemplo: *juntas diarias*.|PP|
+|7| En equipo, acordar los tiempos mínimos y máximos para completar un paquete de trabajo con x complejidad|PP|
+|8| Iterar hasta la complejidad n |PP|
+|9| Repetir desde PASO 7 para cada paquete de trabajo |PP|
+|10| Estimar el tiempo total mínimo y máximo por complejidad|PP|
+
+
+***
+## Salida
+* Diagrama WBS
+* Documento con estimaciones de paquetes de trabajo
+
+***
+## Auditoría
+* **Equipos**: PP
+* **General**: SEPG de PP
+***
+
+## Dueño del proceso
+* Martín Helmut
+* Andrés Raygadas
+* Óscar Lerma
+### Estado:
+Dinámico
