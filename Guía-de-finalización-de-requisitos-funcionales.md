@@ -4,7 +4,6 @@ Sugerirle una lista de criterios a cumplir para finalizar un requisito funcional
 
 ## Posible entrada
 Lista de requisitos funcionales del proyecto, salida del proceso de [obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos)
-***
 
 ## Pasos sugeridos
 Para llevar un control de los requisitos, se usará una [matriz de trazabilidad](https://docs.google.com/spreadsheets/d/1dKuxM78SzcGrhiFkosBmmGG6QmeUkigFOjWNYhv4WuM/edit?usp=sharing) que ayudará al registro de los mismos y sus casos de prueba
@@ -20,16 +19,14 @@ Se sugiere enlistar los criterios en el orden que se quiera que se cumplan y as�
 |5 |El requisito está aprobado (firmado en el [formato de aceptación de requisitos](https://docs.google.com/document/d/1LgpV8DwzHKaXbjy7Tw_lXDinHyYNirIRXixHrsaB898/edit) si es necesario de acuerdo a la visión establecida al inicio del proyecto) por el interesado (stakeholder) correspondiente | |
 |6 |El requisito está desplegado en producción sin errores | | 
 
-***
-
 ## Posible salida
 * Requisito(s) funcionales completos y aprobados por todos los interesados
 
 ***
-## Responsable
+### Responsable:
 * Francisco Palacios 
 
 ### Estado:
-Dinámico.
+Controlado.
 
 
