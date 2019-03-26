@@ -25,8 +25,3 @@ Se sugiere enlistar los criterios en el orden que se quiera que se cumplan y as√
 ***
 ### Responsable:
 * Francisco Palacios 
-
-### Estado:
-Controlado.
-
-
