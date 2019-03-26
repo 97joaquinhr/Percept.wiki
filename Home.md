@@ -56,6 +56,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 4. [Inspección de Código](https://github.com/97joaquinhr/Percept/wiki/Guía-de-inspección-de-código/282632610150ee82e2400da490a2080a1c498090)
 5. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/1c4f9c68eaec22f17f628566e4156b987ac6702d)
 6. [Pláticas 1 a 1](https://github.com/97joaquinhr/Percept/wiki/Guía-de-pláticas-1-a-1/593347b38ee9ac1f18101bfa7716cc26520ebc78)
+7. [Herramientas de trabajo](https://github.com/97joaquinhr/Percept/wiki/Guía-de-herramientas-de-trabajo/7706edb0d8db0b56bb1866c9d332e8a7995b48fe)
 ***
 
 # Formatos
