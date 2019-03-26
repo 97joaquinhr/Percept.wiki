@@ -21,5 +21,3 @@ La estructura de la entrevista será la siguiente:
 
 ### Responsable: 
 * Joaquín Herrera Ramos
-### Estado: 
-Controlado
