@@ -1,8 +1,8 @@
 ## Objetivo
-Establecer y definir de manera completa los requisitos necesarios en la creacion de un producto satisfactorio para el cliente
+Establecer y definir de manera completa los requisitos necesarios en la creación de un producto satisfactorio para el cliente
 ***
 ## Pre-requisitos
- * Junta programada de acuerdo al [Proceso de Junta.](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas) con el cliente o interesado en el proyecto.
+ * Junta programada de acuerdo al [Proceso de Junta](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-juntas) con el cliente o interesado en el proyecto.
 
 ## Entrada del Proceso
  * Carta de aceptación del proyecto por parte de Percept
@@ -33,5 +33,3 @@ Establecer y definir de manera completa los requisitos necesarios en la creacion
 * Alberto Martin.
 * Francisco Palacios.
 
-### Estado:
-Dinámico
