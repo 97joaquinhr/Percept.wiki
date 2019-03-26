@@ -33,6 +33,3 @@ Establecer pasos sugeridos para una correcta gestión de cambios a requisitos, i
 ### Responsable:
 * Fátima Sánchez Suárez
 * Alberto Martín Vélez
-
-### Estado:
-Controlado
