@@ -1,5 +1,5 @@
 ## Objetivo
-Este formato se usa cuando se verifica en slack algún documento de Drive que sea un elemento de configuración. (Favor de ver [Políticas de identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n)).
+Este formato se usa cuando se verifica en slack algún documento de Drive que sea un elemento de configuración. (Ira aquí: [Políticas de identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n)).
 Este formato es parte del proceso de verificación de elementos de trabajo.
 ***
 ## Contenido
