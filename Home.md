@@ -53,6 +53,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [Métricas](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-m%C3%A9tricas/144e4b9a9254cdf9a2bc3d9adc7bb22394bb1623)
 3. [Gestión de cambios](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-gesti%C3%B3n-de-cambios-a-requisitos/25c8957a87d2cfff4befd710615de5b8e89a009e)
 4. [Inspección de Código](https://github.com/97joaquinhr/Percept/wiki/Guía-de-inspección-de-código/282632610150ee82e2400da490a2080a1c498090)
+5. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/1c4f9c68eaec22f17f628566e4156b987ac6702d)
 ***
 
 # Formatos
