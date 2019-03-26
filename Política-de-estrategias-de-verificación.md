@@ -3,9 +3,9 @@ Que el departamento sea capaz de generar las estrategias pertinentes para evalua
 ***
 
 ## Contenido
-Cada producto de trabajo del cual se desee verificar, deberá tener una estrategia que se adecue a lo definición del producto. 
+Cada producto de trabajo del cual se desee verificar, deberá ser asociado a un tipo de estrategia que se adecue a lo definición del producto o tipo del producto. Si el producto no satisface ninguna de las estrategias existentes deberá de establecerse una nueva clasificación que busque englobar items similares. 
 
-La Definición de una estrategia conlleva la base o referencia frente a la cual se comparará el producto, por ejemplo se podrían checar los siguientes puntos:
+La definición de una estrategia conlleva la base o referencia frente a la cual se comparará el producto, por ejemplo se podrían checar los siguientes puntos:
 
 * Cumple con estándares del departamento y/o equipo.
 * Cumple las políticas de la organización.
