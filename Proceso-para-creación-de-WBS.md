@@ -43,4 +43,4 @@ Tener un WBS que sirva como base para estimar la duración de cada elemento del 
 * Andrés Raygadas
 * Óscar Lerma
 ### Estado:
-Dinámico
+Controlado
