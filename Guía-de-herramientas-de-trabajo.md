@@ -9,7 +9,7 @@ Que los miembros del departamento puedan identificar las situaciones en las cual
 * **WhatsApp:** utilizado para la comunicación informal entre todos los miembros del equipo del departamento
 
 ### Organización
-* **Paymoapp:** utilizado para todas las actividades del departamento que necesitan serprogramadas y gestionadas para su buena realización. 
+* **Paymoapp:** utilizado para todas las actividades del departamento que necesitan ser programadas y gestionadas para su buena realización. 
 * **Google Calendar:** Todo evento relacionado con el desarrollo de los proyectos deberá ser agendado en el calendario del departamento
 
 ### Trabajo
@@ -23,6 +23,6 @@ Que los miembros del departamento puedan identificar las situaciones en las cual
 ***
 
 ### Responsable: 
-Fátima Sánchez 
+* Fátima Sánchez 
 ### Estado: 
-Dinámico
+Controlado
