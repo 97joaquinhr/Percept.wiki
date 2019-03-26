@@ -24,7 +24,7 @@ Establecer pasos sugeridos para una correcta gestión de cambios a requisitos, i
 
 ## Salida
 * Cambio en algún requisito de ser aceptado después de su evaluación.
-**
+
 ## Posible auditoría
 * REQM - Requirements Management (Gestión de requisitos)
 * Fátima Sánchez
