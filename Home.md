@@ -33,10 +33,11 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [Creación y validación de interfaces](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-y-validaci%C3%B3n-de-interfaces)
 3. [Cambio de rol](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-cambio-de-rol/4a541dd5447628718aab735e002af285be1e4eca)
 4. [Resolución de conflictos mayores](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-resoluci%C3%B3n-de-conflictos-mayores/ee7f9095e23c7f1c350861dc06549ebedb11fea0)
-1. [Discusión de conflicto de ética en el foro](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-discusi%C3%B3n-de-conflicto-de-%C3%A9tica-en-el-foro/4233a05cfd97eb853f88fb53cf96b6c8a7f4283b)
-1. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos/0a669c2128b59a5eb4443f169bc9f462e77ce2b7)
-1. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones/686eba1097979b78b45e2553dfbfcfa9b74a80d1)
-1. [Selección de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-selecci%C3%B3n-de-proyectos/0b6dbcd8e2594e038d2e7501ff870b8c3b644e6b)
+5. [Discusión de conflicto de ética en el foro](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-discusi%C3%B3n-de-conflicto-de-%C3%A9tica-en-el-foro/4233a05cfd97eb853f88fb53cf96b6c8a7f4283b)
+6. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos/0a669c2128b59a5eb4443f169bc9f462e77ce2b7)
+7. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones/686eba1097979b78b45e2553dfbfcfa9b74a80d1)
+8. [Selección de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-selecci%C3%B3n-de-proyectos/0b6dbcd8e2594e038d2e7501ff870b8c3b644e6b)
+9. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtención-de-requisitos/5f4e99ad6bb13fa95abe32a349d68265298e50ef)
 
 ## Drive
 1. [Verificación de elementos de trabajo Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Drive/0b2539692614030628cf1fd25b8189b8121728a9)
