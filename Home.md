@@ -50,7 +50,8 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 
 # Guías
 1. [Branding](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-branding/da4f92049a259f74d7bfd005b047b6fab7cfbdef)
-1. [Métricas](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-m%C3%A9tricas/144e4b9a9254cdf9a2bc3d9adc7bb22394bb1623)
+2. [Métricas](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-m%C3%A9tricas/144e4b9a9254cdf9a2bc3d9adc7bb22394bb1623)
+3. [Gestión de cambios](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-gesti%C3%B3n-de-cambios-a-requisitos/25c8957a87d2cfff4befd710615de5b8e89a009e)
 ***
 
 # Formatos
