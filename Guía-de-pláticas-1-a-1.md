@@ -20,6 +20,6 @@ La estructura de la entrevista será la siguiente:
 ***
 
 ### Responsable: 
-Joaquín Herrera Ramos
+* Joaquín Herrera Ramos
 ### Estado: 
-Dinámico
+Controlado
