@@ -26,6 +26,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 
 # Políticas
 1. [Identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n/8e461c1e99ea9ab02676a195ac6434a1a31e488d)
+2. [Toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Política-de-toma-de-decisiones/8bbe35dcfa6ade15dc1e73b4676d2b5a71615765)
 ***
 
 # Procesos
@@ -54,6 +55,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 3. [Gestión de cambios](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-gesti%C3%B3n-de-cambios-a-requisitos/420b459409d24437303870b708bddb08e0640389)
 4. [Inspección de Código](https://github.com/97joaquinhr/Percept/wiki/Guía-de-inspección-de-código/282632610150ee82e2400da490a2080a1c498090)
 5. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/1c4f9c68eaec22f17f628566e4156b987ac6702d)
+6. [Pláticas 1 a 1](https://github.com/97joaquinhr/Percept/wiki/Guía-de-pláticas-1-a-1/593347b38ee9ac1f18101bfa7716cc26520ebc78)
 ***
 
 # Formatos
