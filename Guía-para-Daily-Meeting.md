@@ -13,12 +13,12 @@ Que el departamento pueda tener una guía para el proceso de daily meeting que p
 3. Al finalizar la junta, el equipo debe actualizar el burn-up o burn-down chart.<br>
 4. Se actualiza el número de ítems terminados durante el día anterior y planeados para el día.
 
-***
+<br><br>
 Nota: La junta no debe tomar más de 15 minutos en ser finalizada.
 
 ***
-## Responsable
-Maritza Rosales
+### Responsable
+* Maritza Rosales
 ***
-## Estado
-Dinámico        
+### Estado
+Controlado        
