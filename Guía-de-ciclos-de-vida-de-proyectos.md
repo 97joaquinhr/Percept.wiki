@@ -45,7 +45,7 @@ Al iniciar un proyecto se deben de considerar los posibles ciclos de vida y sele
 ***
 
 ### Responsable: 
-* Bernardo Laingrata
+* Bernardo Laing
 * Pablo Prado
 ### Estado: 
 Dinámico
