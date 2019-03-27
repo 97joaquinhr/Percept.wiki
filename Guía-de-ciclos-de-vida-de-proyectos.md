@@ -17,7 +17,7 @@ En el ciclo de DAD Básico se definen ciertos hitos importantes, como lo son:
 * Proyecto listo para producción
 * Socios formadores deleitados
 
-### DAD Avanzado
+### DAD Avanzado (Lean)
 El ciclo de vida avanzado require mayor disciplina, y deja de dividir el trabajo en iteraciones, para basarse en un flujo continuo de trabajo. De esta manera se reduce el costo general de las juntas de planificación de iteración y retrospectivas, dejando a desición del equipo cuándo son necesarias.
 
 ![Ciclo de vida avanzado](https://i2.wp.com/disciplinedagiledelivery.com/wp-content/uploads/2018/12/Lifecycle-DAD-Lean.jpg)
