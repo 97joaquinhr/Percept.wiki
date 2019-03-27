@@ -19,7 +19,7 @@ El objetivo de este proceso es asegurar la calidad de las presentaciones que hag
 |6|Llenar la presentación con las diapositivas necesarias por tema y cuidando de cumplir con las expectativas de los interesados||
 |7|Al terminar las diapositivas, revisar el [formato](https://noticias.universia.net.co/en-portada/noticia/2015/03/13/1121434/9-consejos-buena-presentacion-power-point.html), practicar una vez la presentación con los ponentes y algunos examinadores|PPQA|
 |8|Realizar los cambios necesarios a la presentación||
-|9|Designar a un encargado para soporte técnico de proyector y un encargado para la minuta de la retroalimentación (de los profesores)|PP|
+|9|Designar a un encargado para soporte técnico de proyector y un encargado para la minuta de la retroalimentación (de los profesores), la minuta se debe de subir en la carpeta correspondiente de drive de la presentación|PP|
 |10|Calcular el tiempo de la presentación y la retroalimentación|PP|
 |11|Comunicar a los interesados la fecha, hora y duración de la presentación|PP|
 |12|Crear un evento para la presentación en el Google Calendar del equipo e invitar a los interesados|PP|
