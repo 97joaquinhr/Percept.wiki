@@ -60,6 +60,10 @@ Mientras se realiza la auditoría, en este formato se deben de registrar 3 cosas
 * Defectos menores: Desviación ligera de un proceso, en la que se sigue un paso del proceso de una manera diferente. 
 * Oportunidades de mejora: Observaciones y sugerencias de los auditores a los auditados.
 
+Para cada uno de las No Conformidades y defectos, definir junto con los auditados las acciones necesarias que deben de tomarse para resolverlos, y asignar un responsable para cada acción. Se debe también de acordar una fecha en la que debe de haberse completado la acción, y registrarla en el documento.
+
+Cuando se hayan completado las acciones, registrar la fecha en la que se realizó. 
+
 Este documento representa el reporte de no conformidades.
 
 ### Seguimiento de incidencias
