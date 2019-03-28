@@ -18,7 +18,7 @@ La definición de una estrategia conlleva la base o referencia frente a la cual 
 * El producto era el esperado.
 * Cumple con lo mínimo definido para ser considerado como hecho.
 
-Se deberá definir un criterio de aceptabilidad respecto a cada estrategia. (Porcentajes por ejemplo).
+Se deberá definir un criterio de aceptabilidad respecto a cada estrategia. (Porcentajes por ejemplo). Además del ambiente donde este se realizará (instalaciones del cliente, instalaciones Percept , etc) junto con la cantidad de individuos necesarios y las bases o pre-requisitos que se necesitan para ejecutarse. 
 
 Finalmente, se declarará por medio de qué tipo de reporte (excel, plantilla o documento) se plasmarán los resultados de la ejecución de las estrategias.
 
