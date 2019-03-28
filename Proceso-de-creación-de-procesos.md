@@ -22,7 +22,7 @@ Estandarizar la creación de procesos.
 |------|:---------------:|--------------------|
 |   1   |         En caso de ser aceptada la necesidad de un proceso con los involucrados (departamento o individuos), se definirá el objetivo del mismo.        |PP                    |    
 |    2  |       Se investigará si existe algún proceso ya creado que solucione el problema, en fuentes de apoyo (Libros, profesores, consultores o alumnos de Semestres I pasados), de ser así, adaptarlo al departamento.          |                    |    
-|     3 |       Definir pre-requisitos del proceso.          |        PP            |    
+|     3 |       Definir pre-requisitos y entradas del proceso.          |        PP            |    
 |      4|       Definir la salida del proceso.          |               PP     |    
 |5      |          Acordar los procedimientos a seguir para desarrollar y solucionar la problemática.        | PP                   |    
 | 6     |          Evaluar el valor y la carga que cada paso del procedimiento generará al departamento por asesoramiento.       |     PP               |    
