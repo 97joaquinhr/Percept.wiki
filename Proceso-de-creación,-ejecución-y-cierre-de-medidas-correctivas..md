@@ -28,10 +28,11 @@ Definir el proceso por el cual se crean y llevan a cabo las medidas correctivas 
 
 ***
 ## Auditoría
-Lino Contreras SPEG de PMC
+* Lino Contreras SPEG de PMC
 ***
 
 ## Dueño del proceso
-Huitz Bolaños y Maritza Rosales
+* Huitz Bolaños
+* Maritza Rosales
 ### Estado:
 Dinámico
