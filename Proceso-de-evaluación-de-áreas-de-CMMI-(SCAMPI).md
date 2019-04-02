@@ -18,7 +18,7 @@ Evaluar los procesos del departamento de manera formal para mejorarlos y alcanza
 |7|Las 3 secciones deben de estar completas para que se considere listo para revisión. Después de hace una estimación de cómo se cree que está el área para tener una proyección antes de la evaluación real.||
 |8|Cuando el documento esté listo en todas las áreas que se definieron, se debe de enviar al encargado del gap analysis, en este caso Eduardo Juárez. El profesor a cargo definirá cuándo se revisa y cuándo entrega resultados.||
 |9|El responsable del análisis se comprometerá a redactar la retroalimentación y compartirla con el departamento.||
-|10|La retroalimentación y resultados se deberá de guardar en drive.||
+|10|La retroalimentación y los resultados se deberán de guardar en drive.||
 
 Nota: una subpráctica puede ser completada con un paso o con todo un proceso, así como un proceso puede completar un área de proceso o solo una subpráctica.
 
