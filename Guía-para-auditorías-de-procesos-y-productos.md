@@ -64,7 +64,7 @@ Para cada uno de las No Conformidades y defectos, definir junto con los auditado
 
 Para hacer esto, seguir el [proceso de creación, ejecución y cierre de medidas correctivas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creación,-ejecución-y-cierre-de-medidas-correctivas.)
 
-Registrar el ID de la acción correctiva para los defectos y no conformidades que lo requieran.
+Añadir un vínculo en el formato de auditoría para cada una de las acciones correctivas a tomar que se hayan definido en el [excel de medidas correctivas](https://docs.google.com/spreadsheets/d/1aoGnvMDZg3dl3_QLldesypQ8vPIlbqW5O4dUCStPicI/edit#gid=0).
 
 ### Seguimiento de incidencias
 Se debe de realizar un plan para prevención de las no conformidades y defectos encontrados, y debe de haber un seguimiento de ese plan.
