@@ -15,7 +15,7 @@ Evaluar los procesos del departamento de manera formal para mejorarlos y alcanza
 |4|La sección de Dónde está definido debe de contener un link al proceso, guía o política que haga referencia a la práctica específica dentro de la wiki de Percept o de los equipos del departamento.||
 |5|La sección de Observaciones/Descripción puede contneer una explicación del proceso al  que se hace referencia en la sección anterior. Por ejemplo, si solo es relevante un paso para la subpráctica o si todo el proceso lo es.||
 |6|La sección de Project Artifacts/Evidencias debe contener un link a cualquier documento, imagen o archivo que demuestre que se está aplicando lo que está definido en la primera sección.||
-|7|Las 3 secciones deben de estar completas para que se considere listo para revisión. Después de hace una estimación de cómo se cree que está el área para tener una proyección antes de la evaluación real.||
+|7|Las 3 secciones deben de estar completas para que se considere listo para revisión. Después se hace una estimación de cómo se cree que está el área para tener una proyección antes de la evaluación real.||
 |8|Cuando el documento esté listo en todas las áreas que se definieron, se debe de enviar al encargado del gap analysis, en este caso Eduardo Juárez. El profesor a cargo definirá cuándo se revisa y cuándo entrega resultados.||
 |9|El responsable del análisis se comprometerá a redactar la retroalimentación y compartirla con el departamento.||
 |10|La retroalimentación y los resultados se deberán de guardar en drive.||
