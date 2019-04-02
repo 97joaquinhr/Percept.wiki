@@ -62,9 +62,9 @@ Mientras se realiza la auditoría, en este formato se deben de registrar 3 cosas
 
 Para cada uno de las No Conformidades y defectos, definir junto con los auditados las acciones necesarias que deben de tomarse para resolverlos, y asignar un responsable para cada acción. Se debe también de acordar una fecha en la que debe de haberse completado la acción, y registrarla en el documento.
 
-Cuando se hayan completado las acciones, registrar la fecha en la que se realizó. 
+Para hacer esto, seguir el [proceso de creación, ejecución y cierre de medidas correctivas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creación,-ejecución-y-cierre-de-medidas-correctivas.)
 
-Este documento representa el reporte de no conformidades.
+Registrar el ID de la acción correctiva para los defectos y no conformidades que lo requieran.
 
 ### Seguimiento de incidencias
 Se debe de realizar un plan para prevención de las no conformidades y defectos encontrados, y debe de haber un seguimiento de ese plan.
