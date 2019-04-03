@@ -8,6 +8,7 @@ Los miembros del departamento Percept podrá utilizar los [Timelogs - Percept](h
 ![](https://drive.google.com/uc?id=1FDGIh6XQSbHTjCMqnSA770ZerkEQ5AcC)
 <br>
 Para cada día, se debe de registrar el número de horas que se tienen planeadas de trabajo. Para registrarlas, se siguen los siguientes pasos:
+
 ![](https://drive.google.com/uc?id=1zLRO9yvIN4bokNcINyLY-e9r1rK9lTHs)
 
 1. Seleccionar el campo del día, y dar doble click para cambiar el valor usando el selector de fechas.
