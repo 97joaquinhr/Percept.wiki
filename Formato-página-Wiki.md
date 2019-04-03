@@ -1,8 +1,6 @@
-### _Para procesos en página Wiki_
+_Para procesos en página Wiki, seguir el siguiente [enlace](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso)_
 
-_Seguir el siguiente [enlace](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso)_
-
-### Título con primera letra en mayúsculas y las demás en minúsculas. Nombres propios con Mayúscula en las iniciales. 
+### Título con primera letra en mayúsculas y las demás en minúsculas. Nombres propios con mayúscula en las iniciales. 
 
 ## Objetivo
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum in ornare ante, sed suscipit justo. Praesent pretium neque ut mollis tempus. Duis non ante condimentum, finibus mauris sit amet, iaculis ante. 
@@ -38,5 +36,3 @@ Dinámico/Controlado (Nota: Cuando se vuelve **línea base** se remueve este apa
 ***
 ### Responsable:
 * Jorge Niño - Configuration Manager.
-### Estado:
-Controlado
