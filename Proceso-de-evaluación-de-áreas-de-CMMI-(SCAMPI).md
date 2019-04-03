@@ -33,4 +33,4 @@ Nota: una subpráctica puede ser completada con un paso o con todo un proceso, a
 ## Dueño del proceso
 * Joaquín Herrera Ramos
 ### Estado:
-Dinámico
+Controlado
