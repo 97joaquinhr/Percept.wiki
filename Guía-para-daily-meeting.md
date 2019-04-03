@@ -17,8 +17,5 @@ Que el departamento pueda tener una guía para el proceso de daily meeting que p
 Nota: La junta no debe tomar más de 15 minutos en ser finalizada.
 
 ***
-### Responsable
+### Responsable:
 * Maritza Rosales
-***
-### Estado
-Controlado        
