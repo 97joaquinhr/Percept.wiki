@@ -1,5 +1,3 @@
-### Guía de ciclos de vida de proyectos
-
 ## Objetivo
 Apoyar al entendimiento de los diferentes modelos de ciclo de vida. Asimismo, busca que para cada proyecto del departamento se pueda elegir el ciclo de vida que sea más apropiado, basándose las características del mismo. 
 ***
@@ -22,12 +20,12 @@ El ciclo de vida avanzado requiere mayor disciplina, y deja de dividir el trabaj
 
 ![Ciclo de vida avanzado](https://i2.wp.com/disciplinedagiledelivery.com/wp-content/uploads/2018/12/Lifecycle-DAD-Lean.jpg)
 
-### Entrega continua ágil
+### Entrega Continua Ágil
 El ciclo de vida de entrega continua ágil es un progreso natural a partir del ciclo de vida DAD básico, en el que comúnmente se trabaja en iteraciones cortas, de una semana o menos, y se entregan nuevas funcionalidades a los socios formadores al final de cada iteración. Para que se pueda trabajar de esta manera, tienen que existir prácticas de integración continua y despliegue continuo.
 
 ![Ciclo de vida de entrega continua ágil](https://i1.wp.com/disciplinedagiledelivery.com/wp-content/uploads/2018/12/Lifecycle-DAD-Agile-Continuous-Delivery.jpg)
 
-### Entrega continua lean
+### Entrega Continua Lean
 Es un ciclo de vida similar al de entrega continua ágil, aplicando un enfoque lean, dejando las iteraciones y permitiendo que se realicen entregas más frecuentes, hasta de manera diaria. De igual manera, se necesitan prácticas de integración continua y despliegue continuo.
 
 ![Ciclo de vida de entrega continua lean](https://i0.wp.com/disciplinedagiledelivery.com/wp-content/uploads/2018/12/Lifecycle-DAD-Lean-Continuous-Delivery.jpg)
@@ -48,4 +46,4 @@ Al iniciar un proyecto se deben de considerar los posibles ciclos de vida y sele
 * Bernardo Laing
 * Pablo Prado
 ### Estado: 
-Dinámico
+Controlado
