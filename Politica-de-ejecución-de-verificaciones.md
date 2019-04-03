@@ -17,4 +17,3 @@ Al finalizar se le debe comunicar al responsable o dueño del productos de traba
 * Manuel García
 ### Estado: 
 Dinámico
-***
