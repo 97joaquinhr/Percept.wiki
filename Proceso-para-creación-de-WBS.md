@@ -26,6 +26,7 @@ Tener un WBS que sirva como base para estimar la duración de cada elemento del 
 |9| Repetir desde PASO 7 para cada paquete de trabajo |PP|
 |10| Estimar el tiempo total mínimo y máximo por complejidad|PP|
 
+![WBS Ejemplo](https://drive.google.com/uc?export=view&id=1m7cG6d_gNC85zuInqY3o4fpUqj2TCbQr)
 
 ***
 ## Salida
