@@ -20,3 +20,6 @@ Describir las características que un miembro del departamento Percept debe tene
 * Pone sus habilidades a disposición de los demás
 
 Una vez que un integrante del departamento haga una autoevaluación y considere que cumple con todo lo anterior, deberá escribir su nombre en el tablero "¡YO SOY PERCEPT!".
+
+### Responsable:
+* Francisco Palacios 
