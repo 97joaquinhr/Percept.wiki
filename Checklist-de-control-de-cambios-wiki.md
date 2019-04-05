@@ -12,4 +12,4 @@ Durante la verificación de el control de cambios Wiki se deben de seguir estos 
 ### Responsable: 
 * Jorge Niño - Configuration Manager
 ### Estado: 
-Dinámico
+Controlado
