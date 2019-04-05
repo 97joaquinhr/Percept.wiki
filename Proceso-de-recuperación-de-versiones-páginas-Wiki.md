@@ -1,11 +1,11 @@
 ## Objetivo
-Que los miembros del departamento sepan como recuperar versiones de páginas de Wiki incluyendo el home.
+Que los miembros del departamento sepan cómo recuperar versiones de páginas de Wiki incluyendo el home.
 ***
 ## Pre-requisitos
 
 * Ninguno
  
-## Entrada
+## Entrada del proceso
 
 * Tener la necesidad de regresar a la versión previa de una página.
 
@@ -55,6 +55,3 @@ Que los miembros del departamento sepan como recuperar versiones de páginas de 
 ## Dueños del proceso
 
 * **[Configuration Control Board (CCB)](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))**
-
-## Estado
-Dinámico
