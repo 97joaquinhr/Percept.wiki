@@ -43,6 +43,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 11. [Creación de WBS](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-creación-de-WBS)
 12. [Plan de iteración](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-plan-de-iteraci%C3%B3n)
 13. [Recuperación de versiones de páginas Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-recuperaci%C3%B3n-de-versiones-p%C3%A1ginas-Wiki)
+14. [Creación, ejecución y cierre de medidas correctivas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n,-ejecuci%C3%B3n-y-cierre-de-medidas-correctivas)
 
 ## Drive
 1. [Verificación de elementos de trabajo Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Drive/0b2539692614030628cf1fd25b8189b8121728a9)
