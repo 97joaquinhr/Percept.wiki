@@ -43,4 +43,4 @@ Obtener un plan viable con tiempos y recursos asignados para completar los ítem
 * Oscar Lerma
 
 ### Estado:
-Dinámico
+Controlado
