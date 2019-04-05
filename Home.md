@@ -61,6 +61,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 6. [Pláticas 1 a 1](https://github.com/97joaquinhr/Percept/wiki/Guía-de-pláticas-1-a-1/593347b38ee9ac1f18101bfa7716cc26520ebc78)
 7. [Herramientas de trabajo](https://github.com/97joaquinhr/Percept/wiki/Guía-de-herramientas-de-trabajo/7706edb0d8db0b56bb1866c9d332e8a7995b48fe)
 8. [Daily meeting](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-capacitaci%C3%B3n-de-contenido-en-l%C3%ADnea-base)
+9. [Diseño de interfaces](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-dise%C3%B1o-de-interfaces)
 ***
 
 # Formatos
