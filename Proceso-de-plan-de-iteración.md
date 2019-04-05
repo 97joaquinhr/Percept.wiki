@@ -7,8 +7,8 @@ Obtener un plan viable con tiempos y recursos asignados para completar los ítem
 * Duración tentativa de la iteración. 
 
 * Tener el WBS actualizado.
-## Entrada de proceso
-* Tener una lista de work items priorizados; conforme al objetivo de la iteración. 
+## Entrada del proceso
+* Tener una lista de ítems de trabajo priorizados conforme al objetivo de la iteración. 
 ***
 ## Procedimiento
 | Paso |   Descripción   |Áreas involucradas |
@@ -16,7 +16,7 @@ Obtener un plan viable con tiempos y recursos asignados para completar los ítem
 | 1    | Acordar la disponibilidad de recursos | PP               |
 | 2    | Seleccionar un ítem de trabajo | PP               |
 | 3    | Verficar que cumple los [criterios de aceptación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos#criterios-para-aceptaci%C3%B3n-de-requisitos)| PP               |
-| 4    | Acordar los paquetes de trabajo del WBS, siguiendo el [formato](https://docs.google.com/spreadsheets/d/11IVe7hFYduUrwH0UOJIjljMy9XVV2j9WBkfCsvkjnjA/edit#gid=0) | PP         |
+| 4    | Acordar los paquetes de trabajo del WBS, siguiendo el [formato](https://docs.google.com/spreadsheets/d/1R5xzRQDYwMCiqEg1h5dXCmYumFMY6bQ4kUUoig8iVVk/edit#gid=0) | PP         |
 | 5    | Verificar y clarificar requisitos que necesiten análisis en conjunto | PP               |
 | 6    | Hacer los paquetes de trabajo de análisis  y diseño que el equipo considere necesarios para asegurar su entendimiento. Incluyendo los casos de aceptación para ese requisito | PP               |
 | 7    | Actualizar la estimación de tiempo del ítem de trabajo, basado en los paquetes de trabajo acordados del WBS | PP               |
@@ -41,6 +41,3 @@ Obtener un plan viable con tiempos y recursos asignados para completar los ítem
 * Martín Helmut
 * Andrés Raygadas
 * Oscar Lerma
-
-### Estado:
-Controlado
