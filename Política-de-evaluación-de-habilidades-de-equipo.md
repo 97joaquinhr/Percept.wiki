@@ -26,5 +26,5 @@ Evaluar las habilidades de los miembros de los equipos regularmente para tener m
 * Lino Contreras
 * Alejandro Ochoa
 ### Estado:
-Dinámico
+Controlado
 
