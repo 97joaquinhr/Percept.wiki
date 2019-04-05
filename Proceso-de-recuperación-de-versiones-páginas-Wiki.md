@@ -16,7 +16,7 @@ Que los miembros del departamento sepan como recuperar versiones de páginas de 
 |1| **Si es controlada**|CM|
 |1.1| Hacer una solicitud informal al dueño de la página.|CM|
 |1.2| **En caso de aprobación pasar al paso 4.**|CM| 
-|2| **Si esta en línea base**|CM|
+|2| **Si está en línea base**|CM|
 |2.1| **Si se necesita restaurar la versión previa de un proceso** |CM|
 |2.1.1| Generar una propuesta de mejora de proyecto (PIP): [Propuesta de mejora de proyecto](https://docs.google.com/document/d/1O-gQBGmiyN9tqy_1iLshi9k46iIvnBC7LT_FY1vmnNo/edit).|CM|
 |2.2| **Si se necesita restaurar la versión previa de una página** |CM|
