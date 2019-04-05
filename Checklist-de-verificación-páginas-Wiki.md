@@ -24,5 +24,3 @@ Te falta la sección de auditoría.
 
 ### Responsable: 
 * Jorge Niño
-### Estado: 
-Controlado
