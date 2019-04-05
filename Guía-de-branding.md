@@ -2,7 +2,7 @@
 Todos los documentos producidos por Percept tengan el mismo estilo y mantengan la imagen del departamento en todo momento.
 
 ## Contenido
-**Titulo:** Arial 26.
+**Título:** Arial 26.
 **Subtítulo:** Arial 18.
 **Texto:** Arial 11.
 
@@ -21,3 +21,6 @@ Todos los documentos producidos por Percept tengan el mismo estilo y mantengan l
 
 ### Responsable:
 * Francisco Palacios
+
+### Estado:
+Controlado
