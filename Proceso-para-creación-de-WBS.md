@@ -15,7 +15,7 @@ Tener un WBS que sirva como base para estimar la duración de cada elemento del 
 
 |Paso|Descripción|Áreas involucradas|
 |---|--|--|
-|1| [Nivel 1] Identificar las áreas del proyecto críticas. Ejemplo: *Requisitos, Gestión de proyectos*|PP|    
+|1| [Nivel 1] Identificar las áreas del proyecto críticas. **Nota**: Un equipo de trabajo debe tener al menos WBS de dos áreas: **WBS de Requisitos y WBS de Gestión de Proyectos**|PP|    
 |2| [Nivel 2] Desglosar el área en componentes o entregables| PP |
 |3| [Nivel 3] Fragmentar e identificar los paquetes necesarios para completar un componente o entregable |PP|
 |3.1| Repetir PASO 3 para cada componente |PP|
