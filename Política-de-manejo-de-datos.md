@@ -21,7 +21,7 @@ Durante el desarrollo del proyecto, la información sólo podrá ser compartida 
 ***
 ## Responsable
 * Oscar Lerma
-* Martín Hellmut
+* Martín Helmut
 
 ## Estado
-Dinámico
+Controlado
