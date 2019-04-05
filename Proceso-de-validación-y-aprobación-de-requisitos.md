@@ -1,6 +1,9 @@
 ## Objetivo
 Aprobar los distintos requisitos identificados y en caso de ser rechazados, modificarlos hasta llegar a un acuerdo con los desarrolladores y stakeholder.
 ***
+## Pre-requisitos
+
+***
 ## Entrada
 * Requisitos obtenidos de acuerdo al [Proceso de obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-Obtenci%C3%B3n-de-Requisitos)
 ***
@@ -10,7 +13,7 @@ Aprobar los distintos requisitos identificados y en caso de ser rechazados, modi
 |------|:---------------:|--------------------|
 |1 |Presentar formalmente los requisitos al equipo de desarrollo |REQM | 
 |2 |El equipo de desarrollo analizará el impacto y la correcta definición de los requisitos de acuerdo a los criterios abajo de la tabla |REQM, RSKM | 
-|3 |Se generará una confirmación de los requisitos realizables registrándolos en [Control de requisitos](https://docs.google.com/spreadsheets/d/1JkxU0f0kvuAy7wP-CJwARgelLSLZoZNEF4Z_nBVAFC8/edit?usp=sharing), en caso de encontrar algunos que no cumplan con la métrica se deberá informar al área de Gestión de Requisitos la razón y los cambios propuestos para ser aceptados. La forma del informe puede ser verbal o escrito y queda a consideración de la Gestión de Requisitos |REQM | 
+|3 |Se generará una confirmación de los requisitos realizables registrándolos en la tabla de [Control de requisitos](https://docs.google.com/spreadsheets/d/1JkxU0f0kvuAy7wP-CJwARgelLSLZoZNEF4Z_nBVAFC8/edit?usp=sharing), en caso de encontrar algunos que no cumplan con la métrica se deberá informar al área de Gestión de Requisitos la razón y los cambios propuestos para ser aceptados. La forma del informe puede ser verbal o escrito y queda a consideración de la Gestión de Requisitos |REQM | 
 |4 |La Gestión de Requisitos revisará y evaluará los cambios propuestos con el proveedor de los mismos hasta llegar a un acuerdo, iterando este proceso hasta confirmar todos |REQM | 
 | 5 | Los requisitos realizables deberán pasar por la estimación de "Puntos Agiles", esta estimación queda a decisión del equipo (ej. Planning Poker, Mass Grid Evaluation) para poder asignarles peso |REQM |
 | 6 | Los requisitos ya con puntos ágiles entrarán a su [lista de ítems de trabajo](http://ndpsoftware.com/OpenUpBasic/openup_basic/guidances/guidelines/work_items_list,_7vEXEMA4EdqSgKaj2SZBmg.html) (estrategia default para gestión de ítems de trabajo de Percept). <br> Alguna otra estrategia para gestión de requisitos es permitida siempre y cuando esté documentada en el Wiki del equipo de desarrollo|REQM |
@@ -44,8 +47,8 @@ El requisito
 
 ## Dueño del proceso
 * Francisco Palacios.
-* Alberto Martin.
+* Alberto Martín.
 
 ### Estado:
-Dinámico
+Controlado
  
