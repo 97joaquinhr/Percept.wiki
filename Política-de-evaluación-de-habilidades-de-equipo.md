@@ -25,6 +25,3 @@ Evaluar las habilidades de los miembros de los equipos regularmente para tener m
 * Maritza Rosales 
 * Lino Contreras
 * Alejandro Ochoa
-### Estado:
-Controlado
-
