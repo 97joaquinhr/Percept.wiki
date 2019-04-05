@@ -14,7 +14,7 @@ Evaluar las habilidades de los miembros de los equipos regularmente para tener m
 
 **Métrica**
 
-* Las habilidades deberán ser calificadas en una escala del 1 al 10 siendo 1-no tiene conocimiento y 10-es un experto en la materia.
+* Cada equipo debe de definir la escala con la que se evaluarán las habilidades.
 
 **Periodicidad**
 
