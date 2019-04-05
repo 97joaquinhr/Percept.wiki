@@ -7,7 +7,7 @@ Que los miembros del departamento sepan como recuperar versiones de páginas de 
  
 ## Entrada
 
-* Tener la necesidad de cambiar una página, no importa el tamaño del cambio.
+* Tener la necesidad de regresar a la versión previa de una página.
 
 ***
 ## Procedimiento
