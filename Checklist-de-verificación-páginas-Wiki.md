@@ -23,6 +23,6 @@ Te falta la sección de auditoría.
 ***
 
 ### Responsable: 
-Jorge Niño
+* Jorge Niño
 ### Estado: 
-Dinámico
+Controlado
