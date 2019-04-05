@@ -67,11 +67,5 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [De página de Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-página-Wiki/c94af6544d2a6404c14d3add27f60815782e9d4f)
 ***
 
-# Checklist
-1. [Verificación de páginas Wiki](https://github.com/97joaquinhr/Percept/wiki/Checklist-de-verificaci%C3%B3n-p%C3%A1ginas-Wiki)
-2. [Verificación de documentos Drive](https://github.com/97joaquinhr/Percept/wiki/Checklist-de-verificaci%C3%B3n-documentos-Drive)
-3. [Control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Checklist-de-control-de-cambios-Drive)
-***
-
 # Estándares
 ***
