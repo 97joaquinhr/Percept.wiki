@@ -16,9 +16,9 @@ Verificar el seguimiento de los procesos del departamento.
 | 2    | Comunicar a auditados para que tengan las evidencias listas. | PPQA |
 | 3    | Revisar evidencias contra la checklist. | PPQA |
 | 4    | Entrevistar a auditados. | PPQA |
-| 5    | Realizar un [reporte de no conformidades](https://docs.google.com/document/d/1hanLpjXROtQwlK-7mWrfn6dyNi-qjH0IwL_aWgtaLoA/edit). | PPQA |
+| 5    | Realizar un [reporte de no conformidades](https://docs.google.com/document/d/1hanLpjXROtQwlK-7mWrfn6dyNi-qjH0IwL_aWgtaLoA). | PPQA |
 | 6    | Dar retroalimentación a auditados. | PPQA |
-| 7 | Acordar con las acciones a tomar para cada defecto o no conformidad, y una fecha en la que deberán de estar realizadas. Registrar esto en el reporte de no conformidades. | PPQA |
+| 7 | Acordar con las acciones correctivas a tomar siguiendo el [proceso de creación, ejecución y cierre de medidas correctivas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creación,-ejecución-y-cierre-de-medidas-correctivas), y  registrar las acciones en el reporte de no conformidades. | PPQA |
 | 8 | Si se considera necesario por los auditores, informar a los Program Managers del departamento. | PPQA |
 
 > Nota: Si hay dudas, consultar [guía de auditorías](https://github.com/97joaquinhr/Percept/wiki/Guía-para-auditorías-de-procesos-y-productos)
