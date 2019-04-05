@@ -7,11 +7,10 @@ Obtener un plan viable con tiempos y recursos asignados para completar los ítem
 * Duración tentativa de la iteración. 
 
 * Tener el WBS actualizado.
-***
 ## Entrada de proceso
 * Tener una lista de work items priorizados; conforme al objetivo de la iteración. 
 ***
-## Contenido
+## Procedimiento
 | Paso |   Descripción   |Áreas involucradas |
 |------|:---------------:|-------------------|
 | 1    | Acordar la disponibilidad de recursos | PP               |
