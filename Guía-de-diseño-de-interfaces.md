@@ -213,8 +213,3 @@ Normalmente pensamos:
 
 * Andrés Raygadas
 
-### Estado
-
-* Controlado
-
-
