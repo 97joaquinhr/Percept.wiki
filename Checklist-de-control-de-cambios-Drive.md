@@ -12,5 +12,3 @@ Durante la verificación de el control de cambios Drive se deben de seguir estos
 
 ### Responsable: 
 * Jorge Niño - Configuration Manager
-### Estado: 
-Controlado
