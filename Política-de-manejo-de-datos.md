@@ -16,7 +16,7 @@ Dar a conocer los pasos de manejo de datos considerados sensibles, para velar po
 
 * Los datos sensibles deben de tener una fecha para su eliminación total, considerando su utilidad en el desarrollo del proyecto.
 
-* Las contraseñas y datos sensibles deben ser encriptadas, además de tener acceso restringido.
+* Las contraseñas y datos sensibles deben ser encriptados, además de tener acceso restringido.
 ***
 ## Conclusión
 Durante el desarrollo del proyecto, la información sólo podrá ser compartida por el respectivo dueño de arquitectura, aunque es responsable de compartir la información de manera segura, es responsabilidad del desarrollador velar por la confidencialidad de su uso.
