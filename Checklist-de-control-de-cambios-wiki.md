@@ -5,7 +5,7 @@ Este checklist será utilizado para auditar que el control de cambios de los ele
 Durante la verificación de el control de cambios Wiki se deben de seguir estos pasos:
 1. Revisar si la página es controlada o línea base.
 2. Revisar que las **revisiones de la página** tengan el siguiente formato:<br/>
- [CATEGORÍA] (QUIEN LO APROBÓ) DESCRIPCIÓN. {TIEMPO} * RAZÓN. * -IMPACTO. -
+ [CATEGORÍA] (QUIÉN LO APROBÓ) DESCRIPCIÓN. {TIEMPO} * RAZÓN. * -IMPACTO. -
 * Ejemplo:  [Mínimo] (Jorge Niño) Se agregaron descripciones. {1 min} * Para que sea más fácil entender el documento. * - Solo este documento. -
 ***
 
