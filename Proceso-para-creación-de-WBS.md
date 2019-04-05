@@ -21,9 +21,9 @@ Tener un WBS que sirva como base para estimar la duración de cada elemento del 
 |3.1| Repetir PASO 3 para cada componente |PP|
 |4| Construir un diagrama considerando los tres niveles anteriores en una estructura jerárquica. **Nota:** Ver [Ejemplo de WBS de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-creación-de-WBS/_edit#ejemplo-de-wbs-de-requisitos)|PP|
 |5| Crear un documento en la herramienta de trabajo del equipo (*por ejemplo Drive*) para mantener un control de las estimaciones.|PP|
-|6| En el documento, crear una matriz para cada área (Nivel 1) del WBS con: métricas de complejidad vs paquetes de trabajo (Nivel 3) por componente o entregable (Nivel 2). **Nota:** Los paquetes de trabajo pueden ser de complejidad única, por ejemplo: *juntas diarias*. **Nota:** Ver [Ejemplo de matriz para el WBS de Requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-creación-de-WBS/_edit#ejemplo-de-matriz-para-el-wbs-de-requisitos) |PP|
-|7| En equipo, acordar los tiempos mínimos y máximos para completar un paquete de trabajo (Nivel 3) con x complejidad|PP|
-|8| Iterar hasta la complejidad n |PP|
+|6| En el documento, crear una matriz para cada área (Nivel 1) del WBS con: métricas de complejidad vs paquetes de trabajo (Nivel 3) por componente o entregable (Nivel 2). **Nota:** Los paquetes de trabajo pueden ser de complejidad única, por ejemplo: *juntas diarias*. **Nota:** Ver [Ejemplo de matriz para el WBS de Requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-creación-de-WBS#ejemplo-de-matriz-para-el-wbs-de-requisitos) |PP|
+|7| En equipo, acordar los tiempos mínimos y máximos para completar un paquete de trabajo (Nivel 3) con x complejidad y llenar la matriz|PP|
+|8| Iterar el PASO 7 hasta la complejidad n |PP|
 |9| Repetir desde PASO 7 para cada paquete de trabajo (Nivel 3)|PP|
 |10| Estimar el tiempo total mínimo y máximo por complejidad|PP|
 
