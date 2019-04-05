@@ -48,5 +48,3 @@ Tener un WBS que sirva como base para estimar la duración de cada elemento del 
 * Martín Helmut
 * Andrés Raygadas
 * Óscar Lerma
-### Estado:
-Controlado
