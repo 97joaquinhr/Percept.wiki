@@ -1,5 +1,5 @@
 ## Objetivo
-Asegurar que hay al planear un proyecto se tomen en cuenta todas las actividades necesarias para terminar en tiempo, forma y alcance.
+Asegurar que al planear un proyecto se tomen en cuenta todas las actividades necesarias para terminar en tiempo, costo y alcance.
 ***
 ## Pre-requisitos
 * Requisitos obtenidos
@@ -44,4 +44,4 @@ Iterar sobre este proceso en caso de:
 ## Dueño del proceso
 Andrés Raygadas
 ### Estado:
-Dinámico
+Controlado
