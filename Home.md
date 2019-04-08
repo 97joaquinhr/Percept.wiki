@@ -24,6 +24,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Roles
+1. [Program Manager](https://github.com/97joaquinhr/Percept/wiki/Descripción-del-rol-Program-Manager/61d9522051e2156eca9651a89ba7264f652f78df)
 ***
 
 # Políticas
