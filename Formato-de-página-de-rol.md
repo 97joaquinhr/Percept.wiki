@@ -27,7 +27,7 @@ Dinámico/Controlado (Nota: Cuando se vuelve línea base se remueve este apartad
 
 ***
 ***
-## Dueño del formato
+### Responsable:
 * Joaquín Herrera
 ### Estado:
 Dinámico
