@@ -42,6 +42,3 @@ Clasificación de riesgos en el proyecto, así como identificar, clasificar, mit
 ## Dueño del proceso
 * Ángel Peña
 * Enrique Posada
-
-### Estado:
-Controlado
