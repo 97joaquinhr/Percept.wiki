@@ -81,6 +81,3 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [De página de Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-página-Wiki/c94af6544d2a6404c14d3add27f60815782e9d4f)
 3. [De página de rol](https://github.com/97joaquinhr/Percept/wiki/Formato-de-página-de-rol/47bea56f7b37c4652edb0a7d14289739270a9030)
 ***
-
-# Estándares
-***
