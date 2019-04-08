@@ -9,5 +9,5 @@ Cada vez que un módulo , documento o componente sea actualizado o finalice una 
 ### Responsable: 
 * Manuel García
 ### Estado: 
-Dinámico
+Controlado
 
