@@ -30,7 +30,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 3. [Evaluación de habilidades de equipo](https://github.com/97joaquinhr/Percept/wiki/Política-de-evaluación-de-habilidades-de-equipo/a59ba1f744a4c0d62fb904153eb403e90a99591b)
 4. [Manejo de datos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-manejo-de-datos/5e1453e327290f7260247c69ea562f79763570d1)
 5. [Forma de trabajo](https://github.com/97joaquinhr/Percept/wiki/Política-de-forma-de-trabajo/135e3c113a868a972ccc0277d6b074f292e182f8)
-
+1. [Estrategias de verificación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-estrategias-de-verificaci%C3%B3n/ea591e03003600d69dcd7c6e5084e6562b97e06f)
 ***
 
 # Procesos
