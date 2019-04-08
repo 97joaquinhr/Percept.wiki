@@ -14,5 +14,3 @@ Que los miembros del departamento se apeguen a los valores para apoyar a la inte
 
 ### Responsable: 
 * Bernardo Laing
-### Estado: 
-Controlado
