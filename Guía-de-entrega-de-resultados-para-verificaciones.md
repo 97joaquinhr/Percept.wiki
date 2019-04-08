@@ -16,5 +16,4 @@ Proporcionar una manera adecuada para la entrega de resultados que permita ser a
 ### Responsable: 
 * Manuel García
 ### Estado: 
-Dinámico
-***
+Controlado
