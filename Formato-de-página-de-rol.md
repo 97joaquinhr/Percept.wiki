@@ -29,5 +29,3 @@ Dinámico/Controlado (Nota: Cuando se vuelve línea base se remueve este apartad
 ***
 ### Responsable:
 * Joaquín Herrera
-### Estado:
-Controlado
