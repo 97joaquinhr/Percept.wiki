@@ -39,7 +39,4 @@ A continuación se enlistan guías sugeridas por el departamento de Percept que 
 
 ***
 ### Responsable:
-Manuel García
-
-### Estado:
-Controlado
+* Manuel García
