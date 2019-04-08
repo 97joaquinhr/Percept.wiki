@@ -5,6 +5,7 @@ Las responsabilidades del rol incluyen:
 1. Remover impedimentos
 1. Velar por los valores, visión y misión
 1. Asegurar que se cumplan los objetivos del departamento
+
 Es de suma importancia que el encargado del rol no olvide la relevancia del departamento desde un enfoque personal. La motivación de todos los involucrados es la llave al éxito.
 ***
 ## Acciones
@@ -12,7 +13,7 @@ Es de suma importancia que el encargado del rol no olvide la relevancia del depa
 1. Trabajar 2 horas diariamente para cumplir con los objetivos.
 1. Planear cada semana estas horas.
 1. Leer la bibliografía recomendada.
-1. Responsabilizar a un PM en específico por proyecto:
+1. Con todos los proyectos se debe de:
     1. Estar al pendiente de cada uno de los miembros de los equipos.
     1. Conocer el proyecto.
     1. Estar presente en los daily meetings.
@@ -34,7 +35,7 @@ Es de suma importancia que el encargado del rol no olvide la relevancia del depa
 1. Compromiso del departamento.
 
 ## Logros 
-1. En el inception phase fuimos de gran apoyo para los proyectos en específico. Hubo buena comunicación con los responsables y miembros de los equipos.
+1. En el Inception Phase fuimos de gran apoyo para los proyectos en específico. Hubo buena comunicación con los responsables y miembros de los equipos.
 1. Se han promovido los valores dentro del equipo.
 1. Se han aceptado los errores que tenemos y buscamos mejorarlos.
 1. Se está planeando mejor.
@@ -70,7 +71,10 @@ Imponer es una pésima idea, la perspectiva propia del PM debe ser lo suficiente
 Algo útil para uno, no lo es necesariamente útil para todos.
 
 ***
-## Dueño de la página
-Joaquín Herrera y Manuel García
+### Responsable
+* Joaquín Herrera
+* Manuel García
+* Bernardo Laing
+* Francisco Palacios
 ### Estado:
-Dinámico
+Controlado
