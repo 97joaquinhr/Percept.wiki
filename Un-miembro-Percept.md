@@ -24,5 +24,3 @@ Una vez que un integrante del departamento haga una autoevaluación y considere 
 
 ### Responsable: 
 * Francisco Palacios 
-### Estado: 
-Controlado
