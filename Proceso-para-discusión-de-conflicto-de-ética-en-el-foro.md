@@ -32,7 +32,3 @@ Discutir y reflexionar los problemas éticos identificados en los proyectos con 
 * Andrés Raygadas
 * Enrique Posada
 * Oscar Lerma
-
-### Estado
-
-Línea base
