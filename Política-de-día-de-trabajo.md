@@ -17,4 +17,4 @@ Como mínimo deberá de establecerse:
 * Manuel García 
 * Oscar Lerma
 ### Estado: 
-Dinámico
+Controlado
