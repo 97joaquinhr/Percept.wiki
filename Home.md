@@ -55,6 +55,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 18. [Control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive/3b341c95442eb4bc19195957fb24eb5e59c3a86a)
 19. [Verificación de elementos de trabajo Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Wiki/a52d106e153108faae48065249920fc556514549)
 20. [Control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki/b7459da1961a363869d11bfa979d50b3d2cdd2a8)
+1. [Gestión de riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gesti%C3%B3n-de-riesgos/8adc46f678980f7945f09ade9e66a73270308464)
 
 ***
 
