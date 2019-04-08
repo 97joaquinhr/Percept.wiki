@@ -26,7 +26,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Políticas
-1. [Identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n/8e461c1e99ea9ab02676a195ac6434a1a31e488d)
+1. [Identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n/36b02da053416a22ad15d7e71519355afd89f0f2)
 2. [Toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Política-de-toma-de-decisiones/8bbe35dcfa6ade15dc1e73b4676d2b5a71615765)
 3. [Evaluación de habilidades de equipo](https://github.com/97joaquinhr/Percept/wiki/Política-de-evaluación-de-habilidades-de-equipo/a59ba1f744a4c0d62fb904153eb403e90a99591b)
 4. [Manejo de datos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-manejo-de-datos/5e1453e327290f7260247c69ea562f79763570d1)
@@ -39,10 +39,10 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [Creación y validación de interfaces](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-y-validaci%C3%B3n-de-interfaces)
 3. [Cambio de rol](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-cambio-de-rol/4a541dd5447628718aab735e002af285be1e4eca)
 4. [Resolución de conflictos mayores](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-resoluci%C3%B3n-de-conflictos-mayores/ee7f9095e23c7f1c350861dc06549ebedb11fea0)
-5. [Discusión de conflicto de ética en el foro](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-discusi%C3%B3n-de-conflicto-de-%C3%A9tica-en-el-foro/4233a05cfd97eb853f88fb53cf96b6c8a7f4283b)
-6. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos/ab6742497f2256dcbffeeaf93859ed269b6908ac)
+5. [Discusión de conflicto de ética en el foro](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-discusi%C3%B3n-de-conflicto-de-%C3%A9tica-en-el-foro/9ce601f1c30c38b346c3a52c5fd68fd94fe9af84)
+6. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos/691211434e7e6851f29730ed5d7b94f2e66a81c2)
 7. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones/c5a9d0dffcd31472c16dc779bde38fe3cee04472)
-8. [Selección de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-selecci%C3%B3n-de-proyectos/0b6dbcd8e2594e038d2e7501ff870b8c3b644e6b)
+8. [Selección de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-selecci%C3%B3n-de-proyectos/b7005f5449908b9e0bd1145b64452ec85332bb88)
 9. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/d178408fe7218f397bff6e9f77a06420a6fb393d)
 10. [Auditorías](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-auditorías/8ad002c64e1722b7f2a91fbef03c0c16ab84bf01)
 11. [Creación de WBS](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-creación-de-WBS)
