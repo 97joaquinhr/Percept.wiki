@@ -1,4 +1,5 @@
 ### El título de la página debe ser: Descripción del rol x
+
 ## Rol
 Descripción del rol en términos generales.
 ***
@@ -18,7 +19,15 @@ Contactos o fuentes de información recomendada para una ejecución mejor del ro
 Notas referentes a lo que no se pudo apegar por periodo o de pertinencia para el que redacta.
 
 ***
+### Responsable:
+* Nombre del responsable del rol
+
+### Estado:
+Dinámico/Controlado (Nota: Cuando se vuelve línea base se remueve este apartado.)
+
+***
+***
 ## Dueño del formato
-Joaquín Herrera
+* Joaquín Herrera
 ### Estado:
 Dinámico
