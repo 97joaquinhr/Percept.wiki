@@ -12,5 +12,3 @@ Dar a conocer al departamento quienes son los miembros del Configuration Control
 ***
 ### Responsable
 Jorge Niño - Configuration Manager
-### Estado
-Dinámico
