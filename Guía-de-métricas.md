@@ -1,7 +1,7 @@
 ## Objetivo
 El objetivo de esta guía es establecer:
 * ¿Qué métricas se van a recolectar?
-* ¿Cuándo y cuáles se van a analizar?
+* ¿Cuándo, cuáles y cómo se van a analizar?
 * ¿Cómo establecer objetivos de acuerdo a las métricas?
 ***
 ## Contenido
@@ -20,7 +20,7 @@ El objetivo de esta guía es establecer:
 
 * ### ¿Qué métricas se analizarán?
 
-Será necesario analizar todas las métricas que se recolecten. Al menos una vez a la semana, antes de evaluar el estado del proyecto.
+Será necesario analizar todas las métricas que se recolecten. Al menos una vez a la semana, antes de evaluar el estado del proyecto. Previo al análisis se revisará la completitud de los datos y será realizado con respecto a lo definido en los documentos de "objetivos de métricas".
 
 * ### Establecer objetivos de acuerdo a las métricas:
 
