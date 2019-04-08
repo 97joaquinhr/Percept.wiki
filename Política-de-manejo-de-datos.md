@@ -24,6 +24,3 @@ Durante el desarrollo del proyecto, la información sólo podrá ser compartida 
 ### Responsable:
 * Oscar Lerma
 * Martín Helmut
-
-### Estado:
-Controlado
