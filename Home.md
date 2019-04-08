@@ -78,6 +78,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 # Formatos
 1. [De procesos](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso/2a735a1d2fc6d9974b1c17d595959fd9d87f20cf)
 2. [De página de Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-página-Wiki/c94af6544d2a6404c14d3add27f60815782e9d4f)
+3. [De página de rol](https://github.com/97joaquinhr/Percept/wiki/Formato-de-página-de-rol/47bea56f7b37c4652edb0a7d14289739270a9030)
 ***
 
 # Estándares
