@@ -44,7 +44,6 @@ Es de suma importancia que el encargado del rol no olvide la relevancia del depa
 
 ## Fuentes principales 
 Contactos o fuentes de información recomendada para una ejecución mejor del rol.
-1. DAD
 1. PMBOK
 1. CMMI for development
 1. Reinventing organizations, Frederic Laloux.
@@ -71,7 +70,7 @@ Imponer es una pésima idea, la perspectiva propia del PM debe ser lo suficiente
 Algo útil para uno, no lo es necesariamente útil para todos.
 
 ***
-### Responsable
+### Responsable:
 * Joaquín Herrera
 * Manuel García
 * Bernardo Laing
