@@ -28,7 +28,5 @@ Definir un procedimiento que brinde la capacidad de decidir como departamento lo
 ## Dueño del proceso
 * Manuel García Huerta.
 
-### Estado: 
-Controlado
 
 
