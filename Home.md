@@ -28,7 +28,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 1. [Identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n/8e461c1e99ea9ab02676a195ac6434a1a31e488d)
 2. [Toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Política-de-toma-de-decisiones/8bbe35dcfa6ade15dc1e73b4676d2b5a71615765)
 3. [Evaluación de habilidades de equipo](https://github.com/97joaquinhr/Percept/wiki/Política-de-evaluación-de-habilidades-de-equipo/a59ba1f744a4c0d62fb904153eb403e90a99591b)
-4. [Manejo de datos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-manejo-de-datos)
+4. [Manejo de datos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-manejo-de-datos/5e1453e327290f7260247c69ea562f79763570d1)
 
 ***
 
