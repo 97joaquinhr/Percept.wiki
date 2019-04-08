@@ -10,7 +10,7 @@ Qué han hecho los encargados del rol pasados que debe de seguir en práctica.
 Qué áreas de oportunidad han sido encontradas y sería pertinente atender.
 
 ## Logros 
-Qué logros se han generado conforme a este rol, por periodos.
+Qué logros se han generado conforme a este rol. Se pueden actualizar cada vez que se cumplen los logros o al finalizar una transición de rol.
 
 ## Fuentes principales 
 Contactos o fuentes de información recomendada para una ejecución mejor del rol.
@@ -30,4 +30,4 @@ Dinámico/Controlado (Nota: Cuando se vuelve línea base se remueve este apartad
 ### Responsable:
 * Joaquín Herrera
 ### Estado:
-Dinámico
+Controlado
