@@ -26,6 +26,5 @@ Notas referentes a lo que no se pudo apegar por periodo o de pertinencia para el
 Dinámico/Controlado (Nota: Cuando se vuelve línea base se remueve este apartado.)
 
 ***
-***
 ### Responsable:
 * Joaquín Herrera
