@@ -45,5 +45,3 @@ Al iniciar un proyecto se deben de considerar los posibles ciclos de vida y sele
 ### Responsable: 
 * Bernardo Laing
 * Pablo Prado
-### Estado: 
-Controlado
