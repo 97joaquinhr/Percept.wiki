@@ -34,5 +34,3 @@ Llevar a cabo las medidas correctivas necesarias para que se pueda alcanzar el n
 ## Dueño del proceso
 * Huitz Bolaños
 * Maritza Rosales
-### Estado:
-Controlado
