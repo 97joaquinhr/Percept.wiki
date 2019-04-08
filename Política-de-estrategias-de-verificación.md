@@ -3,9 +3,9 @@ Que el departamento sea capaz de generar las estrategias pertinentes para evalua
 ***
 
 ## Contenido
-Cada producto de trabajo del cual se desee verificar, deberá ser asociado a un tipo de estrategia que se adecue a lo definición del producto o tipo del producto. Si el producto no satisface ninguna de las estrategias existentes deberá de establecerse una nueva clasificación que busque englobar items similares estos se registrarán en un apartado de estrategias definas de la **forma**: 
+Cada producto de trabajo del cual se desee verificar, deberá ser asociado a un tipo de estrategia que se adecue a lo definición del producto o tipo del producto. Si el producto no satisface ninguna de las estrategias existentes deberá de establecerse una nueva clasificación que busque englobar ítems similares estos se registrarán en un apartado de estrategias definas de la **forma**: 
 
-**< estrategia >: < tipos de items (lista) >** 
+**< estrategia >: < tipos de ítems (lista) >** 
 
 En caso de ser de **departamento**, anexarla en el apartado **al final de esta sección**. 
 
@@ -18,7 +18,7 @@ La definición de una estrategia conlleva la base o referencia frente a la cual 
 * El producto era el esperado.
 * Cumple con lo mínimo definido para ser considerado como hecho.
 
-Se deberá definir un criterio de aceptabilidad respecto a cada estrategia. (Porcentajes por ejemplo). Además del ambiente donde este se realizará (instalaciones del cliente, instalaciones Percept , etc) junto con la cantidad de individuos necesarios y las bases o pre-requisitos que se necesitan para ejecutarse. 
+Se deberá definir un criterio de aceptabilidad respecto a cada estrategia (porcentajes por ejemplo). Además del ambiente donde este se realizará (instalaciones del cliente, instalaciones Percept , etc) junto con la cantidad de individuos necesarios y las bases o pre-requisitos que se necesitan para ejecutarse. 
 
 Finalmente, se declarará por medio de qué tipo de reporte (excel, plantilla o documento) se plasmarán los resultados de la ejecución de las estrategias.
 
@@ -30,4 +30,4 @@ Finalmente, se declarará por medio de qué tipo de reporte (excel, plantilla o 
 ### Responsable: 
 * Manuel García
 ### Estado: 
-Dinámico
+Controlado
