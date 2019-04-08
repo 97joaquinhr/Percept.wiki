@@ -19,6 +19,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 # Información General
 1. [Misión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI/fb5b3b184441b40eeb2959afd492c1fee5670577)
 2. [Visión](https://github.com/97joaquinhr/Percept/wiki/%22Percept%22-Departamento-de-TI/fb5b3b184441b40eeb2959afd492c1fee5670577)
+3. [Un miembro Percept](https://github.com/97joaquinhr/Percept/wiki/Un-miembro-Percept/7c0379a7765731218218e5e53c830da93365830f)
 ***
 
 # Roles
