@@ -7,6 +7,6 @@ Definir y compartir la forma de trabajo del departamento a través de los proces
 ***
 
 ### Responsable: 
-Manuel García
+* Manuel García
 ### Estado: 
-Dinámico
+Controlado
