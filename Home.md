@@ -69,7 +69,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 ***
 
 # Formatos
-1. [De procesos](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso/843d7dfdd32d0f76ff400d496ccd0451333ac575)
+1. [De procesos](https://github.com/97joaquinhr/Percept/wiki/Formato-de-proceso/2a735a1d2fc6d9974b1c17d595959fd9d87f20cf)
 2. [De página de Wiki](https://github.com/97joaquinhr/Percept/wiki/Formato-página-Wiki/c94af6544d2a6404c14d3add27f60815782e9d4f)
 ***
 
