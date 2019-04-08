@@ -14,7 +14,7 @@ Describir las características que un miembro del departamento Percept debe tene
 * Se compromete a dar lo mejor de sí 
 * No lo da miedo el trabajo 
 * Confía en sus compañeros
-* No teme a tomar decisiones
+* No teme tomar decisiones
 * Tolera la incertidumbre
 * Se compromete con su desarrollo
 * Pone sus habilidades a disposición de los demás
