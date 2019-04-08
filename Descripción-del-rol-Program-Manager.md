@@ -46,7 +46,7 @@ Es de suma importancia que el encargado del rol no olvide la relevancia del depa
 Contactos o fuentes de información recomendada para una ejecución mejor del rol.
 1. PMBOK
 1. CMMI for development
-1. Reinventing organizations, Frederic Laloux.
+1. Reinventing organizations, Frederic Laloux
 1. Los cinco anillos
 1. Capítulo uno de Software Engineering Best Practices
 1. Ética para la empresa, Fernando Savater
@@ -75,5 +75,3 @@ Algo útil para uno, no lo es necesariamente útil para todos.
 * Manuel García
 * Bernardo Laing
 * Francisco Palacios
-### Estado:
-Controlado
