@@ -66,6 +66,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 7. [Herramientas de trabajo](https://github.com/97joaquinhr/Percept/wiki/Guía-de-herramientas-de-trabajo/7706edb0d8db0b56bb1866c9d332e8a7995b48fe)
 8. [Daily meeting](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-daily-meeting/69fec21cc5470160db89198b85108fdb88e295da)
 9. [Diseño de interfaces](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-dise%C3%B1o-de-interfaces)
+10. [Ciclos de vida de proyectos](https://github.com/97joaquinhr/Percept/wiki/Guía-de-ciclos-de-vida-de-proyectos/e78e73d67811d6e503dd95fe4e0d6b093770331d)
 ***
 
 # Formatos
