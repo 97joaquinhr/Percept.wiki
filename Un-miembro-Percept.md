@@ -2,7 +2,7 @@
 Describir las características que un miembro del departamento Percept debe tener. 
 ***
 
-## Un miembro Percept:
+## Un miembro Percept
 * Escucha y apoya a sus compañeros
 * Se preocupa por el trabajo de todos
 * Es empático
