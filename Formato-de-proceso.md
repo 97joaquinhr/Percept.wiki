@@ -42,5 +42,3 @@ Dinámico/Controlado (Nota: Cuando se vuelve **línea base** se remueve este apa
 ***
 ### Responsable:
 * Manuel García
-### Estado:
-Línea Base
