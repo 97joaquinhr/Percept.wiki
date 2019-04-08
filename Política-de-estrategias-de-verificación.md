@@ -25,6 +25,15 @@ Finalmente, se declarará por medio de qué tipo de reporte (excel, plantilla o 
 ### Estrategias definidas:
 
 
+
+### Ejecución de verificaciones
+
+Todos los elementos que hayan sido considerados para verificación deben de haber acatarse a la esta política previamente.
+
+Partiendo de lo anterior, la ejecución de una verificación se realizará conforme a la estrategia lo defina. Paso por paso se deberán de checar los criterios explícitos contra sus criterios de aceptabilidad y se registrará en medio de reporte definido.
+
+Al finalizar se le debe comunicar al responsable o dueño del productos de trabajo.
+
 ***
 
 ### Responsable: 
