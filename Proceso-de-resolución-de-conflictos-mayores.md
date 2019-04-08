@@ -31,6 +31,3 @@ Resolver aquellos conflictos mayores que se presenten en el departamento con el 
 ***
 ## Dueño del proceso
 * Manuel García Huerta.
-
-### Estado: 
-Controlado
