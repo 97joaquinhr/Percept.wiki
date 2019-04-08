@@ -49,6 +49,4 @@ Estandarizar la creación de procesos.
 ## Dueño del Proceso
 
 * Joaquín Herrera Ramos
-### Estado: 
-Línea base
 
