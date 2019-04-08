@@ -12,10 +12,6 @@ Evaluar las habilidades de los miembros de los equipos regularmente para tener m
 * Los miembros de cada equipo deberán auto-evaluarse en las habilidades definidas en el [formato de habilidades](https://docs.google.com/spreadsheets/d/1YmMtIFXS2zCdErdDL-sUiOcjjBHs9idw-8BRSjl4uao/edit?usp=sharing). En este formato, las habilidades definidas por el equipo deberán ser llenadas según las habilidades actuales con las que el miembro cuenta, mientras que las competencias serán llenadas de acuerdo a las competencias esperadas.
 * El seguimiento se hará en las presentaciones de estado, éstas ayudarán a monitorear semanalmente el desarrollo de habilidades del equipo.
 
-**Métrica**
-
-* Cada equipo debe de definir la escala con la que se evaluarán las habilidades.
-
 **Periodicidad**
 
 * La autoevaluación deberá llevarse a cabo en periodos no mayores a una semana.
