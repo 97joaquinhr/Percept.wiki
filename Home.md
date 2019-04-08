@@ -61,7 +61,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 2. [Métricas](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-m%C3%A9tricas/144e4b9a9254cdf9a2bc3d9adc7bb22394bb1623)
 3. [Gestión de cambios](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-gesti%C3%B3n-de-cambios-a-requisitos/420b459409d24437303870b708bddb08e0640389)
 4. [Inspección de Código](https://github.com/97joaquinhr/Percept/wiki/Guía-de-inspección-de-código/282632610150ee82e2400da490a2080a1c498090)
-5. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/1c4f9c68eaec22f17f628566e4156b987ac6702d)
+5. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/d178408fe7218f397bff6e9f77a06420a6fb393d)
 6. [Pláticas 1 a 1](https://github.com/97joaquinhr/Percept/wiki/Guía-de-pláticas-1-a-1/593347b38ee9ac1f18101bfa7716cc26520ebc78)
 7. [Herramientas de trabajo](https://github.com/97joaquinhr/Percept/wiki/Guía-de-herramientas-de-trabajo/7706edb0d8db0b56bb1866c9d332e8a7995b48fe)
 8. [Daily meeting](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-daily-meeting/69fec21cc5470160db89198b85108fdb88e295da)
