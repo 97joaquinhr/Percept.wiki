@@ -42,6 +42,6 @@ _Son productos utilizados por el departamento para dar soporte en el desarrollo 
 
 ## Conclusión 
 Los elementos seleccionados como elementos de configuración serán revisados por el Configuration Control Board (CCB). 
-
+***
 ### **Responsable:** 
 * Configuration Control Board (CCB)
