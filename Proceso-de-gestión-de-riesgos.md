@@ -7,7 +7,7 @@ Clasificación de riesgos en el proyecto, así como identificar, clasificar, mit
 
 ## Entrada del proceso
 
-* Haber identificado riesgos
+* Lista de riesgos identificados
 ***
 ## Procedimiento
 
@@ -19,28 +19,28 @@ Clasificación de riesgos en el proyecto, así como identificar, clasificar, mit
 | 3. | Asignar un ID de reconocimiento al riesgo.   | RSKM |
 | 4. | Describir de forma clara el riesgo.   | RSKM |
 | 5. | Describir claramente las posibles consecuencias.   | RSKM |
-| 6. | Estimar la probabilidad de que el riego suceda, dicha escala se encontrara en el rango de 1 a 5, siendo 1 poco probable y 5 muy probable. Tomando como referencia los sigunetes valores  <ul><li>0% a 20% de Probabilida = 1</li><li>21% a 40% de Probabilida = 2</li><li>41% a 60% de Probabilida = 3</li><li>61% a 80% de Probabilida = 4</li><li>81% a 100% de Probabilida = 5</li></ul>   | RSKM |
-| 7. | Estimar el nivel de impacto que puede traer el riesgo al proyecto, este es acordado por el responsable de la categoría del riesgo.   | RSKM |
+| 6. | Estimar la probabilidad de que el riesgo suceda, dicha escala se encontrará en el rango de 1 a 5, siendo 1 poco probable y 5 muy probable. Tomando como referencia los siguientes valores  <ul><li>0% a 20% de Probabilidad = 1</li><li>21% a 40% de Probabilidad = 2</li><li>41% a 60% de Probabilidad = 3</li><li>61% a 80% de Probabilidad = 4</li><li>81% a 100% de Probabilidad = 5</li></ul>   | RSKM |
+| 7. | Estimar el nivel de impacto que puede traer el riesgo al proyecto, éste es acordado por el responsable de la categoría del riesgo.   | RSKM |
 | 8. | Calcular la magnitud del riesgo basándose en la siguiente tabla: ![Tabla de Urgencia](https://drive.google.com/uc?export=view&id=1Gk-4uMueW6MgEcZtG0V0Yj3xOcdxnnR6) | RSKM |
 | 9. | A partir de la magnitud generar un plan, tomando como referencia la información en la siguiente tabla: <br>   ![tabla de Planes](https://drive.google.com/uc?export=view&id=1q7a9b1R1gQ-Y6pKXz2j7khuocxSgGst6) <br>  <ul align="left"><li><u>Plan de mitigación:</u> acciones a seguir para reducir la probabilidad del riesgo.</li> <li><u>Plan de contingencia:</u> acciones a seguir en dado caso que el riesgo esté sucediendo. </li> <li><u>Aceptar el riesgo:</u> el riesgo es mínimo y no se requiere mitigar o contener.</li></ul>  | RSKM |
-|10.|Registrar el nivel de urgencia del riesgo en el último analisis realizado. Si es un riesgo nuevo, el nivel anterior es "NA"|RSKM|
-| 11.|  Realizar `sticky notes` de los riesgos que requieran de un Plan de mitigación y de contingencia, y de aquellos que se consideren necesarios tener en mente hasta su fecha de reconsideración    | RSKM, PP |
+|10.|Registrar el nivel de urgencia del riesgo en el último análisis realizado. Si es un riesgo nuevo, el nivel anterior es "NA"|RSKM|
+| 11.|  Realizar `sticky notes` de los riesgos que requieran de un plan de mitigación y de contingencia, y de aquellos que se consideren necesarios tener en mente hasta su fecha de reconsideración    | RSKM, PP |
 | 12. | Proponer fecha de reconsideración y registrar un recordatorio en Google calendar. (Esto debería llevarse a cabo a media iteración ). | RSKM, PP |
 
-* <i>NOTA: un `sticky note` es una pequeña hoja de papel autoadhesivo en la cual se escribirá el nombre del riesgo y su fecha de reconsideración, así como su nivel de urgencia actual, dicha nota se recomienda colocarla en un lugar visible para todo el equipo, como el tablero de trabajo </i>
+* <i>NOTA: un `sticky note` es una pequeña hoja de papel autoadhesivo en la cuál se escribirá el nombre del riesgo y su fecha de reconsideración, así como su nivel de urgencia actual, dicha nota se recomienda colocarla en un lugar visible para todo el equipo, como el tablero de trabajo </i>
 
 ***
 ## Salida
-* Planes de Mitigacion y/o Planes de Contingencia (de ser necesarios) para cada uno de los proyectos
+* Planes de Mitigación y/o Planes de Contingencia (de ser necesarios) para los riesgos identificados
 * Análisis y documento actualizado de gestión de riesgos en las siguientes tablas:
-  * [Nefrovida](https://docs.google.com/spreadsheets/d/1q_hCYySZpdSj_rmADB4qUV5QeTNFZ-oFpvRXJpR9Fa8/edit?usp=sharing).
-  * [Prolimp](https://docs.google.com/spreadsheets/d/1GkCGJsPN9X8rVovEyUPKDNsS90-I_G-qrwtQcVCVH6o/edit?usp=sharing).
+  * [Percept-ABS](https://docs.google.com/spreadsheets/d/1q_hCYySZpdSj_rmADB4qUV5QeTNFZ-oFpvRXJpR9Fa8/edit?usp=sharing).
+  * [Percept-OPS](https://docs.google.com/spreadsheets/d/1GkCGJsPN9X8rVovEyUPKDNsS90-I_G-qrwtQcVCVH6o/edit?usp=sharing).
 ***
 ## Auditoría
 * Líderes de equipo.
 ***
 ## Dueño del proceso
-* Angel Peña
+* Ángel Peña
 * Enrique Posada
 
 ### Estado:
