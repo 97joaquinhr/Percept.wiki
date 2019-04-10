@@ -13,6 +13,8 @@ Ejemplos de elementos a validar son:
 * Interfaces de usuario (Operación)
 * Manuales de usuario (Entrenamiento)
 * Manuales de arquitectura (Mantenimiento)
+
+Para la validación de los documentos, visite la [guía de validación](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-validaci%C3%B3n/aac9bf8de24112f62310b055ef4d81a44a2c3034)
 ***
 
 ### Responsable
