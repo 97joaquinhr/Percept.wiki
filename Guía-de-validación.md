@@ -3,7 +3,7 @@ Que el departamento sea capaz de generar y aplicar métodos para la llevar a cab
 ***
 
 ## Contenido
-Cada vez que un (producto de trabajo a validar)[] sea actualizado se deberá de llevar a cabo una validación.
+Cada vez que un [producto de trabajo a validar](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-identificaci%C3%B3n-de-productos-de-trabajo-a-validar/2e027a001cbc974a46fc6cabc8f8d5da69baa06f) sea actualizado se deberá de llevar a cabo una validación.
 
 Para realizar la validación se deberá determinar el método, el entorno de validación y los criterios dependiendo el producto a validar.
 
