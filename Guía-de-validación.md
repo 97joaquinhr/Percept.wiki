@@ -23,7 +23,7 @@ Para una el user acceptance test de una historia implementada es necesario tener
 
 ### Criterios 
 
-Para finalizar la validación de uno o varios elementos se deberá llevar una minuta de validación, se sugiere basarse en el siguiente formato: [Minuta de validación](). En caso de requerir más campos se pueden añadir, pero siempre manteniendo como base:
+Para finalizar la validación de uno o varios elementos se deberá llevar una minuta de validación, se sugiere basarse en el siguiente formato: [Minuta de validación](https://drive.google.com/open?id=1bJQRmCMlr8jL702r6jne5P7YgmxxLa7BQRjOM68i75k). En caso de requerir más campos se pueden añadir, pero siempre manteniendo como base:
 * ID
 * Nombre
 * Defectos
