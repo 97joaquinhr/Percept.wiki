@@ -3,9 +3,9 @@ Aquí podrás encontrar información acerca del departamento como la misión y v
 
 Este es un espacio en construcción, iremos agregando documentos relevantes conforme avance nuestro Semestre I.
 ### Wikis de los equipos de Trabajo
-[Prolimp](https://github.com/97joaquinhr/Prolimp/wiki).
+[Percept-OPS](https://github.com/97joaquinhr/Prolimp/wiki).
 
-[NefroVida](https://github.com/linocontreras/nefrovida/wiki).
+[Percept-ABC](https://github.com/linocontreras/nefrovida/wiki).
 
 ***
 
