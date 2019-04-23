@@ -45,19 +45,18 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 6. [Creación de procesos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n-de-procesos/691211434e7e6851f29730ed5d7b94f2e66a81c2)
 7. [Presentaciones](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-presentaciones/c5a9d0dffcd31472c16dc779bde38fe3cee04472)
 8. [Selección de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-selecci%C3%B3n-de-proyectos/b7005f5449908b9e0bd1145b64452ec85332bb88)
-9. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/d178408fe7218f397bff6e9f77a06420a6fb393d)
-10. [Auditorías](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-auditorías/8ad002c64e1722b7f2a91fbef03c0c16ab84bf01)
-11. [Creación de WBS](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-creación-de-WBS)
-12. [Plan de iteración](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-plan-de-iteraci%C3%B3n)
-13. [Recuperación de versiones de páginas Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-recuperaci%C3%B3n-de-versiones-p%C3%A1ginas-Wiki)
-14. [Creación, ejecución y cierre de medidas correctivas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n,-ejecuci%C3%B3n-y-cierre-de-medidas-correctivas)
-15. [Planeación de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-planeación-de-proyectos)
-16. [Evaluación de áreas de CMMI (SCAMPI)](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-evaluación-de-áreas-de-CMMI-(SCAMPI)/869ea050d90dc7a24c596082a77d3f09085c32b6)
-17. [Verificación de elementos de trabajo Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Drive/0b2539692614030628cf1fd25b8189b8121728a9)
-18. [Control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive/3b341c95442eb4bc19195957fb24eb5e59c3a86a)
-19. [Verificación de elementos de trabajo Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Wiki/a52d106e153108faae48065249920fc556514549)
-20. [Control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki/b7459da1961a363869d11bfa979d50b3d2cdd2a8)
-1. [Gestión de riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gesti%C3%B3n-de-riesgos/8adc46f678980f7945f09ade9e66a73270308464)
+9. [Auditorías](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-auditorías/8ad002c64e1722b7f2a91fbef03c0c16ab84bf01)
+10. [Creación de WBS](https://github.com/97joaquinhr/Percept/wiki/Proceso-para-creación-de-WBS)
+11. [Plan de iteración](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-plan-de-iteraci%C3%B3n)
+12. [Recuperación de versiones de páginas Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-recuperaci%C3%B3n-de-versiones-p%C3%A1ginas-Wiki)
+13. [Creación, ejecución y cierre de medidas correctivas](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-creaci%C3%B3n,-ejecuci%C3%B3n-y-cierre-de-medidas-correctivas)
+14. [Planeación de proyectos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-planeación-de-proyectos)
+15. [Evaluación de áreas de CMMI (SCAMPI)](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-evaluación-de-áreas-de-CMMI-(SCAMPI)/869ea050d90dc7a24c596082a77d3f09085c32b6)
+16. [Verificación de elementos de trabajo Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Drive/0b2539692614030628cf1fd25b8189b8121728a9)
+17. [Control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive/3b341c95442eb4bc19195957fb24eb5e59c3a86a)
+18. [Verificación de elementos de trabajo Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Wiki/a52d106e153108faae48065249920fc556514549)
+19. [Control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki/b7459da1961a363869d11bfa979d50b3d2cdd2a8)
+20. [Gestión de riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gesti%C3%B3n-de-riesgos/8adc46f678980f7945f09ade9e66a73270308464)
 
 ***
 
@@ -74,6 +73,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 10. [Ciclos de vida de proyectos](https://github.com/97joaquinhr/Percept/wiki/Guía-de-ciclos-de-vida-de-proyectos/e78e73d67811d6e503dd95fe4e0d6b093770331d)
 11. [Identificación de productos a verificar](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-identificaci%C3%B3n-de-productos-de-trabajo-a-verificar/475a0acb00575cb2a3fb62e3f00f561b7566f9f1)
 12. [Mapa de procesos](https://github.com/97joaquinhr/Percept/wiki/Mapa-de-procesos/c9959446147408a7988560f007f3a8d6cc699fd5)
+13. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/d178408fe7218f397bff6e9f77a06420a6fb393d)
 ***
 
 # Formatos
