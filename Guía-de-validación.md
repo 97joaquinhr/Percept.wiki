@@ -1,5 +1,5 @@
 ## Objetivo
-Que el departamento sea capaz de generar y aplicar métodos para la llevar a cabo la validación de productos.
+Que el departamento sea capaz de generar y aplicar métodos para llevar a cabo la validación de productos.
 ***
 
 ## Contenido
