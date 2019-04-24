@@ -1,5 +1,5 @@
 ## Objetivo
-Objetivo del proceso
+Una vez recibida la evaluación del SCAMPI por parte de nuestro coaches se deben de hacer mejoras, este proceso estandariza esa corrección.
 ***
 ## Pre-requisitos
 * Retroalimentación y comentarios en el archivo de google sheets de Gap-analysis
