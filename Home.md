@@ -57,6 +57,8 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 18. [Verificación de elementos de trabajo Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-verificaci%C3%B3n-de-elementos-de-trabajo-Wiki/a52d106e153108faae48065249920fc556514549)
 19. [Control de cambios Wiki](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Wiki/b7459da1961a363869d11bfa979d50b3d2cdd2a8)
 20. [Gestión de riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gesti%C3%B3n-de-riesgos/8adc46f678980f7945f09ade9e66a73270308464)
+21. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos/5f4e99ad6bb13fa95abe32a349d68265298e50ef)
+22. [Validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos/26ba1e113c795cfecb90d96883500415f48d8838)
 
 ***
 
@@ -73,7 +75,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 10. [Ciclos de vida de proyectos](https://github.com/97joaquinhr/Percept/wiki/Guía-de-ciclos-de-vida-de-proyectos/e78e73d67811d6e503dd95fe4e0d6b093770331d)
 11. [Identificación de productos a verificar](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-identificaci%C3%B3n-de-productos-de-trabajo-a-verificar/475a0acb00575cb2a3fb62e3f00f561b7566f9f1)
 12. [Mapa de procesos](https://github.com/97joaquinhr/Percept/wiki/Mapa-de-procesos/c9959446147408a7988560f007f3a8d6cc699fd5)
-13. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/d178408fe7218f397bff6e9f77a06420a6fb393d)
+13. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/d178408fe7218f397bff6e9f77a06420a6fb393d)
 ***
 
 # Formatos
