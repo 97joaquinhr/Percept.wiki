@@ -1,6 +1,7 @@
 ## Objetivo
 Establecer pasos para una correcta gestión de cambios a requisitos, incluyendo la evaluación de los interesados, la aceptación o rechazo y la documentación de estos cambios.
 ***
+
 ## Pre-requisitos
 * Necesidad de cambio de requisitos
 ## Entrada
