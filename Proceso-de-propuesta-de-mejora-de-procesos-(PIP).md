@@ -1,11 +1,9 @@
 ## Objetivo
-Objetivo del proceso
+Facilitar
 ***
 ## Pre-requisitos
-* 
-## Entrada del proceso *(Obligatoria)*
-* Detonante del proceso 1
-* Detonante del proceso 2
+## Entrada del proceso
+* Proceso
 ***
 ## Procedimiento
 Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña la tarea), quién se encarga del paso y qué áreas de CMMI se involucran
@@ -19,21 +17,21 @@ Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña
 |4.|Enviar el proceso a CCB||
 ||No:||
 |2.|Crear un archivo PIP siguiendo la [guía de PIPS](#)||
-|3.|En un archivo .txt poner el ||                    
-
-Ejemplo: 
-
-| Paso |   Descripción   |Áreas involucradas |
-|------|:---------------:|-------------------|
-| 1    | Crear plantilla | CM                |
+|3.|En un archivo .txt poner el proceso con los cambios||
+|4.|Se envían ambos archivos al Dueño del proceso||
+```
+Notas:
+Un proceso se mejora cuando pasa algo de lo siguiente:
+1. Mejora el flujo de valor
+2. Se reduce el tiempo de los ciclos de información
+3. Se consigue aprendizaje continuo y experimentación
+```    
 ***
 ## Salida
-* Resultado esperado del proceso
-* Resultado esperado del proceso 2
-* Resultado esperado del proceso 3
+* Solicitud de mejora del proceso
 ***
 ## Auditoría
-* Joaquín Herrera
+* Joaquín Herrera - Encargado del área OPF
 * Bernardo Laing
 ***
 
