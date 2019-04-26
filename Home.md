@@ -30,7 +30,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 # Políticas
 1. [Identificación de elementos de configuración](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADticas-de-identificaci%C3%B3n-de-elementos-de-configuraci%C3%B3n/36b02da053416a22ad15d7e71519355afd89f0f2)
 2. [Toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Política-de-toma-de-decisiones/8bbe35dcfa6ade15dc1e73b4676d2b5a71615765)
-3. [Evaluación de habilidades de equipo](https://github.com/97joaquinhr/Percept/wiki/Política-de-evaluación-de-habilidades-de-equipo/a59ba1f744a4c0d62fb904153eb403e90a99591b)
+3. [Evaluación de habilidades de equipo](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-evaluaci%C3%B3n-de-habilidades-de-equipo/0a3e17e2863be69bda6c535ed6b703f4f728052c)
 4. [Manejo de datos](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-manejo-de-datos/5e1453e327290f7260247c69ea562f79763570d1)
 5. [Forma de trabajo](https://github.com/97joaquinhr/Percept/wiki/Política-de-forma-de-trabajo/135e3c113a868a972ccc0277d6b074f292e182f8)
 1. [Estrategias de verificación](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-estrategias-de-verificaci%C3%B3n/ea591e03003600d69dcd7c6e5084e6562b97e06f)
