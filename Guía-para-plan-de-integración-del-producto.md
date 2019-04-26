@@ -5,7 +5,7 @@ Establecer una guía que permita a los equipos de desarrollo preparar un plan pa
 ## Contenido
 La correcta integración del producto es fundamental para poder desarrollar productos funcionales que cumplan con las características establecidas. Para garantizar una correcta integración del producto es necesario tener un plan de cómo se hará. Este plan es adaptable a cada equipo de desarrollo y a continuación se listan los pasos tentativos a seguir para un plan de integración del producto completo.
 
-1. Identificar los componentes a integrar. (Ej. las aplicaciones de Django, las ramas de código, los manuales, documentación general que se entregará al cliente, etc.)
+1. Identificar los componentes a integrar. (Ej. los módulos del framework, las ramas de código, los manuales, documentación general que se entregará al cliente, etc.)
 2. Identificar qué tipo de verificaciones se necesitarán para poderse integrar (Ej. porcentaje de pruebas aprobadas, número de integrantes que necesitan verificar el código)
 3. Identificar posibles estrategias de integración (Ej. Automatización por medio de [webhooks](https://webhooks.pbworks.com/w/page/13385124/FrontPage) o scripts, de forma manual)
 4. Seleccionar la estrategia que más convenga de acuerdo al proyecto y al equipo de desarrollo.
