@@ -1,5 +1,5 @@
 ## Objetivo
-Facilitar
+Permitir el registro de sugerencias de una manera estructurada para mejorar su propio proceso
 ***
 ## Pre-requisitos
 ## Entrada del proceso
@@ -32,7 +32,7 @@ Un proceso se mejora cuando pasa algo de lo siguiente:
 ***
 ## Auditoría
 * Joaquín Herrera - Encargado del área OPF
-* Bernardo Laing
+* Bernardo Laing 
 ***
 
 ## Dueño del proceso
