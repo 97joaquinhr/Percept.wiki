@@ -7,7 +7,7 @@ La correcta integración del producto es fundamental para poder desarrollar prod
 
 1. Identificar los componentes a integrar. (Ej. las aplicaciones de Django, las ramas de código, los manuales, documentación general que se entregará al cliente, etc.)
 2. Identificar qué tipo de verificaciones se necesitarán para poderse integrar (Ej. porcentaje de pruebas aprobadas, número de integrantes que necesitan verificar el código)
-3. Identificar posibles estrategias de integración (Ej. Automatización por medio de webhooks o scripts, de forma manual)
+3. Identificar posibles estrategias de integración (Ej. Automatización por medio de [webhooks](https://webhooks.pbworks.com/w/page/13385124/FrontPage) o scripts, de forma manual)
 4. Seleccionar la estrategia que más convenga de acuerdo al proyecto y al equipo de desarrollo.
 5. De acuerdo a la estrategia, definir el ambiente de integración, si se escogió automatización con Webhooks en este paso se define el webhook. Si fue un script, se determina en dónde se guardará, en qué lenguaje, etc. Para una integración manual se establece al último responsable y criterios o procesos que deben suceder para integrar (Ej. Solicitud formal por parte del equipo de desarrollo, fecha de transición definida, etc.)
 6. Desarrollar el ambiente de integración. (Ej. Contratar el webhook o desarrollar el script. En caso de que el desarrollo del ambiente de integración se considere imposible hacer en este momento por falta de conocimiento de tecnología o cualquier otro caso, establecer un plan para cómo lograr el desarrollo completo del ambiente.)
