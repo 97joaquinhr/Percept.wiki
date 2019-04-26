@@ -5,7 +5,7 @@ Evaluar las habilidades de los miembros de los equipos regularmente para tener m
 ## Contenido
 **Definición de habilidades**
 
-* Cada equipo deberá definir una meta SMART por habilidad. Cuando todos los miembros del equipo consigan el nivel deseado, se evaluará si es necesario dejar de monitorearlo o si se quiere establecer una nueva meta SMART.
+* Cada miembro del equipo deberá definir una meta SMART por habilidad, especificando el nivel que desea alcanzar. Cuando logre cumplir el nivel deseado, se evaluará si es necesario dejar de monitorearlo o si se quiere establecer una nueva meta SMART.
 
 **Evaluación de habilidades**
 
