@@ -29,4 +29,4 @@ Una vez recibida la evaluación del SCAMPI por parte de nuestro coaches se deben
 * Bernardo Laing
 * Joaquín Herrera
 ### Estado:
-Dinámico
+Controlado
