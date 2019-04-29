@@ -1,12 +1,12 @@
 
 ## Objetivo
-El objetivo de esta guía es identificar los diferentes productos de trabajo que son sujetos a validación, esto con el fin de comprobar que cubran las necesidades de los interesados. 
+El objetivo de esta política es identificar los diferentes productos de trabajo que son sujetos a validación.
 
 ***
 ## Contenido
 Un producto de trabajo a validar se le considera a aquellos que contribuyen a la satisfacción de las necesidades del usuario final ya sea en las áreas de operación, mantenimiento, entrenamiento y soporte.
 
-Es necesario identificar claramente a cual de estas áreas pertenecen los elementos que serán llevados a validación.
+Es necesario identificar claramente a cuál de estas áreas pertenecen los elementos que serán llevados a validación.
 
 Ejemplos de elementos a validar son:
 * Requerimientos del sistema (Operación)
