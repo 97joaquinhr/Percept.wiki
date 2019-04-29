@@ -52,7 +52,7 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |5| **Si el cambio se realiza en una página** |CM|
 |6| Generar una solicitud de cambios: [Solicitud de Cambios](https://docs.google.com/document/d/1Xc3CNqXGMp04hPRmWGksu9Fw1Af_HOaSJi6n3WSp2O8/edit#). La solicitud tiene que ser enviada tanto al responsable como a un miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)). El cambio tiene que ser verificado por 1 miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)) y el responsable de la página a cambiar.|CM|
 |7| Agregar el documento de la solicitud a la carpeta de [Solicitudes de Cambios](https://drive.google.com/drive/u/1/folders/12iyUuqkpftA9V2Jf6-P15oZelIbzjQ6H).|CM|
-|8|Nombrar el documento de la siguiente manera: **Nombre de solicitud (PIP/Solicitud) y número**_**Fecha (DD/MM/YYYY)**_**Documento/Guía/Proceso a cambiar**|CM|
+|8|Nombrar el documento de la siguiente manera: **Nombre de solicitud (PIP/Solicitud) y número** _ **Fecha (DD/MM/YYYY)**  _**Documento/Guía/Proceso a cambiar**|CM|
 |Ejemplo:|**PIP16_29/04/2019_Proceso de control de cambios Wiki**|CM|
 |9| Mandar el enlace al documento al responsable del documento a cambiar y al miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)). El responsable y el miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)) seleccionado  estará anotado hasta el final de la página.|CM|
 |10|**Si la solicitud es aprobada pasar al paso 10.**|CM|
