@@ -10,22 +10,24 @@ Para realizar la validación se deberá determinar el método, el entorno de val
 
 ### Métodos de validación
 Los métodos de validación usados por el departamento son las siguientes:
-* Demostración de prototipos: Para funcionalidades del sistema en fases de análisis y diseño. (Interfaces, wireframe)
-* Documentación: En caso de manuales de arquitectura y usuario, 
-* User acceptance test: Para funcionalidades del sistema ya implementadas
+* Demostración de prototipos: Para funcionalidades del sistema en fases de análisis y diseño. Se realiza de forma virtual o en papel (Interfaces, wireframe)
+* Documentación: En caso de manuales de arquitectura y usuario. Se realiza una revisión junto con el usuario final.
+* User acceptance test: Para funcionalidades del sistema ya implementadas. Se lleva a cabo una demostración con el usuario final
 
 Si ningún método existente es aplicable al producto deberá de establecerse una nueva a la lista.
 
 ### Entorno de validación
-La definición de entorno de validación debe especificar que elementos de hardware, software y datos son necesarias para llevarla a cabo, así como el espacio físico.
+La definición de entorno de validación debe especificar qué elementos de hardware, software y datos son necesarias para llevarla a cabo, así como el espacio físico.
 
-Para una el user acceptance test de una historia implementada es necesario tener un entorno de validación con las mismas características de producción
+Para la validación final de una historia implementada es necesario tener un entorno con las mismas características del de producción
 
 ### Criterios 
 
-Para finalizar la validación de uno o varios elementos se deberá llevar una minuta de validación, se sugiere basarse en el siguiente formato: [Minuta de validación](https://drive.google.com/open?id=1bJQRmCMlr8jL702r6jne5P7YgmxxLa7BQRjOM68i75k). En caso de requerir más campos se pueden añadir, pero siempre manteniendo como base:
-* ID
-* Nombre
+Para llevar a cabo la validación se deben establecer criterios de aceptación de acuerdo al producto, incluyendo casos de prueba y resultados esperados para estos.
+
+Para finalizar la validación de uno o varios elementos se deberá llevar una minuta de validación, se sugiere basarse en el siguiente formato: [Plantilla de Aceptación de requisitos](https://drive.google.com/open?id=1bJQRmCMlr8jL702r6jne5P7YgmxxLa7BQRjOM68i75k). En caso de requerir más campos se pueden añadir, manteniendo como base:
+* Requisito
+* Criterios de aceptación
 * Defectos
 * Firma
 
