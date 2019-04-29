@@ -6,8 +6,6 @@ El objetivo de esta política es identificar los diferentes productos de trabajo
 ## Contenido
 Un producto de trabajo a validar se le considera a aquellos que contribuyen a la satisfacción de las necesidades del usuario final ya sea en las áreas de operación, mantenimiento, entrenamiento y soporte.
 
-Es necesario identificar claramente a cuál de estas áreas pertenecen los elementos que serán llevados a validación.
-
 Ejemplos de elementos a validar son:
 * Requerimientos del sistema (Operación)
 * Interfaces de usuario (Operación)
