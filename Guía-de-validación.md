@@ -14,14 +14,16 @@ Los métodos de validación usados por el departamento son los siguientes:
 * Documentación: En caso de manuales de arquitectura y usuario. Se realiza una revisión junto con el usuario final.
 * User acceptance test: Para funcionalidades ya implementadas. Se lleva a cabo una demostración con el usuario final
 
-Si ningún método existente es aplicable al producto deberá de establecerse uno nuevo y agregarlo a la lista.
-<br><br>
+> _Si ningún método existente es aplicable al producto deberá de establecerse uno nuevo y agregarlo a la lista._
+
+<br>
 
 ### Entorno de validación
 La definición de entorno de validación debe especificar qué elementos de hardware, software y datos son necesarios para llevarla a cabo, así como el espacio físico.
 
 > _Para la validación final de una historia implementada es necesario llevarla a cabo en un entorno con las mismas características del de producción_
-<br><br>
+
+<br>
 
 ### Criterios de aceptación
 
