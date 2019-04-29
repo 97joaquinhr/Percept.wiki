@@ -14,7 +14,7 @@ Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña
 ||Si:||
 |2.|Realizar el cambio del proceso||
 |3.|Cambiar el estado del proceso a controlado||  
-|4.|Enviar el proceso a CCB||
+|4.|Seguir el [proceso de implementación de mejoras](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-implementaci%C3%B3n-de-mejoras)||
 ||No:||
 |2.|Crear un archivo PIP siguiendo la [guía de PIPS](#)||
 |3.|En un archivo .txt poner el proceso con los cambios||
