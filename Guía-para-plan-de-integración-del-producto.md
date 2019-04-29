@@ -16,20 +16,20 @@ La correcta integración del producto es fundamental para poder desarrollar prod
 <br>Ej. 
     * 90% de pruebas aprobadas
     * 5 integrantes necesitan verificar el código)
-3. Identificar posibles estrategias de integración 
+3. Identificar posibles estrategias de integración. 
 <br>Ej. 
     * Automatización por medio de [webhooks](https://webhooks.pbworks.com/w/page/13385124/FrontPage)
     * Scripts 
     * De forma manual
 4. Seleccionar la estrategia que más convenga de acuerdo al proyecto y al equipo de desarrollo.
 
-5. De acuerdo a la estrategia, definir el ambiente de integración, si se escogió automatización con Webhooks en este paso se define el webhook. Si fue un script, se determina en dónde se guardará, en qué lenguaje, etc. Para una integración manual se establece al último responsable y criterios o procesos que deben suceder para integrar 
+5. De acuerdo a la estrategia, definir el ambiente de integración, si se escogió automatización con Webhooks en este paso se define el webhook. Si fue un script, se determina en dónde se guardará, en qué lenguaje, etc. Para una integración manual se establece al último responsable y criterios o procesos que deben suceder para integrar. 
 <br> Ej. 
     * Solicitud formal por parte del equipo de desarrollo
-    * Fecha de transición definida, etc.)
+    * Fecha de transición definida, etc.
 6. Desarrollar el ambiente de integración. 
 <br>Ej. 
-    * Contratar el webhook o desarrollar el script. En caso de que el desarrollo del ambiente de integración se considere imposible hacer en este momento por falta de conocimiento de tecnología o cualquier otro caso, establecer un plan para cómo lograr el desarrollo completo del ambiente.)
+    * Contratar el webhook o desarrollar el script. En caso de que el desarrollo del ambiente de integración se considere imposible hacer en este momento por falta de conocimiento de tecnología o cualquier otro caso, establecer un plan para cómo lograr el desarrollo completo del ambiente.
 7. Establecer una fecha en la que se revisará la estrategia para determinar si sigue siendo la que más conviene.
 8. Establecer una fecha en la que se revisará el ambiente de integración para determinar si sigue siendo el adecuado.
 9. Documentar lo anterior, puede ser en la wiki de cada equipo de desarrollo o en un documento de Google Drive.
