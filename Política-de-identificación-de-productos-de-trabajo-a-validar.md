@@ -23,4 +23,4 @@ Para la validación de los documentos, visite la [guía de validación](https://
 * Oscar Lerma
 
 ### Estado:
-Dinámico
+Controlado
