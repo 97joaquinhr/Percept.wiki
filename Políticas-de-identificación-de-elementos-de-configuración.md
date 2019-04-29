@@ -45,6 +45,3 @@ Los elementos seleccionados como elementos de configuración serán revisados po
 ***
 ### **Responsable:** 
 * Configuration Control Board (CCB)
-
-## **Estado:**
-* Dinámico
