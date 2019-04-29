@@ -8,8 +8,9 @@ Este proceso tiene como objetivo: elegir las soluciones de componentes de produc
 ***
 ## Procedimiento
 Los siguientes pasos son sugeridos 
+
 | Pasos sugeridos |   Descripción   | Áreas involucradas |
-|------|:---------------:|--------------------|
+|-----------------|:---------------:|--------------------|
 |  1   | Listar las posibles soluciones | TS |
 |  2   | Establecer los criterios de decisión (costo, calendario, rendimiento y riesgo) y el responsable de tomarla | TS |
 |  3   | Analizar pros y cons de cada una de las posibles soluciones | TS |
