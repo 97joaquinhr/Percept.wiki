@@ -12,7 +12,7 @@ Para realizar la validación se deberá determinar el método, el entorno y los 
 Los métodos de validación usados por el departamento son los siguientes:
 * Demostración de prototipos: Para funcionalidades del sistema en fases de análisis y diseño. Se realiza de forma virtual o en papel (Interfaces, wireframe)
 * Documentación: En caso de manuales de arquitectura y usuario. Se realiza una revisión junto con el usuario final.
-* User acceptance test: Para funcionalidades del sistema ya implementadas. Se lleva a cabo una demostración con el usuario final
+* User acceptance test: Para funcionalidades ya implementadas. Se lleva a cabo una demostración con el usuario final
 
 Si ningún método existente es aplicable al producto deberá de establecerse uno nuevo y agregarlo a la lista.
 <br><br>
