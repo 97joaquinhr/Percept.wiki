@@ -52,18 +52,20 @@ El objetivo de está página es describir el proceso que se seguirá para cambia
 |5| **Si el cambio se realiza en una página** |CM|
 |6| Generar una solicitud de cambios: [Solicitud de Cambios](https://docs.google.com/document/d/1Xc3CNqXGMp04hPRmWGksu9Fw1Af_HOaSJi6n3WSp2O8/edit#). La solicitud tiene que ser enviada tanto al responsable como a un miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)). El cambio tiene que ser verificado por 1 miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)) y el responsable de la página a cambiar.|CM|
 |7| Agregar el documento de la solicitud a la carpeta de [Solicitudes de Cambios](https://drive.google.com/drive/u/1/folders/12iyUuqkpftA9V2Jf6-P15oZelIbzjQ6H).|CM|
-|8| Mandar el enlace al documento al responsable del documento a cambiar y al miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)). El responsable y el miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)) seleccionado  estará anotado hasta el final de la página.|CM|
-|9|**Si la solicitud es aprobada pasar al paso 10.**|CM|
-|10| Editar la página.|CM|
-|11| Se agregará en el cuadro de texto hasta abajo de la página (Edit message) un mensaje con el siguiente formato:|CM|
-|11.1| **[Categoría]:** Categoría del cambio que se realizó entre corchetes.|CM|
-|11.2| **(Aprobó):** Nombre y apellido de quien aprobó el cambio entre paréntesis. |CM|
-|11.3| **Descripción:** Descripción del cambio.|CM|
-|11.4| **{Tiempo total}:** Tiempo total en minutos que tomó en realizar el cambio.|CM|
-|11.5| **`*`Razón:`*`** Razón por la que se realizó el cambio.|CM|
-|11.6| **-Impacto:-** Impacto del cambio.|CM|
-|11.7|**Ejemplo:** [Mínimo] (Jorge Niño) Se agregaron descripciones. {1 min} * Para que sea más fácil entender el documento. * - Solo este documento. -|CM|
-|12| Se guardarán los cambios (Save Page).||
+|8|Nombrar el documento de la siguiente manera: **Nombre de solicitud (PIP/Solicitud) y número**_**Fecha (DD/MM/YYYY)**_**Documento/Guía/Proceso a cambiar**|CM|
+|Ejemplo:|**PIP16_29/04/2019_Proceso de control de cambios Wiki**|CM|
+|9| Mandar el enlace al documento al responsable del documento a cambiar y al miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)). El responsable y el miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)) seleccionado  estará anotado hasta el final de la página.|CM|
+|10|**Si la solicitud es aprobada pasar al paso 10.**|CM|
+|11| Editar la página.|CM|
+|12| Se agregará en el cuadro de texto hasta abajo de la página (Edit message) un mensaje con el siguiente formato:|CM|
+|12.1| **[Categoría]:** Categoría del cambio que se realizó entre corchetes.|CM|
+|12.2| **(Aprobó):** Nombre y apellido de quien aprobó el cambio entre paréntesis. |CM|
+|12.3| **Descripción:** Descripción del cambio.|CM|
+|12.4| **{Tiempo total}:** Tiempo total en minutos que tomó en realizar el cambio.|CM|
+|12.5| **`*`Razón:`*`** Razón por la que se realizó el cambio.|CM|
+|12.6| **-Impacto:-** Impacto del cambio.|CM|
+|12.7|**Ejemplo:** [Mínimo] (Jorge Niño) Se agregaron descripciones. {1 min} * Para que sea más fácil entender el documento. * - Solo este documento. -|CM|
+|13| Se guardarán los cambios (Save Page).||
 ***
 
 ## Salida
