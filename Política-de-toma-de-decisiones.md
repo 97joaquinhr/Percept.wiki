@@ -18,6 +18,4 @@ Los individuos que conforman el departamento deberán velar por el mismo, sin ol
 ***
 ### Responsable:
 * Manuel García
-
-
-
+* Alejandro Ochoa
