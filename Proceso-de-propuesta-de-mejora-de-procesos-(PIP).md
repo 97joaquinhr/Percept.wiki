@@ -12,13 +12,14 @@ Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña
 |------|:---------------:|--------------------|
 |1.|¿Eres dueño del proceso?||
 ||Si:||
-|2.|Realizar el cambio del proceso||
-|3.|Cambiar el estado del proceso a controlado||  
-|4.|Seguir el [proceso de implementación de mejoras](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-implementaci%C3%B3n-de-mejoras)||
+|a.|Realizar el cambio del proceso||
+|b.|Cambiar el estado del proceso a controlado||
 ||No:||
-|2.|Crear un archivo PIP siguiendo la [guía de PIPS](#)||
-|3.|En un archivo .txt poner el proceso con los cambios||
-|4.|Se envían ambos archivos al Dueño del proceso||
+|a.|Crear un archivo PIP siguiendo la [guía de PIPS](#)||
+|b.|En un archivo .txt poner el proceso con los cambios||
+|c.|Se envían ambos archivos al Dueño del proceso||
+|-|---------|-|
+|2.|Seguir el [proceso de implementación de mejoras](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-implementaci%C3%B3n-de-mejoras)||
 ```
 Notas:
 Un proceso se mejora cuando pasa algo de lo siguiente:
