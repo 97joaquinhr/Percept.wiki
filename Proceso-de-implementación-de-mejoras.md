@@ -30,4 +30,4 @@ Una vez que un cambio haya sido aprobado para un proceso, la implementación del
 * Joaquín Herrera
 * Bernardo Laing
 ### Estado:
-Dinámico
+Controlado
