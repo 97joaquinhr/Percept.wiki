@@ -11,7 +11,7 @@ Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
 |1.|¿Eres dueño del proceso?||
-||Si:||
+||Sí:||
 |a.|Realizar el cambio del proceso||
 |b.|Cambiar el estado del proceso a controlado||
 ||No:||
