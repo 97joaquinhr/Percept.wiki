@@ -1,8 +1,8 @@
 ## Objetivo
-Una vez recibida la evaluación del SCAMPI por parte de nuestro coaches se deben de hacer mejoras, este proceso estandariza esa corrección.
+Una vez recibida la evaluación del SCAMPI por parte de nuestros coaches se deben de hacer mejoras, este proceso estandariza esa corrección.
 ***
 ## Pre-requisitos
-* Retroalimentación y comentarios en el archivo de google sheets de Gap-analysis
+* Retroalimentación y comentarios en el archivo de Google Sheets de Gap-analysis
 ## Entrada del proceso
 * Notificación de finalización de la evaluación por parte del encargado del SCAMPI
 ***
@@ -22,7 +22,7 @@ Una vez recibida la evaluación del SCAMPI por parte de nuestro coaches se deben
 * PIPs (opcional)
 ***
 ## Auditoría
-* OPF
+* Organizational Process Focus (OPF)
 ***
 
 ## Dueño del proceso
