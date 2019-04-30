@@ -60,6 +60,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 21. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos/5f4e99ad6bb13fa95abe32a349d68265298e50ef)
 22. [Validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos/26ba1e113c795cfecb90d96883500415f48d8838)
 23. [Corrección después de evaluación SCAMPI](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-corrección-después-de-evaluación-SCAMPI/c08c97d2a12e19417eecd549ee1c3571db76099d)
+24. [Implementación de mejoras](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-implementación-de-mejoras/9d9083f678e733798be58ec4b94e441534acfffe)
 
 ***
 
