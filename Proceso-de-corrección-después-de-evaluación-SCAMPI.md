@@ -28,5 +28,3 @@ Una vez recibida la evaluación del SCAMPI por parte de nuestros coaches se debe
 ## Dueño del proceso
 * Bernardo Laing
 * Joaquín Herrera
-### Estado:
-Controlado
