@@ -3,7 +3,6 @@ Que cualquier equipo de trabajo conozca la manera en la que debe de comunicarse 
 ***
 
 ## Contenido
-### Propósito
 El Plan de Involucramiento de Stakeholder incluye los procesos para identificar las personas, grupos y organizaciones que pueden afectar o ser afectados por el proyecto, analiza las expectativas del Stakeholder y su impacto en el proyecto. Las partes involucradas deben ser consideradas en actividades como: <br/>
 * Planificación<br/>
 * Decisiones<br/>
@@ -45,6 +44,8 @@ Para esto se puede llenar la [Tabla de grupos interesados en el proyecto](https:
 
 ### Involucramiento de las partes interesadas
 * Se recomienda llenar la [Tabla de involucramiento de interesados](https://docs.google.com/document/d/1f2-G1WPajTPxid-KvFE4cURccQUsz9J4rps9murtXG8/edit?usp=sharing)
+
+***
 
 ### Responsable: 
 * Jorge Niño
