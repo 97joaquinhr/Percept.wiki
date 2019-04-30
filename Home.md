@@ -59,6 +59,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 20. [Gestión de riesgos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-gesti%C3%B3n-de-riesgos/8adc46f678980f7945f09ade9e66a73270308464)
 21. [Obtención de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-obtenci%C3%B3n-de-requisitos/5f4e99ad6bb13fa95abe32a349d68265298e50ef)
 22. [Validación y aprobación de requisitos](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-validaci%C3%B3n-y-aprobaci%C3%B3n-de-requisitos/26ba1e113c795cfecb90d96883500415f48d8838)
+23. [Corrección después de evaluación SCAMPI](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-corrección-después-de-evaluación-SCAMPI/c08c97d2a12e19417eecd549ee1c3571db76099d)
 
 ***
 
