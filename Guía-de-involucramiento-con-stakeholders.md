@@ -30,7 +30,3 @@ Establecer acuerdos en cuestiones de trabajo y recursos.<br/>
 * Jorge Niño
 ### Estado: 
 Dinámico
-***
-***
-### Responsable:
-* Jorge Niño
