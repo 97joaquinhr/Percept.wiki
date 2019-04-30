@@ -18,4 +18,4 @@ En productos de software, es común que los componentes a integrar sea el códig
 * Francisco Palacios
 
 ### Estado
-Dinámico
+Controlado
