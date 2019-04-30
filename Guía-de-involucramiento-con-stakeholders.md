@@ -50,4 +50,4 @@ Para esto se puede llenar la [Tabla de grupos interesados en el proyecto](https:
 ### Responsable: 
 * Jorge Niño
 ### Estado: 
-Dinámico
+Controlado
