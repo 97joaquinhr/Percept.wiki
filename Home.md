@@ -78,6 +78,7 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 11. [Identificación de productos a verificar](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-identificaci%C3%B3n-de-productos-de-trabajo-a-verificar/475a0acb00575cb2a3fb62e3f00f561b7566f9f1)
 12. [Mapa de procesos](https://github.com/97joaquinhr/Percept/wiki/Mapa-de-procesos)
 13. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/d178408fe7218f397bff6e9f77a06420a6fb393d)
+14. [Tabla de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-tabla-de-control-de-cambios-Drive)
 ***
 
 # Formatos
