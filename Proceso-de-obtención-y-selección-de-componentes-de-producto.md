@@ -31,4 +31,4 @@ Este proceso tiene como objetivo: elegir las soluciones de componentes de produc
 * Alberto Martín
 * Lino Contreras
 ### Estado:
-Dinámico
+Controlado
