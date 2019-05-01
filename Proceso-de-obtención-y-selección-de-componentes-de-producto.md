@@ -30,5 +30,3 @@ Este proceso tiene como objetivo: elegir las soluciones de componentes de produc
 ## Dueño del proceso
 * Alberto Martín
 * Lino Contreras
-### Estado:
-Controlado
