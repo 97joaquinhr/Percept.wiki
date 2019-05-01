@@ -17,6 +17,3 @@ Tener pasos sugeridos para la integración de los componentes del producto y que
 ***
 ### Responsable: 
 * Francisco Palacios
-
-### Estado:
-Controlado
