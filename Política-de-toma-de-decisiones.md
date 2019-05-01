@@ -11,6 +11,9 @@ Cualquier decisión que el departamento tome debe de alinearse a los siguientes 
     * La decisión afecta a la capacidad del proyecto para cumplir sus objetivos.
     * La decisión implica alguna obligación legal.
     * La decisión está relacionada con cambios a los productos de trabajo bajo gestión de configuración.
+* Si la decisión involucra a 3 o más individuos y no entra en ninguna de las categorías mencionadas anteriormente se llevara acabo un proceso de votación.
+    * El 66% de los involucrados debe de llegar a un acuerdo.
+    * La decisión final debe de ser acatada por todos ya que la mayoría vela por la mejora del departamento.
 ***
 
 ## Conclusión 
