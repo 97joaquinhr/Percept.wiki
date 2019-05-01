@@ -3,7 +3,7 @@ Permitir el registro de sugerencias de una manera estructurada para mejorar su p
 ***
 ## Pre-requisitos
 ## Entrada del proceso
-* Proceso
+* Un proceso
 ***
 ## Procedimiento
 Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña la tarea), quién se encarga del paso y qué áreas de CMMI se involucran
@@ -29,7 +29,7 @@ Un proceso se mejora cuando pasa algo de lo siguiente:
 ```    
 ***
 ## Salida
-* Solicitud de mejora del proceso
+* Propuesta del proceso con la mejora incorporada
 ***
 ## Auditoría
 * Joaquín Herrera - Encargado del área OPF
