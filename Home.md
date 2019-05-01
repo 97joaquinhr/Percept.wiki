@@ -80,6 +80,9 @@ Este es un espacio en construcción, iremos agregando documentos relevantes conf
 13. [Finalización de requisitos](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-finalizaci%C3%B3n-de-requisitos-funcionales/d178408fe7218f397bff6e9f77a06420a6fb393d)
 14. [Tabla de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-tabla-de-control-de-cambios-Drive)
 15. [Capacitación para CCB](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-de-capacitaci%C3%B3n-para-CCB/6f13418538dd7fa97a3de378539de98231820e9d)
+15. [Integración y entrega final del producto](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-integraci%C3%B3n-y-entrega-final-del-producto/6ce72225dea4147b87a24ece8b5b473a4d1c24c2)
+16. [Compatibilidad de interfaces del producto](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-compatibilidad-de-interfaces-del-producto/64c6db89fe82b1943e8c423814de57a50576e09e)
+17. [Plan de integración del producto](https://github.com/97joaquinhr/Percept/wiki/Gu%C3%ADa-para-plan-de-integraci%C3%B3n-del-producto/23fe98847c60d3d92800a40c77603dbba4eb2ac9)
 ***
 
 # Formatos
