@@ -3,7 +3,7 @@ Permitir el registro de sugerencias de una manera estructurada para mejorar su p
 ***
 ## Pre-requisitos
 ## Entrada del proceso
-* Un proceso, guía o política
+* Un proceso, guía o elemento de definición de la forma de trabajo
 ***
 ## Procedimiento
 Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña la tarea), quién se encarga del paso y qué áreas de CMMI se involucran
