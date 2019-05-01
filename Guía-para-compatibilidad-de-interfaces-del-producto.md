@@ -21,6 +21,3 @@ Los pasos para una correcta gestión de interfaces son los siguientes:
 
 ### Responsable:
 * Francisco Palacios
-
-### Estado
-Dinámico
