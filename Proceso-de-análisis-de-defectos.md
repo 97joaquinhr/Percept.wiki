@@ -1,10 +1,11 @@
 ## Objetivo
-Comprender las información obtenida por la generación de defectos para poder generar las medidas correctivas necesarias.
+Comprender la información obtenida por la generación de defectos para poder generar las medidas correctivas necesarias.
 ***
 ## Pre-requisitos
 * Anexar al documento de [Métricas](https://docs.google.com/spreadsheets/d/1iO4bMPfOxojzk0rPKIH3Cqha2QEND2ndIUKpTHfgNVo/edit#gid=1443438334) la tabla de defectos del proyecto a analizar.
 
 ## Entrada del proceso
+Debe de acontecer al menos una de las siguientes entradas:
 * Auditoría de verificación.
 * Consulta del estado del proyecto.
 * Monitoreo del proyecto. 
@@ -24,13 +25,13 @@ Comprender las información obtenida por la generación de defectos para poder g
 * Plan de medidas correctivas
 ***
 ## Auditoría
-* PPQA
-* PMC
+* Project and product quality assurance.
+* Project monitoring and control
 ***
 
 ## Dueño del proceso
 * Manuel García
 ### Estado:
-Dinámico
+Controlado
 
 
