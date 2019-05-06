@@ -13,7 +13,6 @@ Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña
 |1.|¿Eres dueño o responsable del documento?||
 ||Sí:||
 |a.|Realizar el cambio del documento||
-|b.|Cambiar el estado del documento a controlado||
 ||No:||
 |a.|Crear un archivo PIP siguiendo la [guía de PIPS](#)||
 |b.|En un archivo .txt poner el documento con los cambios incorporados||
@@ -29,7 +28,7 @@ Se considera una mejora de la forma de trabajo cuando pasa algo de lo siguiente:
 ```    
 ***
 ## Salida
-* Propuesta del documento con la mejora incorporada
+* Documento de aprobación o de no aprobación de la propuesta de mejora
 ***
 ## Auditoría
 * Joaquín Herrera - Encargado del área OPF
@@ -39,4 +38,4 @@ Se considera una mejora de la forma de trabajo cuando pasa algo de lo siguiente:
 ## Dueño del proceso
 * José Pablo Prado Ayala
 ### Estado:
-Dinámico
+Controlado
