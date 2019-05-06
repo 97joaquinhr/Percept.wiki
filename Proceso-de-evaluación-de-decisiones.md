@@ -1,7 +1,7 @@
 ## Objetivo
 Analizar las posibles decisiones utilizando un proceso de evaluación formal que evalúa las alternativas identificadas, frente a unos criterios establecidos.
 ***
-## Entrada del proceso *(Obligatoria)*
+## Entrada del proceso
 * Análisis de acuerdo con la [política de toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-toma-de-decisiones)
 ***
 ## Procedimiento
