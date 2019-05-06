@@ -1,5 +1,3 @@
-# Política de uso de métricas
-
 ## Objetivo
 Restringir el uso de las métricas. 
 ***
@@ -13,4 +11,4 @@ Restringir el uso de las métricas.
 ### Responsable: 
 * José Pablo Prado Ayala
 ### Estado: 
-Dinámico
+Controlado
