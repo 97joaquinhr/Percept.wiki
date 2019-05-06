@@ -27,4 +27,4 @@ Formalizar la manera en la que se implementan las mejoras a procesos, para asegu
 
 ## Dueño del proceso
 * Joaquín Herrera
-* Bernardo Laing}
+* Bernardo Laing
