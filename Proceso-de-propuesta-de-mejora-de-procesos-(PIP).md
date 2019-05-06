@@ -17,7 +17,6 @@ Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña
 |a.|Crear un archivo PIP siguiendo la [guía de PIPS](#)||
 |b.|En un archivo .txt poner el documento con los cambios incorporados||
 |c.|Se envían ambos archivos al Dueño del proceso||
-|-|---------|-|
 |2.|Seguir el [proceso de implementación de mejoras](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-implementaci%C3%B3n-de-mejoras)||
 ```
 Notas:
