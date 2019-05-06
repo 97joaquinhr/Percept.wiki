@@ -1,10 +1,6 @@
 ## Objetivo
 Analizar las posibles decisiones utilizando un proceso de evaluación formal que evalúa las alternativas identificadas, frente a unos criterios establecidos.
 ***
-## Pre-requisitos
-* Qué debe de estar presente antes de empezar
-* Pre-requisito 2
-* Pre-requisito 3
 ## Entrada del proceso *(Obligatoria)*
 * Análisis de acuerdo con la [política de toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-toma-de-decisiones)
 ***
@@ -20,30 +16,32 @@ Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña
 |1.4| Unos ejemplos pueden ser: ‘Costo, Alcance, Tiempo, Calendario, Recursos humanos, Valor ganado, Satisfacción’. |DAR |
 |2| Identificar y documentar las soluciones alternativas en el sheets | DAR |
 |2.1| Si es necesario, realizar una búsqueda bibliográfica de lo que se ha realizado dentro como fuera del departamento. | DAR |
-|3| 
-
-Ejemplo: 
-
-| Paso |   Descripción   |Áreas involucradas |
-|------|:---------------:|-------------------|
-| 1    | Crear plantilla | CM                |
+|3| Seleccionar un método de evaluación dependiendo de las necesidades de la situación. | DAR |
+|3.1| Los métodos recomendados son: Pruebas, Modelado y simulación, Estudios de ingeniería, Estudios de fabricación, Estudios de costes, Estudios de oportunidades de negocio, Encuestas, Extrapolaciones basadas en experiencias de campo y prototipos, Revisiones y comentarios de usuarios finales, Juicios proporcionados por un experto. | DAR |
+|4| Evaluar las alternativas con los criterios de evaluación y los métodos seleccionados. | DAR |
+|4.1| Documentar en el sheets la evaluación de las alternativas. | DAR |
+|4.2| Considerar nuevas soluciones alternativas, criterios o métodos si las alternativas propuestas no pasan la(s) prueba(s) | DAR |
+|5| Seleccionar la mejor alternativa y documentar la decisión en el sheets | DAR |
+|5.1| Comunicar a las partes interesadas relevantes los resultados y el análisis razonado para la solución recomendada. | DAR |
+|5.2| Evaluar los riesgos asociados con la implementación de la solución recomendada. | DAR, RSKM |
 ***
+
 ## Salida
-* Resultado esperado del proceso
-* Resultado esperado del proceso 2
-* Resultado esperado del proceso 3
+* Sheets con la evaluación de las alternativas y la alternativa seleccionada
 ***
+
 ## Auditoría
-* Área o grupo de personas 1 que checarán que el proceso se este cumpliendo
-* Área o grupo de personas 2 que checarán que el proceso se este cumpliendo
+* PPQA
 ***
 
 ## Dueño del proceso
-* Aquí se asigna un encargado para el proceso
-* Aquí se asigna un encargado 2 para el proceso
-### Estado:
-Dinámico/Controlado (Nota: Cuando se vuelve **línea base** se remueve este apartado).
-
+* Alejandro Ochoa
 ***
+
+### Estado:
+Dinámico
+***
+
 ### Responsable:
-* Manuel García
+* Alejandro Ochoa
+***
