@@ -5,13 +5,12 @@ Analizar las posibles decisiones utilizando un proceso de evaluación formal que
 * Análisis de acuerdo con la [política de toma de decisiones](https://github.com/97joaquinhr/Percept/wiki/Pol%C3%ADtica-de-toma-de-decisiones)
 ***
 ## Procedimiento
-Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña la tarea), quién se encarga del paso y qué áreas de CMMI se involucran
 
 | Paso |   Descripción   | Áreas involucradas |
 |------|:---------------:|--------------------|
 |1| Establecer los criterios para evaluar las alternativas | DAR |
 |1.1| Estos criterios deben documentarse en el sheets y podrán utilizarse criterios previamente establecidos para otras decisiones. | DAR |
-|1.2| Los criterios necesitan tener en cuenta las limitaciones tecnológicas, el impacto en el ambiente, código de ética, riesgos, Responsables y costos finales. | DAR |
+|1.2| Los criterios necesitan tener en cuenta las limitaciones tecnológicas, el impacto en el ambiente, código de ética, riesgos, responsables y costos finales. | DAR |
 |1.3| A cada criterio se le asignará un peso relativo de acuerdo a su importancia en una escala del 1 al 5 siendo 1 "No muy importante" y 5 "Muy importante". | DAR |
 |1.4| Unos ejemplos pueden ser: ‘Costo, Alcance, Tiempo, Calendario, Recursos humanos, Valor ganado, Satisfacción’. |DAR |
 |2| Identificar y documentar las soluciones alternativas en el sheets | DAR |
@@ -31,13 +30,11 @@ Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña
 ***
 
 ## Auditoría
-* PPQA
+* Aseguramiento de la calidad del proceso y del producto
 ***
 
 ## Dueño del proceso
 * Alejandro Ochoa
-***
-
 ### Estado:
 Dinámico
 ***
