@@ -25,9 +25,7 @@ Dar a conocer al departamento el proceso que se debe de seguir para que un eleme
 |4|Para que un **documento** pase de ser **dinámico a controlado** deberá ser verificado por al menos 1 miembro del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)).|PPQA, CM|
 |5|Un **documento** pasa de ser **controlado a línea base** cuando los 5 miembros del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)) lo hayan revisado y verificado. Si el **documento** concierne a un equipo deberá ser verificado por los 2 miembros del equipo que son miembros del [CCB](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB)). |PPQA, CM|
 |6|Si el **documento de Drive** pasa de ser **dinámico a controlado** se deberá cambiar en el header la categoría del documento a Controlado. Si no tiene header se agregará. (Favor de ver [plantilla de documentos word](https://docs.google.com/document/d/1WEnyh4w2Sk30p5ltbFlyQjD48L98ro3Xg7-aQGZXeo8/edit#heading=h.9p5by5ke6ps3)) Una vez que un documento pase de dinámico a controlado se deberá de empezar a seguir el siguiente proceso: [Proceso de control de cambios Drive](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-control-de-cambios-Drive) el apartado de Documentos Controlados.|PPQA, CM|
-|6.1|Se deberá cambiar el formato del nombre del documento a:
-
-**ID** _ **VERSIÓN** _ **NOMBRE DEL DOCUMENTO**|PPQA, CM|
+|6.1|Se deberá cambiar el formato del nombre del documento a: <br/>**ID** _ **VERSIÓN** _ **NOMBRE DEL DOCUMENTO**|PPQA, CM|
 |Ejemplo|D10_V1.0.0_Propuesta de mejora de procesos (PIP)|CM|
 |6.2| Se agregará el documento a la [tabla de control de cambios general](https://docs.google.com/spreadsheets/d/1pDO0yV2iiOeVVhRF3ZLzok8Xw1sP0Dew_Kr8Ew0Oqj4/edit#gid=0) con los siguientes puntos:|PPQA, CM|
 |*| **ID Documento:** Identificador único del documento. (No se debe cambiar)|CM|
