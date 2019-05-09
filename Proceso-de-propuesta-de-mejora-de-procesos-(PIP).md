@@ -12,12 +12,12 @@ Pasos para cumplir con el proceso, su descripción (incluyendo quién desempeña
 |------|:---------------:|--------------------|
 |1.|¿Eres dueño o responsable del documento?||
 ||Sí:||
-|a.|Realizar el cambio del documento|CM|
+|a.|Realice el cambio del documento|CM|
 ||No:||
-|a.|Crear un archivo PIP|OPF|
+|a.|Cree un archivo PIP|OPF|
 |b.|En un archivo .txt poner el documento con los cambios incorporados||
-|c.|Se envían ambos archivos al Dueño del proceso||
-|2.|Seguir el [proceso de implementación de mejoras](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-implementaci%C3%B3n-de-mejoras)|CM y OPF|
+|c.|Envíe ambos archivos al Dueño del proceso||
+|2.|Siga el [proceso de implementación de mejoras](https://github.com/97joaquinhr/Percept/wiki/Proceso-de-implementaci%C3%B3n-de-mejoras)|CM y OPF|
 ```
 Notas:
 Se considera una mejora de la forma de trabajo cuando pasa algo de lo siguiente:
