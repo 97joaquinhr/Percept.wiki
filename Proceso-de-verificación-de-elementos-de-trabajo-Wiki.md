@@ -41,3 +41,5 @@ Una vez que un elemento de configuración pasa a ser controlado, tiene que repet
 ***
 ## Dueños del proceso
 * **[Configuration Control Board (CCB)](https://github.com/97joaquinhr/Percept/wiki/Configuration-Control-Board-(CCB))**
+### Estado:
+Controlado
